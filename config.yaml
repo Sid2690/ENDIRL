@@ -1,0 +1,84 @@
+# Aji IV dam — RL environment configuration.
+# Values marked (!) are not from the salient features sheet.
+
+dam:
+  name: "Aji Iv"
+  storage_curve_csv: "data/Aji-4 Storage-Elevation Curve.csv"
+  frl_m: 20.40                  # full reservoir level = high flood level
+  min_level_m: 14.45            # outlet sill; nothing releasable below
+  spillway_crest_m: 14.30       # ogee crest
+  max_safe_level_m: 20.40       # above this the dam is beyond design
+  dam_top_m: 24.90              # crest of masonry and earth dam
+  enable_spillway: false        # true: water above FRL leaves uncontrolled
+  catchment_km2: 1478.84        # intercepted
+  free_catchment_km2: 297.58
+  n_gates: 57                   # 9.146 x 6.10 m ogee gates
+  gate_capacity_m3s: 322.0      # 18354 cumecs design flood / 57 gates
+  action_exponent: 6.0          # release = action^k x capacity
+  hydro_gates: [0, 1]           # released through turbines first
+
+env:
+  steps_per_day: 24             # 1 = daily decisions, 24 = hourly
+  episode_days: 30              # monthly, random start day
+  episode_hours: 54             # overrides episode_days: the HydroGraphNet forecast window
+  past_rain_windows: 7
+  past_action_windows: 7
+
+forecast:
+  horizon_days: 7
+  tercile_edges: [0.8, 1.2]     # <0.8x normal = below, >1.2x = above
+  skill_correlation: 0.45       # (!) 1.0 = perfect, 0.0 = climatology only
+  noise_frac: 0.35              # (!) sd of error on the anomaly
+  prob_sharpness: 2.5           # (!) confidence of the tercile probabilities
+
+reward:
+  # per-step weights, sized for the hourly timestep
+  c1_supply: 0.0833             # level against the seasonal floor
+  c2_danger: 0.1667             # penalty scale above max_safe_level
+  c4_demand: 14.0               # weekly downstream volume delivered
+  k_danger: 1.0                 # exponent sharpness in the danger term
+  flood_scale: 0.00083          # per hectare of cropland flooded (marginal, g(V))
+  building_scale: 0.001         # per building flooded (marginal, g(V))
+  catastrophic: -2000.0         # episode ends if level >= dam crest
+  terminal_storage: 50.0        # value of water left at the end of the month
+
+inflow:
+  mcm_per_mm: 0.1793            # (!) calibrated to ~140 MCM/yr mean inflow
+  lag_days: 1
+  baseflow_m3s: 0.0            
+  evap_mcm_year: 15.14
+  evap_mm_day: 3.7              # 15.14 MCM/yr over 11.12 km2
+
+demand:
+  demand_mcm_week: 1.00         # irrigation + environmental; ~94% of a dry year's yield
+  over_delivery_penalty: 0.3    # per multiple of demand released beyond it
+
+flood:
+  # downstream flood model behind the reward's flood term
+  #   surface: precomputed area = f(V, Q) response surface (data/flood_surface.npz)
+  #   hgn:     HydroGraphNet GNN rolled out on the floodplain mesh (damrl.flood_gnn)
+  model: surface
+  hgn:
+    data_dir: data/hgn                 # <prefix>_XY/CA/CE/CS/A/CU/N/FA/IP.txt per cell
+    prefix: M80
+    checkpoint_dir: ../aji4_best_checkpoints   # .mdlus files + *_norm_stats.json
+    models:                            # gate setting -> trained network
+      G1O: 1_gate_G1O/MeshGraphKAN.0.35.mdlus
+      G12O: 2_gates_G12O/MeshGraphKAN.0.48.mdlus
+      G123O: 3_gates_G123O/MeshGraphKAN.0.68.mdlus
+    group_gates: [25, 50]              # (!) gates open up to 25 -> G1O, up to 50 -> G12O, else G123O
+    dt_minutes: 30                     # model step the networks were trained at
+    n_time_steps: 2                    # depth/volume history window (16 node inputs)
+    k_neighbors: 4                     # graph: k nearest cell centres (dataset default)
+    depth_threshold_m: 1.0             # cropland counts as flooded above this depth
+    warmup_hours: 6                    # spin-up at the episode's opening release
+    device: auto                       # cuda when available: ~40 ms/env step vs ~3 s on CPU
+    torch_threads: 1                   # per env process; keeps vec envs from oversubscribing
+    bf16: false                        # ~25% faster on GPU; accuracy vs fp32 not yet checked
+
+train:
+  algo: "sac"
+  gamma: 0.999                  # ~42-day horizon, matched to the monthly episode
+  total_timesteps: 500000
+  seed: 0
+  n_envs: 8

@@ -1,0 +1,7301 @@
+"sim_year","doy","ytype","rain_mm"
+1,1,"normal",0
+1,2,"normal",0
+1,3,"normal",0
+1,4,"normal",0
+1,5,"normal",0
+1,6,"normal",0
+1,7,"normal",0
+1,8,"normal",14.34
+1,9,"normal",3.33
+1,10,"normal",13.27
+1,11,"normal",0
+1,12,"normal",0
+1,13,"normal",0
+1,14,"normal",0
+1,15,"normal",0
+1,16,"normal",0
+1,17,"normal",0
+1,18,"normal",0
+1,19,"normal",0
+1,20,"normal",0
+1,21,"normal",0
+1,22,"normal",0
+1,23,"normal",0
+1,24,"normal",0
+1,25,"normal",0
+1,26,"normal",0
+1,27,"normal",0
+1,28,"normal",0
+1,29,"normal",0
+1,30,"normal",0
+1,31,"normal",0
+1,32,"normal",0
+1,33,"normal",0
+1,34,"normal",0
+1,35,"normal",0
+1,36,"normal",0
+1,37,"normal",0
+1,38,"normal",0
+1,39,"normal",0
+1,40,"normal",0
+1,41,"normal",0
+1,42,"normal",0
+1,43,"normal",0
+1,44,"normal",0
+1,45,"normal",0
+1,46,"normal",0
+1,47,"normal",0
+1,48,"normal",0
+1,49,"normal",0
+1,50,"normal",0
+1,51,"normal",0
+1,52,"normal",0
+1,53,"normal",0
+1,54,"normal",0
+1,55,"normal",0
+1,56,"normal",0
+1,57,"normal",0
+1,58,"normal",0
+1,59,"normal",0
+1,60,"normal",0
+1,61,"normal",0
+1,62,"normal",0
+1,63,"normal",0
+1,64,"normal",0
+1,65,"normal",0
+1,66,"normal",0
+1,67,"normal",0
+1,68,"normal",0
+1,69,"normal",0
+1,70,"normal",0
+1,71,"normal",0
+1,72,"normal",0
+1,73,"normal",0
+1,74,"normal",0
+1,75,"normal",0
+1,76,"normal",0
+1,77,"normal",0
+1,78,"normal",0
+1,79,"normal",0
+1,80,"normal",0
+1,81,"normal",0
+1,82,"normal",0
+1,83,"normal",0
+1,84,"normal",0
+1,85,"normal",0
+1,86,"normal",0
+1,87,"normal",0
+1,88,"normal",0
+1,89,"normal",0
+1,90,"normal",0
+1,91,"normal",0
+1,92,"normal",0
+1,93,"normal",0
+1,94,"normal",0
+1,95,"normal",0
+1,96,"normal",0
+1,97,"normal",0
+1,98,"normal",0
+1,99,"normal",0
+1,100,"normal",0
+1,101,"normal",0
+1,102,"normal",0
+1,103,"normal",0
+1,104,"normal",0
+1,105,"normal",0
+1,106,"normal",0
+1,107,"normal",0
+1,108,"normal",0
+1,109,"normal",0
+1,110,"normal",0
+1,111,"normal",0
+1,112,"normal",0
+1,113,"normal",0
+1,114,"normal",0
+1,115,"normal",0
+1,116,"normal",0
+1,117,"normal",0
+1,118,"normal",0
+1,119,"normal",0
+1,120,"normal",0
+1,121,"normal",0
+1,122,"normal",17.65
+1,123,"normal",6.93
+1,124,"normal",3.12
+1,125,"normal",0.17
+1,126,"normal",9.94
+1,127,"normal",0.17
+1,128,"normal",18.18
+1,129,"normal",0
+1,130,"normal",0
+1,131,"normal",0
+1,132,"normal",0
+1,133,"normal",0
+1,134,"normal",0
+1,135,"normal",0
+1,136,"normal",0
+1,137,"normal",0
+1,138,"normal",0
+1,139,"normal",0
+1,140,"normal",0
+1,141,"normal",0
+1,142,"normal",0
+1,143,"normal",0
+1,144,"normal",0
+1,145,"normal",0
+1,146,"normal",0
+1,147,"normal",0
+1,148,"normal",0
+1,149,"normal",0
+1,150,"normal",0
+1,151,"normal",0
+1,152,"normal",0.47
+1,153,"normal",0
+1,154,"normal",20.98
+1,155,"normal",0
+1,156,"normal",0
+1,157,"normal",0
+1,158,"normal",0.74
+1,159,"normal",5.12
+1,160,"normal",0.9
+1,161,"normal",0.17
+1,162,"normal",1.77
+1,163,"normal",3.79
+1,164,"normal",6.05
+1,165,"normal",0.17
+1,166,"normal",1.75
+1,167,"normal",0
+1,168,"normal",0
+1,169,"normal",54.63
+1,170,"normal",0.68
+1,171,"normal",0.17
+1,172,"normal",0.17
+1,173,"normal",4.61
+1,174,"normal",0.38
+1,175,"normal",6.78
+1,176,"normal",0.7
+1,177,"normal",3.32
+1,178,"normal",0
+1,179,"normal",0
+1,180,"normal",0
+1,181,"normal",0
+1,182,"normal",0
+1,183,"normal",0
+1,184,"normal",0
+1,185,"normal",0
+1,186,"normal",1.06
+1,187,"normal",36.28
+1,188,"normal",0.17
+1,189,"normal",15.5
+1,190,"normal",18.67
+1,191,"normal",0.28
+1,192,"normal",9.76
+1,193,"normal",0.17
+1,194,"normal",24.27
+1,195,"normal",1.36
+1,196,"normal",84.37
+1,197,"normal",0.17
+1,198,"normal",3.04
+1,199,"normal",0.61
+1,200,"normal",144.7
+1,201,"normal",0.21
+1,202,"normal",160.49
+1,203,"normal",9.9
+1,204,"normal",11.1
+1,205,"normal",27.87
+1,206,"normal",0.63
+1,207,"normal",0.17
+1,208,"normal",5.49
+1,209,"normal",0.48
+1,210,"normal",3.47
+1,211,"normal",2.4
+1,212,"normal",19.11
+1,213,"normal",14.69
+1,214,"normal",1.77
+1,215,"normal",8.61
+1,216,"normal",0.17
+1,217,"normal",1.67
+1,218,"normal",0.17
+1,219,"normal",0.17
+1,220,"normal",0.82
+1,221,"normal",2.72
+1,222,"normal",3.98
+1,223,"normal",0.87
+1,224,"normal",16.48
+1,225,"normal",0.36
+1,226,"normal",0.71
+1,227,"normal",1.19
+1,228,"normal",2.12
+1,229,"normal",27.15
+1,230,"normal",3.26
+1,231,"normal",5.7
+1,232,"normal",0.94
+1,233,"normal",2.97
+1,234,"normal",35.48
+1,235,"normal",5
+1,236,"normal",0.18
+1,237,"normal",0.44
+1,238,"normal",1.13
+1,239,"normal",12.78
+1,240,"normal",3.44
+1,241,"normal",0.17
+1,242,"normal",15.8
+1,243,"normal",6.33
+1,244,"normal",0.53
+1,245,"normal",0.17
+1,246,"normal",8.29
+1,247,"normal",0.29
+1,248,"normal",0.31
+1,249,"normal",0.84
+1,250,"normal",2.52
+1,251,"normal",8.16
+1,252,"normal",41.83
+1,253,"normal",1.64
+1,254,"normal",5.05
+1,255,"normal",3.19
+1,256,"normal",3.54
+1,257,"normal",0.17
+1,258,"normal",29.19
+1,259,"normal",0.24
+1,260,"normal",0.18
+1,261,"normal",4.86
+1,262,"normal",10.98
+1,263,"normal",0.17
+1,264,"normal",18.11
+1,265,"normal",4.7
+1,266,"normal",0
+1,267,"normal",0
+1,268,"normal",0
+1,269,"normal",0
+1,270,"normal",12.17
+1,271,"normal",4.06
+1,272,"normal",4.25
+1,273,"normal",0
+1,274,"normal",0
+1,275,"normal",0
+1,276,"normal",0
+1,277,"normal",0
+1,278,"normal",0
+1,279,"normal",0
+1,280,"normal",0
+1,281,"normal",3.26
+1,282,"normal",16.22
+1,283,"normal",0
+1,284,"normal",0
+1,285,"normal",0
+1,286,"normal",0
+1,287,"normal",0
+1,288,"normal",0
+1,289,"normal",0
+1,290,"normal",0
+1,291,"normal",0
+1,292,"normal",0
+1,293,"normal",0
+1,294,"normal",0
+1,295,"normal",0
+1,296,"normal",0.35
+1,297,"normal",0
+1,298,"normal",0
+1,299,"normal",0
+1,300,"normal",0
+1,301,"normal",0
+1,302,"normal",0
+1,303,"normal",0
+1,304,"normal",0
+1,305,"normal",0
+1,306,"normal",0
+1,307,"normal",0
+1,308,"normal",0
+1,309,"normal",0
+1,310,"normal",0
+1,311,"normal",0
+1,312,"normal",0
+1,313,"normal",0
+1,314,"normal",0
+1,315,"normal",0
+1,316,"normal",0
+1,317,"normal",0
+1,318,"normal",0
+1,319,"normal",0
+1,320,"normal",0
+1,321,"normal",0
+1,322,"normal",0
+1,323,"normal",0
+1,324,"normal",0
+1,325,"normal",0
+1,326,"normal",0
+1,327,"normal",0
+1,328,"normal",0
+1,329,"normal",0
+1,330,"normal",0
+1,331,"normal",0
+1,332,"normal",0
+1,333,"normal",0
+1,334,"normal",0
+1,335,"normal",0
+1,336,"normal",0
+1,337,"normal",0
+1,338,"normal",0
+1,339,"normal",0
+1,340,"normal",0
+1,341,"normal",0
+1,342,"normal",0
+1,343,"normal",0
+1,344,"normal",0
+1,345,"normal",4.93
+1,346,"normal",4.67
+1,347,"normal",0.21
+1,348,"normal",3.82
+1,349,"normal",0
+1,350,"normal",0
+1,351,"normal",0
+1,352,"normal",0
+1,353,"normal",0
+1,354,"normal",0
+1,355,"normal",0
+1,356,"normal",0
+1,357,"normal",0
+1,358,"normal",0
+1,359,"normal",0
+1,360,"normal",0
+1,361,"normal",0
+1,362,"normal",0
+1,363,"normal",0
+1,364,"normal",0
+1,365,"normal",13.12
+2,1,"very wet",0
+2,2,"very wet",0
+2,3,"very wet",0
+2,4,"very wet",0
+2,5,"very wet",0
+2,6,"very wet",0
+2,7,"very wet",0
+2,8,"very wet",0
+2,9,"very wet",0
+2,10,"very wet",0
+2,11,"very wet",0
+2,12,"very wet",0
+2,13,"very wet",0
+2,14,"very wet",0
+2,15,"very wet",0
+2,16,"very wet",0
+2,17,"very wet",0
+2,18,"very wet",0
+2,19,"very wet",0
+2,20,"very wet",0
+2,21,"very wet",0
+2,22,"very wet",0
+2,23,"very wet",0
+2,24,"very wet",0
+2,25,"very wet",0
+2,26,"very wet",0
+2,27,"very wet",0
+2,28,"very wet",0
+2,29,"very wet",0
+2,30,"very wet",0
+2,31,"very wet",0
+2,32,"very wet",0
+2,33,"very wet",0
+2,34,"very wet",0
+2,35,"very wet",0
+2,36,"very wet",0
+2,37,"very wet",0
+2,38,"very wet",0
+2,39,"very wet",0
+2,40,"very wet",0
+2,41,"very wet",0
+2,42,"very wet",0
+2,43,"very wet",0
+2,44,"very wet",0
+2,45,"very wet",0
+2,46,"very wet",0
+2,47,"very wet",0
+2,48,"very wet",0
+2,49,"very wet",0
+2,50,"very wet",0
+2,51,"very wet",0
+2,52,"very wet",0
+2,53,"very wet",0
+2,54,"very wet",0
+2,55,"very wet",0
+2,56,"very wet",0
+2,57,"very wet",0
+2,58,"very wet",0
+2,59,"very wet",0
+2,60,"very wet",0
+2,61,"very wet",0
+2,62,"very wet",0
+2,63,"very wet",0
+2,64,"very wet",0
+2,65,"very wet",0
+2,66,"very wet",0
+2,67,"very wet",0
+2,68,"very wet",0
+2,69,"very wet",0
+2,70,"very wet",0
+2,71,"very wet",0
+2,72,"very wet",0
+2,73,"very wet",0
+2,74,"very wet",1.34
+2,75,"very wet",0
+2,76,"very wet",15.72
+2,77,"very wet",0
+2,78,"very wet",0
+2,79,"very wet",0
+2,80,"very wet",0
+2,81,"very wet",0
+2,82,"very wet",0
+2,83,"very wet",0
+2,84,"very wet",0
+2,85,"very wet",0
+2,86,"very wet",0
+2,87,"very wet",0
+2,88,"very wet",0
+2,89,"very wet",0
+2,90,"very wet",0
+2,91,"very wet",1.53
+2,92,"very wet",0
+2,93,"very wet",0
+2,94,"very wet",0
+2,95,"very wet",0
+2,96,"very wet",1.94
+2,97,"very wet",0
+2,98,"very wet",0
+2,99,"very wet",0
+2,100,"very wet",0
+2,101,"very wet",0
+2,102,"very wet",0
+2,103,"very wet",0
+2,104,"very wet",0
+2,105,"very wet",0
+2,106,"very wet",0
+2,107,"very wet",0
+2,108,"very wet",0
+2,109,"very wet",0
+2,110,"very wet",0
+2,111,"very wet",0
+2,112,"very wet",0
+2,113,"very wet",0
+2,114,"very wet",0
+2,115,"very wet",0.15
+2,116,"very wet",0
+2,117,"very wet",0
+2,118,"very wet",0
+2,119,"very wet",0
+2,120,"very wet",0
+2,121,"very wet",0
+2,122,"very wet",0
+2,123,"very wet",0
+2,124,"very wet",5.54
+2,125,"very wet",0
+2,126,"very wet",0
+2,127,"very wet",0
+2,128,"very wet",0
+2,129,"very wet",0
+2,130,"very wet",0
+2,131,"very wet",0
+2,132,"very wet",0
+2,133,"very wet",0
+2,134,"very wet",0
+2,135,"very wet",0
+2,136,"very wet",0
+2,137,"very wet",0
+2,138,"very wet",0
+2,139,"very wet",0
+2,140,"very wet",0
+2,141,"very wet",0
+2,142,"very wet",0
+2,143,"very wet",0
+2,144,"very wet",0
+2,145,"very wet",0
+2,146,"very wet",0
+2,147,"very wet",0
+2,148,"very wet",0
+2,149,"very wet",0
+2,150,"very wet",0
+2,151,"very wet",0
+2,152,"very wet",0.3
+2,153,"very wet",11.42
+2,154,"very wet",15.21
+2,155,"very wet",7.34
+2,156,"very wet",2.42
+2,157,"very wet",6.77
+2,158,"very wet",19.74
+2,159,"very wet",4.13
+2,160,"very wet",0.15
+2,161,"very wet",0.15
+2,162,"very wet",0.25
+2,163,"very wet",0.15
+2,164,"very wet",0
+2,165,"very wet",27.6
+2,166,"very wet",0
+2,167,"very wet",0
+2,168,"very wet",0
+2,169,"very wet",0
+2,170,"very wet",0
+2,171,"very wet",0
+2,172,"very wet",0
+2,173,"very wet",0
+2,174,"very wet",0.72
+2,175,"very wet",0.15
+2,176,"very wet",4.62
+2,177,"very wet",7.03
+2,178,"very wet",1.33
+2,179,"very wet",1.84
+2,180,"very wet",0.15
+2,181,"very wet",1
+2,182,"very wet",52.88
+2,183,"very wet",0.21
+2,184,"very wet",0.15
+2,185,"very wet",109.36
+2,186,"very wet",6.44
+2,187,"very wet",0.78
+2,188,"very wet",0.39
+2,189,"very wet",2.39
+2,190,"very wet",2.06
+2,191,"very wet",0.48
+2,192,"very wet",81.86
+2,193,"very wet",3.47
+2,194,"very wet",40.87
+2,195,"very wet",8.15
+2,196,"very wet",3.7
+2,197,"very wet",18.06
+2,198,"very wet",1.05
+2,199,"very wet",0.59
+2,200,"very wet",3.55
+2,201,"very wet",0.24
+2,202,"very wet",7.74
+2,203,"very wet",27.68
+2,204,"very wet",0.73
+2,205,"very wet",0.5
+2,206,"very wet",3.32
+2,207,"very wet",24.55
+2,208,"very wet",5.06
+2,209,"very wet",0.51
+2,210,"very wet",3.79
+2,211,"very wet",12.07
+2,212,"very wet",0.15
+2,213,"very wet",6.08
+2,214,"very wet",26.03
+2,215,"very wet",7.16
+2,216,"very wet",19.4
+2,217,"very wet",1.76
+2,218,"very wet",0
+2,219,"very wet",33.86
+2,220,"very wet",0.15
+2,221,"very wet",4.82
+2,222,"very wet",0.16
+2,223,"very wet",115.99
+2,224,"very wet",0.15
+2,225,"very wet",13.42
+2,226,"very wet",15.76
+2,227,"very wet",12.58
+2,228,"very wet",2.46
+2,229,"very wet",3.89
+2,230,"very wet",0.48
+2,231,"very wet",0.29
+2,232,"very wet",5.48
+2,233,"very wet",12.7
+2,234,"very wet",3.16
+2,235,"very wet",0.15
+2,236,"very wet",300.17
+2,237,"very wet",3.27
+2,238,"very wet",1.56
+2,239,"very wet",4.06
+2,240,"very wet",2.48
+2,241,"very wet",0.43
+2,242,"very wet",3.7
+2,243,"very wet",1.16
+2,244,"very wet",0.23
+2,245,"very wet",3.58
+2,246,"very wet",0
+2,247,"very wet",56.04
+2,248,"very wet",1.8
+2,249,"very wet",100.97
+2,250,"very wet",119.55
+2,251,"very wet",0.23
+2,252,"very wet",24.17
+2,253,"very wet",8.78
+2,254,"very wet",35.22
+2,255,"very wet",9.02
+2,256,"very wet",0.85
+2,257,"very wet",24.52
+2,258,"very wet",21.87
+2,259,"very wet",0.15
+2,260,"very wet",1.56
+2,261,"very wet",27.83
+2,262,"very wet",0.28
+2,263,"very wet",0.26
+2,264,"very wet",3.65
+2,265,"very wet",3.04
+2,266,"very wet",22.2
+2,267,"very wet",22
+2,268,"very wet",2.21
+2,269,"very wet",0.15
+2,270,"very wet",8.02
+2,271,"very wet",2.72
+2,272,"very wet",1.03
+2,273,"very wet",4.6
+2,274,"very wet",0.17
+2,275,"very wet",26.24
+2,276,"very wet",1.23
+2,277,"very wet",5.38
+2,278,"very wet",0.15
+2,279,"very wet",3.8
+2,280,"very wet",0
+2,281,"very wet",0
+2,282,"very wet",0
+2,283,"very wet",0
+2,284,"very wet",0
+2,285,"very wet",0
+2,286,"very wet",0
+2,287,"very wet",0
+2,288,"very wet",0
+2,289,"very wet",0
+2,290,"very wet",0
+2,291,"very wet",0
+2,292,"very wet",0.96
+2,293,"very wet",0.15
+2,294,"very wet",35.68
+2,295,"very wet",0.92
+2,296,"very wet",0.15
+2,297,"very wet",1.88
+2,298,"very wet",15.89
+2,299,"very wet",0.22
+2,300,"very wet",3.1
+2,301,"very wet",0.51
+2,302,"very wet",2.01
+2,303,"very wet",11.66
+2,304,"very wet",0
+2,305,"very wet",0
+2,306,"very wet",0
+2,307,"very wet",0
+2,308,"very wet",0
+2,309,"very wet",0
+2,310,"very wet",0
+2,311,"very wet",0
+2,312,"very wet",0
+2,313,"very wet",0
+2,314,"very wet",0
+2,315,"very wet",0
+2,316,"very wet",0
+2,317,"very wet",0
+2,318,"very wet",0
+2,319,"very wet",0
+2,320,"very wet",0
+2,321,"very wet",0
+2,322,"very wet",0
+2,323,"very wet",0
+2,324,"very wet",0
+2,325,"very wet",0
+2,326,"very wet",0
+2,327,"very wet",0
+2,328,"very wet",0
+2,329,"very wet",0
+2,330,"very wet",0
+2,331,"very wet",0
+2,332,"very wet",0
+2,333,"very wet",0
+2,334,"very wet",0
+2,335,"very wet",0
+2,336,"very wet",0.35
+2,337,"very wet",0
+2,338,"very wet",0
+2,339,"very wet",0
+2,340,"very wet",0
+2,341,"very wet",0
+2,342,"very wet",0
+2,343,"very wet",0
+2,344,"very wet",0
+2,345,"very wet",0
+2,346,"very wet",0
+2,347,"very wet",0
+2,348,"very wet",0
+2,349,"very wet",0
+2,350,"very wet",0
+2,351,"very wet",0
+2,352,"very wet",0
+2,353,"very wet",0
+2,354,"very wet",0
+2,355,"very wet",0
+2,356,"very wet",0
+2,357,"very wet",0
+2,358,"very wet",0
+2,359,"very wet",0
+2,360,"very wet",0
+2,361,"very wet",0
+2,362,"very wet",0
+2,363,"very wet",0
+2,364,"very wet",0
+2,365,"very wet",0
+3,1,"very dry",0
+3,2,"very dry",0
+3,3,"very dry",0
+3,4,"very dry",0
+3,5,"very dry",0
+3,6,"very dry",0
+3,7,"very dry",0
+3,8,"very dry",0
+3,9,"very dry",0
+3,10,"very dry",0
+3,11,"very dry",0
+3,12,"very dry",0
+3,13,"very dry",0
+3,14,"very dry",0
+3,15,"very dry",0
+3,16,"very dry",0
+3,17,"very dry",0
+3,18,"very dry",0
+3,19,"very dry",0
+3,20,"very dry",0
+3,21,"very dry",0
+3,22,"very dry",0
+3,23,"very dry",0
+3,24,"very dry",0
+3,25,"very dry",0
+3,26,"very dry",0
+3,27,"very dry",0
+3,28,"very dry",0
+3,29,"very dry",0
+3,30,"very dry",0
+3,31,"very dry",0
+3,32,"very dry",0
+3,33,"very dry",0
+3,34,"very dry",0
+3,35,"very dry",0
+3,36,"very dry",0
+3,37,"very dry",0
+3,38,"very dry",0
+3,39,"very dry",0
+3,40,"very dry",0
+3,41,"very dry",0
+3,42,"very dry",0
+3,43,"very dry",0
+3,44,"very dry",0
+3,45,"very dry",0
+3,46,"very dry",0
+3,47,"very dry",0
+3,48,"very dry",0
+3,49,"very dry",0
+3,50,"very dry",0
+3,51,"very dry",0
+3,52,"very dry",0
+3,53,"very dry",0
+3,54,"very dry",0
+3,55,"very dry",0
+3,56,"very dry",0
+3,57,"very dry",0
+3,58,"very dry",0
+3,59,"very dry",0
+3,60,"very dry",0
+3,61,"very dry",0
+3,62,"very dry",0
+3,63,"very dry",0
+3,64,"very dry",0
+3,65,"very dry",0
+3,66,"very dry",0
+3,67,"very dry",0
+3,68,"very dry",0
+3,69,"very dry",0
+3,70,"very dry",0
+3,71,"very dry",0
+3,72,"very dry",0
+3,73,"very dry",4.1
+3,74,"very dry",0
+3,75,"very dry",0
+3,76,"very dry",0
+3,77,"very dry",0
+3,78,"very dry",0
+3,79,"very dry",0
+3,80,"very dry",0
+3,81,"very dry",0
+3,82,"very dry",0
+3,83,"very dry",0
+3,84,"very dry",0
+3,85,"very dry",0
+3,86,"very dry",0
+3,87,"very dry",0
+3,88,"very dry",0
+3,89,"very dry",0
+3,90,"very dry",0
+3,91,"very dry",0
+3,92,"very dry",0
+3,93,"very dry",0
+3,94,"very dry",0
+3,95,"very dry",131.61
+3,96,"very dry",0
+3,97,"very dry",0
+3,98,"very dry",0
+3,99,"very dry",0
+3,100,"very dry",0
+3,101,"very dry",0
+3,102,"very dry",0
+3,103,"very dry",0
+3,104,"very dry",0
+3,105,"very dry",0
+3,106,"very dry",0
+3,107,"very dry",0
+3,108,"very dry",0
+3,109,"very dry",0
+3,110,"very dry",0
+3,111,"very dry",0
+3,112,"very dry",0
+3,113,"very dry",0
+3,114,"very dry",0
+3,115,"very dry",0
+3,116,"very dry",0
+3,117,"very dry",0
+3,118,"very dry",0
+3,119,"very dry",21.54
+3,120,"very dry",0
+3,121,"very dry",0
+3,122,"very dry",0
+3,123,"very dry",0
+3,124,"very dry",0
+3,125,"very dry",0
+3,126,"very dry",0
+3,127,"very dry",0
+3,128,"very dry",0
+3,129,"very dry",0
+3,130,"very dry",0
+3,131,"very dry",0
+3,132,"very dry",0
+3,133,"very dry",0
+3,134,"very dry",0
+3,135,"very dry",0
+3,136,"very dry",0
+3,137,"very dry",0
+3,138,"very dry",0
+3,139,"very dry",0
+3,140,"very dry",0
+3,141,"very dry",0
+3,142,"very dry",0
+3,143,"very dry",0
+3,144,"very dry",0
+3,145,"very dry",0
+3,146,"very dry",0
+3,147,"very dry",0
+3,148,"very dry",0
+3,149,"very dry",0
+3,150,"very dry",0
+3,151,"very dry",0
+3,152,"very dry",0
+3,153,"very dry",6.02
+3,154,"very dry",2.22
+3,155,"very dry",1.89
+3,156,"very dry",0
+3,157,"very dry",0
+3,158,"very dry",0
+3,159,"very dry",0
+3,160,"very dry",6.61
+3,161,"very dry",0
+3,162,"very dry",0
+3,163,"very dry",0
+3,164,"very dry",0
+3,165,"very dry",0
+3,166,"very dry",0
+3,167,"very dry",0
+3,168,"very dry",0
+3,169,"very dry",0.26
+3,170,"very dry",2.39
+3,171,"very dry",0.16
+3,172,"very dry",0.16
+3,173,"very dry",5.69
+3,174,"very dry",0.16
+3,175,"very dry",2.98
+3,176,"very dry",20.06
+3,177,"very dry",0.16
+3,178,"very dry",0
+3,179,"very dry",0
+3,180,"very dry",0.16
+3,181,"very dry",1.75
+3,182,"very dry",18.82
+3,183,"very dry",4.51
+3,184,"very dry",3.58
+3,185,"very dry",9.5
+3,186,"very dry",2.49
+3,187,"very dry",21.1
+3,188,"very dry",0.26
+3,189,"very dry",0.16
+3,190,"very dry",2.25
+3,191,"very dry",2.83
+3,192,"very dry",0.16
+3,193,"very dry",23.83
+3,194,"very dry",14.35
+3,195,"very dry",0.26
+3,196,"very dry",5.09
+3,197,"very dry",0.94
+3,198,"very dry",0.27
+3,199,"very dry",0.68
+3,200,"very dry",1.56
+3,201,"very dry",23.6
+3,202,"very dry",0
+3,203,"very dry",75.65
+3,204,"very dry",1.39
+3,205,"very dry",7.23
+3,206,"very dry",0.16
+3,207,"very dry",3.21
+3,208,"very dry",0.16
+3,209,"very dry",0.57
+3,210,"very dry",51.48
+3,211,"very dry",0.16
+3,212,"very dry",26.91
+3,213,"very dry",5.19
+3,214,"very dry",1.38
+3,215,"very dry",0.16
+3,216,"very dry",6.79
+3,217,"very dry",10.91
+3,218,"very dry",0.16
+3,219,"very dry",3.45
+3,220,"very dry",7.02
+3,221,"very dry",2.11
+3,222,"very dry",8.26
+3,223,"very dry",0.88
+3,224,"very dry",2.04
+3,225,"very dry",11.17
+3,226,"very dry",39.75
+3,227,"very dry",0
+3,228,"very dry",0.3
+3,229,"very dry",1.33
+3,230,"very dry",3.18
+3,231,"very dry",0.16
+3,232,"very dry",0.82
+3,233,"very dry",13.3
+3,234,"very dry",0.18
+3,235,"very dry",4.53
+3,236,"very dry",4
+3,237,"very dry",6.82
+3,238,"very dry",2.37
+3,239,"very dry",15.8
+3,240,"very dry",2.77
+3,241,"very dry",2.62
+3,242,"very dry",2.82
+3,243,"very dry",1.16
+3,244,"very dry",36.07
+3,245,"very dry",9.38
+3,246,"very dry",3.06
+3,247,"very dry",0
+3,248,"very dry",2.2
+3,249,"very dry",0.81
+3,250,"very dry",0.17
+3,251,"very dry",0
+3,252,"very dry",0
+3,253,"very dry",0
+3,254,"very dry",1.15
+3,255,"very dry",2.81
+3,256,"very dry",2.11
+3,257,"very dry",0
+3,258,"very dry",0
+3,259,"very dry",0
+3,260,"very dry",0
+3,261,"very dry",0
+3,262,"very dry",0
+3,263,"very dry",0
+3,264,"very dry",0
+3,265,"very dry",0
+3,266,"very dry",0
+3,267,"very dry",0
+3,268,"very dry",0
+3,269,"very dry",0
+3,270,"very dry",0
+3,271,"very dry",0
+3,272,"very dry",0
+3,273,"very dry",0
+3,274,"very dry",0
+3,275,"very dry",0
+3,276,"very dry",0
+3,277,"very dry",0
+3,278,"very dry",0
+3,279,"very dry",0
+3,280,"very dry",0
+3,281,"very dry",0
+3,282,"very dry",0
+3,283,"very dry",0
+3,284,"very dry",0
+3,285,"very dry",0
+3,286,"very dry",0
+3,287,"very dry",0
+3,288,"very dry",0
+3,289,"very dry",0
+3,290,"very dry",0
+3,291,"very dry",0
+3,292,"very dry",0
+3,293,"very dry",0
+3,294,"very dry",0
+3,295,"very dry",0
+3,296,"very dry",0
+3,297,"very dry",0
+3,298,"very dry",0
+3,299,"very dry",0
+3,300,"very dry",0
+3,301,"very dry",0
+3,302,"very dry",0
+3,303,"very dry",0
+3,304,"very dry",0
+3,305,"very dry",0
+3,306,"very dry",0
+3,307,"very dry",0
+3,308,"very dry",0
+3,309,"very dry",0
+3,310,"very dry",0
+3,311,"very dry",0
+3,312,"very dry",0
+3,313,"very dry",0
+3,314,"very dry",0
+3,315,"very dry",0
+3,316,"very dry",0
+3,317,"very dry",0
+3,318,"very dry",0
+3,319,"very dry",0
+3,320,"very dry",0
+3,321,"very dry",0
+3,322,"very dry",0
+3,323,"very dry",0
+3,324,"very dry",0
+3,325,"very dry",0
+3,326,"very dry",0
+3,327,"very dry",0
+3,328,"very dry",0
+3,329,"very dry",0
+3,330,"very dry",0
+3,331,"very dry",0
+3,332,"very dry",0
+3,333,"very dry",0
+3,334,"very dry",0
+3,335,"very dry",0
+3,336,"very dry",0
+3,337,"very dry",0
+3,338,"very dry",0
+3,339,"very dry",0
+3,340,"very dry",0
+3,341,"very dry",0
+3,342,"very dry",0
+3,343,"very dry",0
+3,344,"very dry",0
+3,345,"very dry",0
+3,346,"very dry",0
+3,347,"very dry",0
+3,348,"very dry",0
+3,349,"very dry",0
+3,350,"very dry",0
+3,351,"very dry",0
+3,352,"very dry",0
+3,353,"very dry",0
+3,354,"very dry",0.59
+3,355,"very dry",0
+3,356,"very dry",0
+3,357,"very dry",0
+3,358,"very dry",0
+3,359,"very dry",0
+3,360,"very dry",0
+3,361,"very dry",0
+3,362,"very dry",0
+3,363,"very dry",0
+3,364,"very dry",0
+3,365,"very dry",0
+4,1,"very wet",0
+4,2,"very wet",0
+4,3,"very wet",0
+4,4,"very wet",0
+4,5,"very wet",0
+4,6,"very wet",0
+4,7,"very wet",0
+4,8,"very wet",0
+4,9,"very wet",0
+4,10,"very wet",0
+4,11,"very wet",0
+4,12,"very wet",0
+4,13,"very wet",0
+4,14,"very wet",0
+4,15,"very wet",0
+4,16,"very wet",0
+4,17,"very wet",0
+4,18,"very wet",0
+4,19,"very wet",0
+4,20,"very wet",0
+4,21,"very wet",0
+4,22,"very wet",0
+4,23,"very wet",0
+4,24,"very wet",0
+4,25,"very wet",0
+4,26,"very wet",0
+4,27,"very wet",0
+4,28,"very wet",0
+4,29,"very wet",0
+4,30,"very wet",0
+4,31,"very wet",0
+4,32,"very wet",0
+4,33,"very wet",0
+4,34,"very wet",0
+4,35,"very wet",0
+4,36,"very wet",0
+4,37,"very wet",0
+4,38,"very wet",0
+4,39,"very wet",0
+4,40,"very wet",0
+4,41,"very wet",0
+4,42,"very wet",0
+4,43,"very wet",0
+4,44,"very wet",0
+4,45,"very wet",0
+4,46,"very wet",0
+4,47,"very wet",0
+4,48,"very wet",0
+4,49,"very wet",0
+4,50,"very wet",0
+4,51,"very wet",0
+4,52,"very wet",0
+4,53,"very wet",0
+4,54,"very wet",0
+4,55,"very wet",0
+4,56,"very wet",0
+4,57,"very wet",0
+4,58,"very wet",0
+4,59,"very wet",0
+4,60,"very wet",0
+4,61,"very wet",0
+4,62,"very wet",0
+4,63,"very wet",0
+4,64,"very wet",0
+4,65,"very wet",0
+4,66,"very wet",0
+4,67,"very wet",0
+4,68,"very wet",0
+4,69,"very wet",0
+4,70,"very wet",0
+4,71,"very wet",0
+4,72,"very wet",0
+4,73,"very wet",0
+4,74,"very wet",0
+4,75,"very wet",0
+4,76,"very wet",0
+4,77,"very wet",0
+4,78,"very wet",0
+4,79,"very wet",0
+4,80,"very wet",0
+4,81,"very wet",0
+4,82,"very wet",0
+4,83,"very wet",0
+4,84,"very wet",0
+4,85,"very wet",0
+4,86,"very wet",0
+4,87,"very wet",0
+4,88,"very wet",0
+4,89,"very wet",0
+4,90,"very wet",0
+4,91,"very wet",0
+4,92,"very wet",0
+4,93,"very wet",0
+4,94,"very wet",0
+4,95,"very wet",0
+4,96,"very wet",0
+4,97,"very wet",0
+4,98,"very wet",0
+4,99,"very wet",0
+4,100,"very wet",0
+4,101,"very wet",0
+4,102,"very wet",0
+4,103,"very wet",0
+4,104,"very wet",0
+4,105,"very wet",8.37
+4,106,"very wet",0
+4,107,"very wet",0
+4,108,"very wet",0
+4,109,"very wet",0
+4,110,"very wet",0
+4,111,"very wet",0
+4,112,"very wet",0
+4,113,"very wet",0
+4,114,"very wet",0
+4,115,"very wet",0
+4,116,"very wet",0
+4,117,"very wet",0
+4,118,"very wet",0
+4,119,"very wet",0
+4,120,"very wet",0
+4,121,"very wet",0
+4,122,"very wet",0
+4,123,"very wet",0
+4,124,"very wet",0
+4,125,"very wet",0
+4,126,"very wet",0
+4,127,"very wet",0
+4,128,"very wet",0
+4,129,"very wet",0
+4,130,"very wet",0
+4,131,"very wet",0
+4,132,"very wet",0
+4,133,"very wet",0
+4,134,"very wet",0
+4,135,"very wet",0
+4,136,"very wet",0
+4,137,"very wet",0
+4,138,"very wet",0
+4,139,"very wet",0
+4,140,"very wet",0
+4,141,"very wet",0
+4,142,"very wet",0
+4,143,"very wet",0
+4,144,"very wet",0
+4,145,"very wet",0
+4,146,"very wet",0
+4,147,"very wet",0
+4,148,"very wet",0
+4,149,"very wet",0
+4,150,"very wet",0
+4,151,"very wet",0
+4,152,"very wet",0
+4,153,"very wet",0
+4,154,"very wet",0
+4,155,"very wet",0
+4,156,"very wet",0
+4,157,"very wet",0
+4,158,"very wet",0
+4,159,"very wet",3.27
+4,160,"very wet",2.62
+4,161,"very wet",1.03
+4,162,"very wet",0.14
+4,163,"very wet",2.66
+4,164,"very wet",0.14
+4,165,"very wet",22.5
+4,166,"very wet",1.67
+4,167,"very wet",0
+4,168,"very wet",0
+4,169,"very wet",0
+4,170,"very wet",1.24
+4,171,"very wet",8.7
+4,172,"very wet",2.22
+4,173,"very wet",4.26
+4,174,"very wet",0.14
+4,175,"very wet",0.34
+4,176,"very wet",0.98
+4,177,"very wet",12.23
+4,178,"very wet",0
+4,179,"very wet",0.93
+4,180,"very wet",0.88
+4,181,"very wet",0.14
+4,182,"very wet",2.92
+4,183,"very wet",49.03
+4,184,"very wet",28.75
+4,185,"very wet",0.56
+4,186,"very wet",1.72
+4,187,"very wet",1.8
+4,188,"very wet",32.6
+4,189,"very wet",26.23
+4,190,"very wet",17.65
+4,191,"very wet",36.28
+4,192,"very wet",58.22
+4,193,"very wet",24.37
+4,194,"very wet",0.22
+4,195,"very wet",12.01
+4,196,"very wet",0.29
+4,197,"very wet",1.71
+4,198,"very wet",9.99
+4,199,"very wet",9.39
+4,200,"very wet",7.81
+4,201,"very wet",12.62
+4,202,"very wet",35.74
+4,203,"very wet",0.14
+4,204,"very wet",178.31
+4,205,"very wet",10.69
+4,206,"very wet",0.14
+4,207,"very wet",12.66
+4,208,"very wet",0
+4,209,"very wet",0
+4,210,"very wet",4.29
+4,211,"very wet",0.64
+4,212,"very wet",6.24
+4,213,"very wet",0.4
+4,214,"very wet",0.14
+4,215,"very wet",3.75
+4,216,"very wet",0.14
+4,217,"very wet",224.19
+4,218,"very wet",0.14
+4,219,"very wet",8.92
+4,220,"very wet",19.46
+4,221,"very wet",1.8
+4,222,"very wet",0.14
+4,223,"very wet",37.77
+4,224,"very wet",0.14
+4,225,"very wet",7.36
+4,226,"very wet",0.3
+4,227,"very wet",1.67
+4,228,"very wet",4.36
+4,229,"very wet",1.14
+4,230,"very wet",28.12
+4,231,"very wet",8.21
+4,232,"very wet",9.01
+4,233,"very wet",1.46
+4,234,"very wet",65.97
+4,235,"very wet",0.14
+4,236,"very wet",23.43
+4,237,"very wet",14.55
+4,238,"very wet",148.04
+4,239,"very wet",1.77
+4,240,"very wet",0.14
+4,241,"very wet",6.26
+4,242,"very wet",0.88
+4,243,"very wet",10.82
+4,244,"very wet",8.83
+4,245,"very wet",34.5
+4,246,"very wet",0.44
+4,247,"very wet",4.2
+4,248,"very wet",0.14
+4,249,"very wet",0.14
+4,250,"very wet",0
+4,251,"very wet",13.65
+4,252,"very wet",0
+4,253,"very wet",1.31
+4,254,"very wet",0.14
+4,255,"very wet",13.94
+4,256,"very wet",0.14
+4,257,"very wet",30.85
+4,258,"very wet",1.91
+4,259,"very wet",7.39
+4,260,"very wet",4.37
+4,261,"very wet",7.9
+4,262,"very wet",14.38
+4,263,"very wet",2.65
+4,264,"very wet",0.53
+4,265,"very wet",5.18
+4,266,"very wet",45.21
+4,267,"very wet",2.98
+4,268,"very wet",25.49
+4,269,"very wet",0.14
+4,270,"very wet",15.8
+4,271,"very wet",2.1
+4,272,"very wet",0.55
+4,273,"very wet",0.84
+4,274,"very wet",0
+4,275,"very wet",0
+4,276,"very wet",0
+4,277,"very wet",0
+4,278,"very wet",0
+4,279,"very wet",0
+4,280,"very wet",0
+4,281,"very wet",0
+4,282,"very wet",0
+4,283,"very wet",0
+4,284,"very wet",0
+4,285,"very wet",2.32
+4,286,"very wet",0.14
+4,287,"very wet",1.56
+4,288,"very wet",2.93
+4,289,"very wet",0.35
+4,290,"very wet",0
+4,291,"very wet",0
+4,292,"very wet",0
+4,293,"very wet",0.14
+4,294,"very wet",0.91
+4,295,"very wet",18.91
+4,296,"very wet",1.79
+4,297,"very wet",0.28
+4,298,"very wet",4.97
+4,299,"very wet",0.53
+4,300,"very wet",12.54
+4,301,"very wet",0.62
+4,302,"very wet",46.85
+4,303,"very wet",0.43
+4,304,"very wet",12.13
+4,305,"very wet",0
+4,306,"very wet",0
+4,307,"very wet",0
+4,308,"very wet",0
+4,309,"very wet",0.14
+4,310,"very wet",0.33
+4,311,"very wet",1.7
+4,312,"very wet",21.19
+4,313,"very wet",0
+4,314,"very wet",0
+4,315,"very wet",0
+4,316,"very wet",0
+4,317,"very wet",0
+4,318,"very wet",0
+4,319,"very wet",0
+4,320,"very wet",0
+4,321,"very wet",0
+4,322,"very wet",0
+4,323,"very wet",0
+4,324,"very wet",0
+4,325,"very wet",0
+4,326,"very wet",0
+4,327,"very wet",0
+4,328,"very wet",0
+4,329,"very wet",0
+4,330,"very wet",0
+4,331,"very wet",0
+4,332,"very wet",0
+4,333,"very wet",0
+4,334,"very wet",0
+4,335,"very wet",0
+4,336,"very wet",0
+4,337,"very wet",0
+4,338,"very wet",0
+4,339,"very wet",0
+4,340,"very wet",0
+4,341,"very wet",0
+4,342,"very wet",0
+4,343,"very wet",0
+4,344,"very wet",0
+4,345,"very wet",0
+4,346,"very wet",0
+4,347,"very wet",0
+4,348,"very wet",0
+4,349,"very wet",0
+4,350,"very wet",0
+4,351,"very wet",0
+4,352,"very wet",0
+4,353,"very wet",0
+4,354,"very wet",0
+4,355,"very wet",0
+4,356,"very wet",0
+4,357,"very wet",0
+4,358,"very wet",0
+4,359,"very wet",0
+4,360,"very wet",0
+4,361,"very wet",0
+4,362,"very wet",0
+4,363,"very wet",0
+4,364,"very wet",0
+4,365,"very wet",0
+5,1,"very dry",0
+5,2,"very dry",0
+5,3,"very dry",0
+5,4,"very dry",0
+5,5,"very dry",0
+5,6,"very dry",0
+5,7,"very dry",0
+5,8,"very dry",0
+5,9,"very dry",0
+5,10,"very dry",0
+5,11,"very dry",1.77
+5,12,"very dry",0
+5,13,"very dry",0
+5,14,"very dry",0
+5,15,"very dry",0
+5,16,"very dry",0
+5,17,"very dry",0
+5,18,"very dry",0
+5,19,"very dry",0
+5,20,"very dry",0
+5,21,"very dry",0
+5,22,"very dry",0
+5,23,"very dry",0
+5,24,"very dry",0
+5,25,"very dry",0
+5,26,"very dry",0
+5,27,"very dry",0
+5,28,"very dry",0
+5,29,"very dry",0
+5,30,"very dry",0
+5,31,"very dry",0
+5,32,"very dry",0
+5,33,"very dry",0
+5,34,"very dry",0
+5,35,"very dry",0
+5,36,"very dry",0
+5,37,"very dry",0
+5,38,"very dry",0
+5,39,"very dry",0
+5,40,"very dry",0
+5,41,"very dry",0
+5,42,"very dry",0
+5,43,"very dry",0
+5,44,"very dry",0
+5,45,"very dry",0
+5,46,"very dry",0
+5,47,"very dry",0
+5,48,"very dry",0
+5,49,"very dry",0
+5,50,"very dry",0
+5,51,"very dry",0
+5,52,"very dry",0
+5,53,"very dry",0
+5,54,"very dry",0
+5,55,"very dry",0
+5,56,"very dry",0
+5,57,"very dry",0
+5,58,"very dry",0
+5,59,"very dry",0
+5,60,"very dry",0
+5,61,"very dry",0
+5,62,"very dry",0
+5,63,"very dry",0
+5,64,"very dry",0
+5,65,"very dry",0
+5,66,"very dry",0
+5,67,"very dry",0.13
+5,68,"very dry",0
+5,69,"very dry",0
+5,70,"very dry",0
+5,71,"very dry",0
+5,72,"very dry",0
+5,73,"very dry",0
+5,74,"very dry",0
+5,75,"very dry",0
+5,76,"very dry",0
+5,77,"very dry",0
+5,78,"very dry",0
+5,79,"very dry",0
+5,80,"very dry",0
+5,81,"very dry",0
+5,82,"very dry",0
+5,83,"very dry",0
+5,84,"very dry",0
+5,85,"very dry",0
+5,86,"very dry",0
+5,87,"very dry",0
+5,88,"very dry",0
+5,89,"very dry",0
+5,90,"very dry",0
+5,91,"very dry",0
+5,92,"very dry",0
+5,93,"very dry",0
+5,94,"very dry",0
+5,95,"very dry",0
+5,96,"very dry",0
+5,97,"very dry",0
+5,98,"very dry",0
+5,99,"very dry",0
+5,100,"very dry",0
+5,101,"very dry",0
+5,102,"very dry",0
+5,103,"very dry",0
+5,104,"very dry",0
+5,105,"very dry",0
+5,106,"very dry",0
+5,107,"very dry",0
+5,108,"very dry",0
+5,109,"very dry",0
+5,110,"very dry",0
+5,111,"very dry",0
+5,112,"very dry",0
+5,113,"very dry",0
+5,114,"very dry",0
+5,115,"very dry",0
+5,116,"very dry",0
+5,117,"very dry",0
+5,118,"very dry",0
+5,119,"very dry",0
+5,120,"very dry",0
+5,121,"very dry",0
+5,122,"very dry",0
+5,123,"very dry",0.97
+5,124,"very dry",0
+5,125,"very dry",0
+5,126,"very dry",0
+5,127,"very dry",0
+5,128,"very dry",0
+5,129,"very dry",0
+5,130,"very dry",0
+5,131,"very dry",0
+5,132,"very dry",0
+5,133,"very dry",0
+5,134,"very dry",0
+5,135,"very dry",0
+5,136,"very dry",0
+5,137,"very dry",0
+5,138,"very dry",0
+5,139,"very dry",0
+5,140,"very dry",0
+5,141,"very dry",0
+5,142,"very dry",0
+5,143,"very dry",0
+5,144,"very dry",0
+5,145,"very dry",0
+5,146,"very dry",0
+5,147,"very dry",0
+5,148,"very dry",0
+5,149,"very dry",0
+5,150,"very dry",0
+5,151,"very dry",0
+5,152,"very dry",0
+5,153,"very dry",0.24
+5,154,"very dry",0.13
+5,155,"very dry",1.56
+5,156,"very dry",0
+5,157,"very dry",0
+5,158,"very dry",0
+5,159,"very dry",0
+5,160,"very dry",1.18
+5,161,"very dry",0
+5,162,"very dry",0
+5,163,"very dry",0
+5,164,"very dry",3.74
+5,165,"very dry",0.13
+5,166,"very dry",0.29
+5,167,"very dry",28.06
+5,168,"very dry",4.33
+5,169,"very dry",1.35
+5,170,"very dry",0.13
+5,171,"very dry",2.84
+5,172,"very dry",0
+5,173,"very dry",0
+5,174,"very dry",0
+5,175,"very dry",0
+5,176,"very dry",0
+5,177,"very dry",1.24
+5,178,"very dry",0.84
+5,179,"very dry",3.31
+5,180,"very dry",0.97
+5,181,"very dry",1.23
+5,182,"very dry",6.18
+5,183,"very dry",1.02
+5,184,"very dry",0.13
+5,185,"very dry",0.28
+5,186,"very dry",0.46
+5,187,"very dry",32.91
+5,188,"very dry",14.22
+5,189,"very dry",0
+5,190,"very dry",0.14
+5,191,"very dry",3.46
+5,192,"very dry",2.19
+5,193,"very dry",0.13
+5,194,"very dry",1.28
+5,195,"very dry",3.23
+5,196,"very dry",1.58
+5,197,"very dry",55.18
+5,198,"very dry",5.61
+5,199,"very dry",0.37
+5,200,"very dry",10.41
+5,201,"very dry",7.54
+5,202,"very dry",16.89
+5,203,"very dry",0.16
+5,204,"very dry",15.28
+5,205,"very dry",3.86
+5,206,"very dry",1.34
+5,207,"very dry",1.53
+5,208,"very dry",1.69
+5,209,"very dry",3.13
+5,210,"very dry",0.13
+5,211,"very dry",6.7
+5,212,"very dry",0.44
+5,213,"very dry",9.4
+5,214,"very dry",4.35
+5,215,"very dry",32.31
+5,216,"very dry",1.12
+5,217,"very dry",31.58
+5,218,"very dry",12.97
+5,219,"very dry",0.13
+5,220,"very dry",6.33
+5,221,"very dry",13.47
+5,222,"very dry",6.09
+5,223,"very dry",0.65
+5,224,"very dry",3.3
+5,225,"very dry",3.61
+5,226,"very dry",0.7
+5,227,"very dry",7.11
+5,228,"very dry",2.74
+5,229,"very dry",15.26
+5,230,"very dry",3.54
+5,231,"very dry",25.61
+5,232,"very dry",61.52
+5,233,"very dry",0.84
+5,234,"very dry",55.41
+5,235,"very dry",1.42
+5,236,"very dry",1.46
+5,237,"very dry",0.19
+5,238,"very dry",0.13
+5,239,"very dry",20.03
+5,240,"very dry",12.95
+5,241,"very dry",0.86
+5,242,"very dry",0
+5,243,"very dry",0
+5,244,"very dry",0
+5,245,"very dry",0
+5,246,"very dry",0
+5,247,"very dry",8.18
+5,248,"very dry",1.3
+5,249,"very dry",2.3
+5,250,"very dry",46.93
+5,251,"very dry",0
+5,252,"very dry",0
+5,253,"very dry",18.95
+5,254,"very dry",0.56
+5,255,"very dry",0.9
+5,256,"very dry",3.87
+5,257,"very dry",3.72
+5,258,"very dry",1.35
+5,259,"very dry",0
+5,260,"very dry",1.8
+5,261,"very dry",9.31
+5,262,"very dry",17.07
+5,263,"very dry",0
+5,264,"very dry",0
+5,265,"very dry",0
+5,266,"very dry",0.92
+5,267,"very dry",1.28
+5,268,"very dry",6.34
+5,269,"very dry",0
+5,270,"very dry",0
+5,271,"very dry",0
+5,272,"very dry",0
+5,273,"very dry",0
+5,274,"very dry",0
+5,275,"very dry",0
+5,276,"very dry",0
+5,277,"very dry",0
+5,278,"very dry",0
+5,279,"very dry",0
+5,280,"very dry",0
+5,281,"very dry",0
+5,282,"very dry",0
+5,283,"very dry",0
+5,284,"very dry",0
+5,285,"very dry",0
+5,286,"very dry",0
+5,287,"very dry",0
+5,288,"very dry",0
+5,289,"very dry",0
+5,290,"very dry",0
+5,291,"very dry",0
+5,292,"very dry",0
+5,293,"very dry",0
+5,294,"very dry",0
+5,295,"very dry",0
+5,296,"very dry",0
+5,297,"very dry",0
+5,298,"very dry",0
+5,299,"very dry",0
+5,300,"very dry",0
+5,301,"very dry",0
+5,302,"very dry",0
+5,303,"very dry",0
+5,304,"very dry",0
+5,305,"very dry",0
+5,306,"very dry",0
+5,307,"very dry",0
+5,308,"very dry",0
+5,309,"very dry",0
+5,310,"very dry",0
+5,311,"very dry",0
+5,312,"very dry",0
+5,313,"very dry",0
+5,314,"very dry",0
+5,315,"very dry",0
+5,316,"very dry",0
+5,317,"very dry",0
+5,318,"very dry",0
+5,319,"very dry",0
+5,320,"very dry",0
+5,321,"very dry",0
+5,322,"very dry",0
+5,323,"very dry",0
+5,324,"very dry",7.38
+5,325,"very dry",0
+5,326,"very dry",0
+5,327,"very dry",0
+5,328,"very dry",0
+5,329,"very dry",0
+5,330,"very dry",0
+5,331,"very dry",0
+5,332,"very dry",0
+5,333,"very dry",0
+5,334,"very dry",0
+5,335,"very dry",0
+5,336,"very dry",0
+5,337,"very dry",0
+5,338,"very dry",0
+5,339,"very dry",0
+5,340,"very dry",0
+5,341,"very dry",0
+5,342,"very dry",0
+5,343,"very dry",0
+5,344,"very dry",0
+5,345,"very dry",0
+5,346,"very dry",0
+5,347,"very dry",0
+5,348,"very dry",0
+5,349,"very dry",0
+5,350,"very dry",0
+5,351,"very dry",0
+5,352,"very dry",0
+5,353,"very dry",0
+5,354,"very dry",0
+5,355,"very dry",0
+5,356,"very dry",0
+5,357,"very dry",0
+5,358,"very dry",0
+5,359,"very dry",0
+5,360,"very dry",0
+5,361,"very dry",0
+5,362,"very dry",0
+5,363,"very dry",0
+5,364,"very dry",0
+5,365,"very dry",0
+6,1,"very dry",0
+6,2,"very dry",0
+6,3,"very dry",0
+6,4,"very dry",0
+6,5,"very dry",0
+6,6,"very dry",0
+6,7,"very dry",0
+6,8,"very dry",0
+6,9,"very dry",0
+6,10,"very dry",0
+6,11,"very dry",0
+6,12,"very dry",0
+6,13,"very dry",0
+6,14,"very dry",0
+6,15,"very dry",0
+6,16,"very dry",0
+6,17,"very dry",0
+6,18,"very dry",0
+6,19,"very dry",0
+6,20,"very dry",0
+6,21,"very dry",0
+6,22,"very dry",0
+6,23,"very dry",0
+6,24,"very dry",0
+6,25,"very dry",0
+6,26,"very dry",0
+6,27,"very dry",0
+6,28,"very dry",0
+6,29,"very dry",0
+6,30,"very dry",0
+6,31,"very dry",0
+6,32,"very dry",0
+6,33,"very dry",0
+6,34,"very dry",0
+6,35,"very dry",0
+6,36,"very dry",0
+6,37,"very dry",0
+6,38,"very dry",0
+6,39,"very dry",0
+6,40,"very dry",0
+6,41,"very dry",0
+6,42,"very dry",0
+6,43,"very dry",0
+6,44,"very dry",0
+6,45,"very dry",0
+6,46,"very dry",0
+6,47,"very dry",0
+6,48,"very dry",0
+6,49,"very dry",0
+6,50,"very dry",0
+6,51,"very dry",0
+6,52,"very dry",0
+6,53,"very dry",0
+6,54,"very dry",0
+6,55,"very dry",0
+6,56,"very dry",0
+6,57,"very dry",0
+6,58,"very dry",0
+6,59,"very dry",0
+6,60,"very dry",0
+6,61,"very dry",0
+6,62,"very dry",0
+6,63,"very dry",0
+6,64,"very dry",1.99
+6,65,"very dry",0
+6,66,"very dry",0
+6,67,"very dry",0
+6,68,"very dry",0
+6,69,"very dry",0
+6,70,"very dry",0
+6,71,"very dry",0
+6,72,"very dry",0
+6,73,"very dry",0
+6,74,"very dry",0
+6,75,"very dry",0
+6,76,"very dry",0
+6,77,"very dry",0
+6,78,"very dry",0
+6,79,"very dry",0
+6,80,"very dry",0
+6,81,"very dry",0
+6,82,"very dry",0
+6,83,"very dry",0
+6,84,"very dry",0
+6,85,"very dry",0
+6,86,"very dry",0
+6,87,"very dry",0
+6,88,"very dry",0
+6,89,"very dry",0
+6,90,"very dry",0
+6,91,"very dry",0
+6,92,"very dry",0.21
+6,93,"very dry",0
+6,94,"very dry",0
+6,95,"very dry",0
+6,96,"very dry",0
+6,97,"very dry",0
+6,98,"very dry",0
+6,99,"very dry",0
+6,100,"very dry",0
+6,101,"very dry",0
+6,102,"very dry",0
+6,103,"very dry",0
+6,104,"very dry",0
+6,105,"very dry",0
+6,106,"very dry",0
+6,107,"very dry",0
+6,108,"very dry",0
+6,109,"very dry",0
+6,110,"very dry",0
+6,111,"very dry",0
+6,112,"very dry",0
+6,113,"very dry",0
+6,114,"very dry",0
+6,115,"very dry",0
+6,116,"very dry",0
+6,117,"very dry",0
+6,118,"very dry",0
+6,119,"very dry",0
+6,120,"very dry",0
+6,121,"very dry",0
+6,122,"very dry",0
+6,123,"very dry",0
+6,124,"very dry",0
+6,125,"very dry",0
+6,126,"very dry",0
+6,127,"very dry",0
+6,128,"very dry",0
+6,129,"very dry",0
+6,130,"very dry",0
+6,131,"very dry",0
+6,132,"very dry",0
+6,133,"very dry",0
+6,134,"very dry",0
+6,135,"very dry",0
+6,136,"very dry",0
+6,137,"very dry",0
+6,138,"very dry",0
+6,139,"very dry",0
+6,140,"very dry",0
+6,141,"very dry",0
+6,142,"very dry",0
+6,143,"very dry",0
+6,144,"very dry",0
+6,145,"very dry",0
+6,146,"very dry",0
+6,147,"very dry",0
+6,148,"very dry",0
+6,149,"very dry",0
+6,150,"very dry",0
+6,151,"very dry",0
+6,152,"very dry",0
+6,153,"very dry",0
+6,154,"very dry",6.73
+6,155,"very dry",1.82
+6,156,"very dry",5.77
+6,157,"very dry",12.27
+6,158,"very dry",0
+6,159,"very dry",18.87
+6,160,"very dry",0.21
+6,161,"very dry",2.87
+6,162,"very dry",1.18
+6,163,"very dry",0.21
+6,164,"very dry",0
+6,165,"very dry",0
+6,166,"very dry",0
+6,167,"very dry",0
+6,168,"very dry",0.5
+6,169,"very dry",0.83
+6,170,"very dry",0
+6,171,"very dry",0
+6,172,"very dry",0
+6,173,"very dry",0
+6,174,"very dry",0
+6,175,"very dry",0
+6,176,"very dry",0
+6,177,"very dry",0
+6,178,"very dry",0
+6,179,"very dry",0
+6,180,"very dry",0
+6,181,"very dry",0
+6,182,"very dry",0
+6,183,"very dry",0
+6,184,"very dry",6.67
+6,185,"very dry",60.1
+6,186,"very dry",3.45
+6,187,"very dry",4.52
+6,188,"very dry",7.62
+6,189,"very dry",0.21
+6,190,"very dry",1.36
+6,191,"very dry",9.33
+6,192,"very dry",0.37
+6,193,"very dry",9.36
+6,194,"very dry",18.7
+6,195,"very dry",5.36
+6,196,"very dry",0.92
+6,197,"very dry",34.68
+6,198,"very dry",18
+6,199,"very dry",1.63
+6,200,"very dry",0.21
+6,201,"very dry",13.56
+6,202,"very dry",2.87
+6,203,"very dry",1.2
+6,204,"very dry",0
+6,205,"very dry",0
+6,206,"very dry",0
+6,207,"very dry",0.25
+6,208,"very dry",0.7
+6,209,"very dry",11.6
+6,210,"very dry",0.21
+6,211,"very dry",0
+6,212,"very dry",0
+6,213,"very dry",0.26
+6,214,"very dry",9.54
+6,215,"very dry",0.47
+6,216,"very dry",0.21
+6,217,"very dry",0
+6,218,"very dry",0
+6,219,"very dry",0
+6,220,"very dry",1.03
+6,221,"very dry",20.25
+6,222,"very dry",2.14
+6,223,"very dry",0.21
+6,224,"very dry",0.46
+6,225,"very dry",0
+6,226,"very dry",0
+6,227,"very dry",3.28
+6,228,"very dry",0.21
+6,229,"very dry",0.21
+6,230,"very dry",0.21
+6,231,"very dry",0.21
+6,232,"very dry",3.32
+6,233,"very dry",0.21
+6,234,"very dry",0.64
+6,235,"very dry",7.25
+6,236,"very dry",0.21
+6,237,"very dry",1.15
+6,238,"very dry",0.21
+6,239,"very dry",4.83
+6,240,"very dry",0.21
+6,241,"very dry",0.23
+6,242,"very dry",6.79
+6,243,"very dry",0
+6,244,"very dry",0
+6,245,"very dry",0.21
+6,246,"very dry",1.92
+6,247,"very dry",0
+6,248,"very dry",0
+6,249,"very dry",0.21
+6,250,"very dry",1.34
+6,251,"very dry",0.21
+6,252,"very dry",0.21
+6,253,"very dry",177.02
+6,254,"very dry",6.19
+6,255,"very dry",1.14
+6,256,"very dry",3.82
+6,257,"very dry",2.58
+6,258,"very dry",0.21
+6,259,"very dry",0.21
+6,260,"very dry",0
+6,261,"very dry",0
+6,262,"very dry",0
+6,263,"very dry",0
+6,264,"very dry",79.81
+6,265,"very dry",19.61
+6,266,"very dry",0.73
+6,267,"very dry",28.04
+6,268,"very dry",0
+6,269,"very dry",2.88
+6,270,"very dry",18.89
+6,271,"very dry",0.21
+6,272,"very dry",0.21
+6,273,"very dry",28.04
+6,274,"very dry",0
+6,275,"very dry",0
+6,276,"very dry",0
+6,277,"very dry",0
+6,278,"very dry",0
+6,279,"very dry",0
+6,280,"very dry",0
+6,281,"very dry",0
+6,282,"very dry",0
+6,283,"very dry",0
+6,284,"very dry",7.03
+6,285,"very dry",0
+6,286,"very dry",0
+6,287,"very dry",0
+6,288,"very dry",0
+6,289,"very dry",0
+6,290,"very dry",0
+6,291,"very dry",0
+6,292,"very dry",0
+6,293,"very dry",0
+6,294,"very dry",0
+6,295,"very dry",0
+6,296,"very dry",0
+6,297,"very dry",0
+6,298,"very dry",0
+6,299,"very dry",0
+6,300,"very dry",0
+6,301,"very dry",0
+6,302,"very dry",0
+6,303,"very dry",0
+6,304,"very dry",0
+6,305,"very dry",0
+6,306,"very dry",0
+6,307,"very dry",0
+6,308,"very dry",0
+6,309,"very dry",0
+6,310,"very dry",0
+6,311,"very dry",0
+6,312,"very dry",0
+6,313,"very dry",0
+6,314,"very dry",0
+6,315,"very dry",0
+6,316,"very dry",0
+6,317,"very dry",0
+6,318,"very dry",0
+6,319,"very dry",0
+6,320,"very dry",0
+6,321,"very dry",0
+6,322,"very dry",0
+6,323,"very dry",0
+6,324,"very dry",0
+6,325,"very dry",0
+6,326,"very dry",0
+6,327,"very dry",0
+6,328,"very dry",0
+6,329,"very dry",0
+6,330,"very dry",0
+6,331,"very dry",0
+6,332,"very dry",0
+6,333,"very dry",0
+6,334,"very dry",0
+6,335,"very dry",0
+6,336,"very dry",0
+6,337,"very dry",0
+6,338,"very dry",0
+6,339,"very dry",0
+6,340,"very dry",0
+6,341,"very dry",0
+6,342,"very dry",0
+6,343,"very dry",0
+6,344,"very dry",0
+6,345,"very dry",0
+6,346,"very dry",0
+6,347,"very dry",0
+6,348,"very dry",0
+6,349,"very dry",0
+6,350,"very dry",0
+6,351,"very dry",0
+6,352,"very dry",0
+6,353,"very dry",0
+6,354,"very dry",0
+6,355,"very dry",0
+6,356,"very dry",0
+6,357,"very dry",0
+6,358,"very dry",0
+6,359,"very dry",0
+6,360,"very dry",0
+6,361,"very dry",0
+6,362,"very dry",0
+6,363,"very dry",0
+6,364,"very dry",0
+6,365,"very dry",0
+7,1,"wet",0
+7,2,"wet",0
+7,3,"wet",0
+7,4,"wet",0
+7,5,"wet",0
+7,6,"wet",0
+7,7,"wet",0
+7,8,"wet",0
+7,9,"wet",0
+7,10,"wet",0
+7,11,"wet",0
+7,12,"wet",0
+7,13,"wet",0
+7,14,"wet",0
+7,15,"wet",0
+7,16,"wet",0
+7,17,"wet",0
+7,18,"wet",0
+7,19,"wet",0
+7,20,"wet",0
+7,21,"wet",0
+7,22,"wet",0
+7,23,"wet",0
+7,24,"wet",0
+7,25,"wet",0
+7,26,"wet",0
+7,27,"wet",0
+7,28,"wet",0
+7,29,"wet",0
+7,30,"wet",0
+7,31,"wet",0
+7,32,"wet",0
+7,33,"wet",0
+7,34,"wet",0
+7,35,"wet",0
+7,36,"wet",0
+7,37,"wet",0
+7,38,"wet",0
+7,39,"wet",0
+7,40,"wet",0
+7,41,"wet",0
+7,42,"wet",0
+7,43,"wet",0
+7,44,"wet",0
+7,45,"wet",0
+7,46,"wet",0
+7,47,"wet",0
+7,48,"wet",0
+7,49,"wet",0
+7,50,"wet",0
+7,51,"wet",0
+7,52,"wet",0
+7,53,"wet",0
+7,54,"wet",0
+7,55,"wet",0
+7,56,"wet",0
+7,57,"wet",0
+7,58,"wet",0
+7,59,"wet",0
+7,60,"wet",0
+7,61,"wet",0
+7,62,"wet",0
+7,63,"wet",0
+7,64,"wet",0
+7,65,"wet",0
+7,66,"wet",0
+7,67,"wet",0
+7,68,"wet",0
+7,69,"wet",0
+7,70,"wet",0
+7,71,"wet",0
+7,72,"wet",0
+7,73,"wet",0
+7,74,"wet",0
+7,75,"wet",0
+7,76,"wet",0
+7,77,"wet",0
+7,78,"wet",0
+7,79,"wet",0
+7,80,"wet",0
+7,81,"wet",0
+7,82,"wet",0
+7,83,"wet",0
+7,84,"wet",0
+7,85,"wet",0
+7,86,"wet",0
+7,87,"wet",0
+7,88,"wet",0
+7,89,"wet",0
+7,90,"wet",0
+7,91,"wet",0
+7,92,"wet",0
+7,93,"wet",1.29
+7,94,"wet",0.89
+7,95,"wet",0.34
+7,96,"wet",0
+7,97,"wet",0
+7,98,"wet",0
+7,99,"wet",0
+7,100,"wet",0
+7,101,"wet",0
+7,102,"wet",0
+7,103,"wet",0
+7,104,"wet",0
+7,105,"wet",0
+7,106,"wet",0
+7,107,"wet",0
+7,108,"wet",0
+7,109,"wet",0
+7,110,"wet",0
+7,111,"wet",0
+7,112,"wet",0
+7,113,"wet",0
+7,114,"wet",0
+7,115,"wet",0
+7,116,"wet",0
+7,117,"wet",0
+7,118,"wet",0
+7,119,"wet",0
+7,120,"wet",0
+7,121,"wet",0
+7,122,"wet",0
+7,123,"wet",0
+7,124,"wet",0
+7,125,"wet",0
+7,126,"wet",0
+7,127,"wet",0
+7,128,"wet",0
+7,129,"wet",0
+7,130,"wet",0
+7,131,"wet",0
+7,132,"wet",0
+7,133,"wet",0
+7,134,"wet",0
+7,135,"wet",0
+7,136,"wet",0
+7,137,"wet",0
+7,138,"wet",0
+7,139,"wet",0
+7,140,"wet",0
+7,141,"wet",0
+7,142,"wet",0
+7,143,"wet",0
+7,144,"wet",0
+7,145,"wet",0
+7,146,"wet",0
+7,147,"wet",0
+7,148,"wet",0
+7,149,"wet",0
+7,150,"wet",0
+7,151,"wet",0
+7,152,"wet",0
+7,153,"wet",0
+7,154,"wet",9.7
+7,155,"wet",6.54
+7,156,"wet",6.68
+7,157,"wet",6.83
+7,158,"wet",0
+7,159,"wet",0
+7,160,"wet",0
+7,161,"wet",0
+7,162,"wet",0
+7,163,"wet",0
+7,164,"wet",0
+7,165,"wet",0
+7,166,"wet",1.34
+7,167,"wet",1.85
+7,168,"wet",0.14
+7,169,"wet",7.12
+7,170,"wet",0.14
+7,171,"wet",0.97
+7,172,"wet",8.43
+7,173,"wet",2.95
+7,174,"wet",2.85
+7,175,"wet",0
+7,176,"wet",0
+7,177,"wet",0
+7,178,"wet",0
+7,179,"wet",1.2
+7,180,"wet",0.56
+7,181,"wet",0.14
+7,182,"wet",17.75
+7,183,"wet",47.95
+7,184,"wet",100.55
+7,185,"wet",41.76
+7,186,"wet",35.2
+7,187,"wet",0.14
+7,188,"wet",6.3
+7,189,"wet",0.14
+7,190,"wet",20.68
+7,191,"wet",94.09
+7,192,"wet",25.66
+7,193,"wet",9.35
+7,194,"wet",21.08
+7,195,"wet",1.51
+7,196,"wet",0.27
+7,197,"wet",3.27
+7,198,"wet",6.87
+7,199,"wet",48.12
+7,200,"wet",18.49
+7,201,"wet",5.1
+7,202,"wet",0.66
+7,203,"wet",116.99
+7,204,"wet",41.05
+7,205,"wet",13.54
+7,206,"wet",2.99
+7,207,"wet",8.35
+7,208,"wet",6.35
+7,209,"wet",0.54
+7,210,"wet",3.38
+7,211,"wet",26.84
+7,212,"wet",7.44
+7,213,"wet",0.14
+7,214,"wet",1.47
+7,215,"wet",38.38
+7,216,"wet",15.88
+7,217,"wet",0.15
+7,218,"wet",1.07
+7,219,"wet",27.29
+7,220,"wet",0.14
+7,221,"wet",1.28
+7,222,"wet",23.75
+7,223,"wet",5.44
+7,224,"wet",5.87
+7,225,"wet",2.44
+7,226,"wet",34.59
+7,227,"wet",19.37
+7,228,"wet",1.5
+7,229,"wet",19.07
+7,230,"wet",50.65
+7,231,"wet",0.14
+7,232,"wet",0.14
+7,233,"wet",4.75
+7,234,"wet",0.24
+7,235,"wet",0.87
+7,236,"wet",0
+7,237,"wet",0
+7,238,"wet",0.14
+7,239,"wet",13.38
+7,240,"wet",3.66
+7,241,"wet",3.11
+7,242,"wet",0.79
+7,243,"wet",3.99
+7,244,"wet",4.41
+7,245,"wet",9.05
+7,246,"wet",60.43
+7,247,"wet",9.33
+7,248,"wet",1.13
+7,249,"wet",0.14
+7,250,"wet",0
+7,251,"wet",0
+7,252,"wet",0
+7,253,"wet",0
+7,254,"wet",0
+7,255,"wet",30.77
+7,256,"wet",10.61
+7,257,"wet",0
+7,258,"wet",0
+7,259,"wet",0
+7,260,"wet",8.91
+7,261,"wet",2
+7,262,"wet",5.84
+7,263,"wet",21.77
+7,264,"wet",0.14
+7,265,"wet",1.77
+7,266,"wet",0.3
+7,267,"wet",0
+7,268,"wet",0
+7,269,"wet",0
+7,270,"wet",0
+7,271,"wet",0
+7,272,"wet",71.75
+7,273,"wet",0
+7,274,"wet",0
+7,275,"wet",0
+7,276,"wet",0
+7,277,"wet",0
+7,278,"wet",0
+7,279,"wet",0
+7,280,"wet",0
+7,281,"wet",0
+7,282,"wet",0
+7,283,"wet",0
+7,284,"wet",0
+7,285,"wet",0
+7,286,"wet",0
+7,287,"wet",0
+7,288,"wet",7.48
+7,289,"wet",10.7
+7,290,"wet",0.14
+7,291,"wet",0
+7,292,"wet",0
+7,293,"wet",0
+7,294,"wet",0
+7,295,"wet",0
+7,296,"wet",0
+7,297,"wet",0
+7,298,"wet",0.14
+7,299,"wet",1.95
+7,300,"wet",5.8
+7,301,"wet",12.23
+7,302,"wet",5.91
+7,303,"wet",0
+7,304,"wet",0
+7,305,"wet",0
+7,306,"wet",0
+7,307,"wet",0
+7,308,"wet",0
+7,309,"wet",0
+7,310,"wet",0
+7,311,"wet",0
+7,312,"wet",0
+7,313,"wet",0
+7,314,"wet",0
+7,315,"wet",0
+7,316,"wet",0
+7,317,"wet",0
+7,318,"wet",0
+7,319,"wet",0
+7,320,"wet",0
+7,321,"wet",0
+7,322,"wet",0
+7,323,"wet",0
+7,324,"wet",0
+7,325,"wet",0
+7,326,"wet",0
+7,327,"wet",0
+7,328,"wet",0
+7,329,"wet",0
+7,330,"wet",0
+7,331,"wet",0
+7,332,"wet",0
+7,333,"wet",0
+7,334,"wet",0
+7,335,"wet",0
+7,336,"wet",0
+7,337,"wet",0
+7,338,"wet",0
+7,339,"wet",0
+7,340,"wet",0
+7,341,"wet",0
+7,342,"wet",0
+7,343,"wet",0
+7,344,"wet",0
+7,345,"wet",0
+7,346,"wet",0
+7,347,"wet",0
+7,348,"wet",0
+7,349,"wet",0
+7,350,"wet",0
+7,351,"wet",0
+7,352,"wet",0
+7,353,"wet",0
+7,354,"wet",0
+7,355,"wet",0
+7,356,"wet",0
+7,357,"wet",0
+7,358,"wet",0
+7,359,"wet",0
+7,360,"wet",0
+7,361,"wet",0
+7,362,"wet",0
+7,363,"wet",0
+7,364,"wet",0
+7,365,"wet",0
+8,1,"normal",0
+8,2,"normal",0
+8,3,"normal",0
+8,4,"normal",0
+8,5,"normal",0
+8,6,"normal",0
+8,7,"normal",0
+8,8,"normal",0
+8,9,"normal",0
+8,10,"normal",0
+8,11,"normal",0
+8,12,"normal",0
+8,13,"normal",0
+8,14,"normal",0
+8,15,"normal",0
+8,16,"normal",0
+8,17,"normal",0
+8,18,"normal",0
+8,19,"normal",0
+8,20,"normal",0
+8,21,"normal",0
+8,22,"normal",0
+8,23,"normal",0
+8,24,"normal",0
+8,25,"normal",0
+8,26,"normal",0
+8,27,"normal",0
+8,28,"normal",0
+8,29,"normal",0
+8,30,"normal",0
+8,31,"normal",0
+8,32,"normal",0
+8,33,"normal",0
+8,34,"normal",0
+8,35,"normal",0
+8,36,"normal",0
+8,37,"normal",0
+8,38,"normal",0
+8,39,"normal",0
+8,40,"normal",0
+8,41,"normal",0
+8,42,"normal",0
+8,43,"normal",0
+8,44,"normal",0
+8,45,"normal",0
+8,46,"normal",0
+8,47,"normal",0
+8,48,"normal",0
+8,49,"normal",0
+8,50,"normal",0
+8,51,"normal",2.19
+8,52,"normal",0
+8,53,"normal",0
+8,54,"normal",0
+8,55,"normal",0
+8,56,"normal",0
+8,57,"normal",0
+8,58,"normal",0
+8,59,"normal",0
+8,60,"normal",0.9
+8,61,"normal",0
+8,62,"normal",0
+8,63,"normal",0
+8,64,"normal",0
+8,65,"normal",0
+8,66,"normal",0
+8,67,"normal",0
+8,68,"normal",0
+8,69,"normal",0
+8,70,"normal",0
+8,71,"normal",0
+8,72,"normal",0
+8,73,"normal",0
+8,74,"normal",0
+8,75,"normal",0
+8,76,"normal",0
+8,77,"normal",0
+8,78,"normal",0
+8,79,"normal",8.71
+8,80,"normal",0
+8,81,"normal",0
+8,82,"normal",0
+8,83,"normal",0
+8,84,"normal",0
+8,85,"normal",0
+8,86,"normal",0
+8,87,"normal",0
+8,88,"normal",0
+8,89,"normal",0
+8,90,"normal",0
+8,91,"normal",0
+8,92,"normal",0
+8,93,"normal",0
+8,94,"normal",0
+8,95,"normal",0
+8,96,"normal",0
+8,97,"normal",0
+8,98,"normal",0
+8,99,"normal",0
+8,100,"normal",0
+8,101,"normal",0
+8,102,"normal",0
+8,103,"normal",0
+8,104,"normal",0
+8,105,"normal",0
+8,106,"normal",0
+8,107,"normal",0
+8,108,"normal",0
+8,109,"normal",0
+8,110,"normal",0
+8,111,"normal",0
+8,112,"normal",0
+8,113,"normal",0
+8,114,"normal",0
+8,115,"normal",0
+8,116,"normal",0
+8,117,"normal",0
+8,118,"normal",0
+8,119,"normal",0
+8,120,"normal",0
+8,121,"normal",0
+8,122,"normal",0
+8,123,"normal",0
+8,124,"normal",0
+8,125,"normal",0
+8,126,"normal",0
+8,127,"normal",0
+8,128,"normal",0
+8,129,"normal",0
+8,130,"normal",0
+8,131,"normal",0
+8,132,"normal",0
+8,133,"normal",0
+8,134,"normal",0
+8,135,"normal",0
+8,136,"normal",0
+8,137,"normal",0
+8,138,"normal",0
+8,139,"normal",0
+8,140,"normal",0
+8,141,"normal",0
+8,142,"normal",0
+8,143,"normal",0
+8,144,"normal",0
+8,145,"normal",0
+8,146,"normal",0
+8,147,"normal",0
+8,148,"normal",0
+8,149,"normal",0
+8,150,"normal",0
+8,151,"normal",0
+8,152,"normal",0
+8,153,"normal",0
+8,154,"normal",0
+8,155,"normal",0
+8,156,"normal",0.14
+8,157,"normal",0.14
+8,158,"normal",0.26
+8,159,"normal",123.08
+8,160,"normal",0
+8,161,"normal",0
+8,162,"normal",0
+8,163,"normal",0
+8,164,"normal",0
+8,165,"normal",0
+8,166,"normal",0
+8,167,"normal",2.4
+8,168,"normal",7.18
+8,169,"normal",3.98
+8,170,"normal",0.14
+8,171,"normal",3.09
+8,172,"normal",0.68
+8,173,"normal",0.26
+8,174,"normal",7.75
+8,175,"normal",0.14
+8,176,"normal",17.87
+8,177,"normal",10.76
+8,178,"normal",2.55
+8,179,"normal",0.37
+8,180,"normal",0.94
+8,181,"normal",24.74
+8,182,"normal",1.26
+8,183,"normal",1.57
+8,184,"normal",0.7
+8,185,"normal",1.8
+8,186,"normal",25.15
+8,187,"normal",10.74
+8,188,"normal",33.37
+8,189,"normal",2.99
+8,190,"normal",25.36
+8,191,"normal",8.95
+8,192,"normal",1.65
+8,193,"normal",0.61
+8,194,"normal",31.51
+8,195,"normal",5.34
+8,196,"normal",1.86
+8,197,"normal",2.92
+8,198,"normal",28.11
+8,199,"normal",0.14
+8,200,"normal",0.14
+8,201,"normal",1.57
+8,202,"normal",4.25
+8,203,"normal",8.92
+8,204,"normal",15.36
+8,205,"normal",17.52
+8,206,"normal",0.14
+8,207,"normal",0.24
+8,208,"normal",1.42
+8,209,"normal",28.09
+8,210,"normal",27.95
+8,211,"normal",0.14
+8,212,"normal",0.14
+8,213,"normal",0.14
+8,214,"normal",0.21
+8,215,"normal",2.77
+8,216,"normal",4.99
+8,217,"normal",29.57
+8,218,"normal",3.39
+8,219,"normal",10.92
+8,220,"normal",0.63
+8,221,"normal",5.33
+8,222,"normal",119.18
+8,223,"normal",4.25
+8,224,"normal",18.81
+8,225,"normal",0.14
+8,226,"normal",0.14
+8,227,"normal",6.32
+8,228,"normal",0.14
+8,229,"normal",0.14
+8,230,"normal",4.09
+8,231,"normal",14.86
+8,232,"normal",3.09
+8,233,"normal",6.5
+8,234,"normal",0.14
+8,235,"normal",0.14
+8,236,"normal",3.24
+8,237,"normal",0.78
+8,238,"normal",24.68
+8,239,"normal",6.44
+8,240,"normal",0.14
+8,241,"normal",0.14
+8,242,"normal",31.61
+8,243,"normal",12.73
+8,244,"normal",65.65
+8,245,"normal",0.14
+8,246,"normal",1.21
+8,247,"normal",7.14
+8,248,"normal",3.57
+8,249,"normal",4.31
+8,250,"normal",4.19
+8,251,"normal",14.93
+8,252,"normal",0.14
+8,253,"normal",0.14
+8,254,"normal",4.48
+8,255,"normal",17.92
+8,256,"normal",0.14
+8,257,"normal",1.01
+8,258,"normal",2.2
+8,259,"normal",0.14
+8,260,"normal",61.11
+8,261,"normal",0
+8,262,"normal",0
+8,263,"normal",0
+8,264,"normal",0
+8,265,"normal",0
+8,266,"normal",13.91
+8,267,"normal",14.66
+8,268,"normal",47.96
+8,269,"normal",0
+8,270,"normal",0
+8,271,"normal",0
+8,272,"normal",0
+8,273,"normal",5.09
+8,274,"normal",0.28
+8,275,"normal",0.14
+8,276,"normal",0
+8,277,"normal",0
+8,278,"normal",0
+8,279,"normal",0
+8,280,"normal",0
+8,281,"normal",0
+8,282,"normal",0
+8,283,"normal",0
+8,284,"normal",0
+8,285,"normal",0
+8,286,"normal",0
+8,287,"normal",0
+8,288,"normal",0
+8,289,"normal",0
+8,290,"normal",0
+8,291,"normal",0
+8,292,"normal",0
+8,293,"normal",0
+8,294,"normal",0
+8,295,"normal",0
+8,296,"normal",0
+8,297,"normal",0
+8,298,"normal",0
+8,299,"normal",0
+8,300,"normal",0
+8,301,"normal",0
+8,302,"normal",1.2
+8,303,"normal",0
+8,304,"normal",0
+8,305,"normal",0
+8,306,"normal",0
+8,307,"normal",2.11
+8,308,"normal",0.39
+8,309,"normal",0.16
+8,310,"normal",1.02
+8,311,"normal",0
+8,312,"normal",0
+8,313,"normal",0
+8,314,"normal",0
+8,315,"normal",0
+8,316,"normal",0
+8,317,"normal",0
+8,318,"normal",0
+8,319,"normal",0
+8,320,"normal",0
+8,321,"normal",0
+8,322,"normal",0
+8,323,"normal",0.16
+8,324,"normal",0.74
+8,325,"normal",0.61
+8,326,"normal",1.02
+8,327,"normal",0
+8,328,"normal",0
+8,329,"normal",0
+8,330,"normal",0
+8,331,"normal",0
+8,332,"normal",0
+8,333,"normal",0
+8,334,"normal",0
+8,335,"normal",0
+8,336,"normal",0
+8,337,"normal",0
+8,338,"normal",0
+8,339,"normal",0
+8,340,"normal",0
+8,341,"normal",0
+8,342,"normal",0
+8,343,"normal",0
+8,344,"normal",0
+8,345,"normal",0
+8,346,"normal",0
+8,347,"normal",0
+8,348,"normal",0
+8,349,"normal",0
+8,350,"normal",0
+8,351,"normal",0
+8,352,"normal",0
+8,353,"normal",0
+8,354,"normal",0
+8,355,"normal",0
+8,356,"normal",0
+8,357,"normal",0
+8,358,"normal",0
+8,359,"normal",0
+8,360,"normal",0
+8,361,"normal",4.53
+8,362,"normal",0
+8,363,"normal",0
+8,364,"normal",0
+8,365,"normal",0
+9,1,"dry",0
+9,2,"dry",0.59
+9,3,"dry",0
+9,4,"dry",0
+9,5,"dry",0
+9,6,"dry",0
+9,7,"dry",0
+9,8,"dry",0
+9,9,"dry",0
+9,10,"dry",0
+9,11,"dry",0
+9,12,"dry",0
+9,13,"dry",0
+9,14,"dry",0
+9,15,"dry",0
+9,16,"dry",0
+9,17,"dry",0
+9,18,"dry",0
+9,19,"dry",0
+9,20,"dry",0
+9,21,"dry",0
+9,22,"dry",0
+9,23,"dry",0
+9,24,"dry",0
+9,25,"dry",0
+9,26,"dry",0
+9,27,"dry",0
+9,28,"dry",0
+9,29,"dry",0
+9,30,"dry",0
+9,31,"dry",0
+9,32,"dry",0
+9,33,"dry",0
+9,34,"dry",0
+9,35,"dry",0
+9,36,"dry",0
+9,37,"dry",0
+9,38,"dry",0
+9,39,"dry",0
+9,40,"dry",0
+9,41,"dry",0
+9,42,"dry",0
+9,43,"dry",0
+9,44,"dry",0
+9,45,"dry",0
+9,46,"dry",0
+9,47,"dry",0
+9,48,"dry",0
+9,49,"dry",0
+9,50,"dry",0
+9,51,"dry",0
+9,52,"dry",0
+9,53,"dry",0
+9,54,"dry",0
+9,55,"dry",0
+9,56,"dry",0
+9,57,"dry",0
+9,58,"dry",0
+9,59,"dry",0
+9,60,"dry",0
+9,61,"dry",0
+9,62,"dry",0
+9,63,"dry",0
+9,64,"dry",0
+9,65,"dry",0
+9,66,"dry",0
+9,67,"dry",0
+9,68,"dry",0
+9,69,"dry",0
+9,70,"dry",0
+9,71,"dry",0
+9,72,"dry",0
+9,73,"dry",0
+9,74,"dry",0
+9,75,"dry",0
+9,76,"dry",0
+9,77,"dry",0
+9,78,"dry",0
+9,79,"dry",0
+9,80,"dry",0
+9,81,"dry",0
+9,82,"dry",0
+9,83,"dry",0
+9,84,"dry",0
+9,85,"dry",0
+9,86,"dry",0
+9,87,"dry",0
+9,88,"dry",0
+9,89,"dry",0
+9,90,"dry",0
+9,91,"dry",0
+9,92,"dry",0
+9,93,"dry",3.62
+9,94,"dry",0
+9,95,"dry",0
+9,96,"dry",0
+9,97,"dry",0
+9,98,"dry",4.15
+9,99,"dry",0
+9,100,"dry",0
+9,101,"dry",0
+9,102,"dry",0
+9,103,"dry",0
+9,104,"dry",0
+9,105,"dry",0
+9,106,"dry",0
+9,107,"dry",0
+9,108,"dry",0
+9,109,"dry",0
+9,110,"dry",0
+9,111,"dry",0
+9,112,"dry",0
+9,113,"dry",0
+9,114,"dry",0
+9,115,"dry",0
+9,116,"dry",0
+9,117,"dry",19.5
+9,118,"dry",0
+9,119,"dry",0
+9,120,"dry",0
+9,121,"dry",0
+9,122,"dry",0
+9,123,"dry",0
+9,124,"dry",0
+9,125,"dry",0
+9,126,"dry",0
+9,127,"dry",0
+9,128,"dry",0
+9,129,"dry",0
+9,130,"dry",0.96
+9,131,"dry",0
+9,132,"dry",0
+9,133,"dry",0
+9,134,"dry",0
+9,135,"dry",0
+9,136,"dry",0
+9,137,"dry",0
+9,138,"dry",1.93
+9,139,"dry",2.02
+9,140,"dry",0
+9,141,"dry",0
+9,142,"dry",0
+9,143,"dry",4.25
+9,144,"dry",38.16
+9,145,"dry",0
+9,146,"dry",0
+9,147,"dry",0
+9,148,"dry",0
+9,149,"dry",0
+9,150,"dry",0
+9,151,"dry",0
+9,152,"dry",0
+9,153,"dry",0
+9,154,"dry",1.01
+9,155,"dry",0.83
+9,156,"dry",0.9
+9,157,"dry",0
+9,158,"dry",0
+9,159,"dry",0
+9,160,"dry",0
+9,161,"dry",0
+9,162,"dry",0
+9,163,"dry",0
+9,164,"dry",0
+9,165,"dry",0
+9,166,"dry",0
+9,167,"dry",1.38
+9,168,"dry",0
+9,169,"dry",0
+9,170,"dry",0
+9,171,"dry",7.22
+9,172,"dry",3.15
+9,173,"dry",13.86
+9,174,"dry",0.14
+9,175,"dry",0.14
+9,176,"dry",0
+9,177,"dry",0
+9,178,"dry",0
+9,179,"dry",0
+9,180,"dry",0.14
+9,181,"dry",0.14
+9,182,"dry",0.28
+9,183,"dry",0.14
+9,184,"dry",22.7
+9,185,"dry",0.45
+9,186,"dry",3.07
+9,187,"dry",35.77
+9,188,"dry",4.15
+9,189,"dry",0.14
+9,190,"dry",3.37
+9,191,"dry",41.26
+9,192,"dry",0.23
+9,193,"dry",1.28
+9,194,"dry",0.5
+9,195,"dry",8.45
+9,196,"dry",0.14
+9,197,"dry",0.44
+9,198,"dry",1.9
+9,199,"dry",0.54
+9,200,"dry",9.33
+9,201,"dry",0.94
+9,202,"dry",7.43
+9,203,"dry",0.37
+9,204,"dry",0.14
+9,205,"dry",2.2
+9,206,"dry",0.35
+9,207,"dry",14.53
+9,208,"dry",23.34
+9,209,"dry",56.66
+9,210,"dry",16.09
+9,211,"dry",170.93
+9,212,"dry",7.24
+9,213,"dry",30.21
+9,214,"dry",2.52
+9,215,"dry",13.08
+9,216,"dry",0.43
+9,217,"dry",0.14
+9,218,"dry",50.78
+9,219,"dry",0.14
+9,220,"dry",36.63
+9,221,"dry",0.14
+9,222,"dry",0.14
+9,223,"dry",0.32
+9,224,"dry",25.07
+9,225,"dry",13.48
+9,226,"dry",2.77
+9,227,"dry",7.07
+9,228,"dry",3.49
+9,229,"dry",24.98
+9,230,"dry",1.05
+9,231,"dry",0.14
+9,232,"dry",23.01
+9,233,"dry",0.14
+9,234,"dry",0.46
+9,235,"dry",0.14
+9,236,"dry",2.39
+9,237,"dry",0.82
+9,238,"dry",7.81
+9,239,"dry",1.15
+9,240,"dry",0.24
+9,241,"dry",29.01
+9,242,"dry",15.33
+9,243,"dry",0.65
+9,244,"dry",18.81
+9,245,"dry",6.29
+9,246,"dry",0
+9,247,"dry",0
+9,248,"dry",0
+9,249,"dry",0
+9,250,"dry",0
+9,251,"dry",0
+9,252,"dry",0
+9,253,"dry",0
+9,254,"dry",0
+9,255,"dry",3.82
+9,256,"dry",0.14
+9,257,"dry",0
+9,258,"dry",0
+9,259,"dry",0
+9,260,"dry",0
+9,261,"dry",0
+9,262,"dry",0
+9,263,"dry",0
+9,264,"dry",0
+9,265,"dry",0
+9,266,"dry",0
+9,267,"dry",0
+9,268,"dry",0
+9,269,"dry",0
+9,270,"dry",0
+9,271,"dry",0
+9,272,"dry",0
+9,273,"dry",25.8
+9,274,"dry",0.14
+9,275,"dry",4.81
+9,276,"dry",0
+9,277,"dry",0
+9,278,"dry",0
+9,279,"dry",0
+9,280,"dry",1
+9,281,"dry",2.5
+9,282,"dry",1.32
+9,283,"dry",0.94
+9,284,"dry",0.62
+9,285,"dry",1.06
+9,286,"dry",0.14
+9,287,"dry",1.99
+9,288,"dry",0
+9,289,"dry",0
+9,290,"dry",0
+9,291,"dry",0
+9,292,"dry",0
+9,293,"dry",0
+9,294,"dry",0
+9,295,"dry",0
+9,296,"dry",0
+9,297,"dry",0
+9,298,"dry",0
+9,299,"dry",0
+9,300,"dry",0
+9,301,"dry",0
+9,302,"dry",0
+9,303,"dry",0
+9,304,"dry",0
+9,305,"dry",0
+9,306,"dry",0
+9,307,"dry",0
+9,308,"dry",0
+9,309,"dry",0
+9,310,"dry",0
+9,311,"dry",0
+9,312,"dry",0
+9,313,"dry",0
+9,314,"dry",0
+9,315,"dry",0
+9,316,"dry",0
+9,317,"dry",0
+9,318,"dry",0
+9,319,"dry",0
+9,320,"dry",0
+9,321,"dry",0
+9,322,"dry",0
+9,323,"dry",0
+9,324,"dry",0
+9,325,"dry",0
+9,326,"dry",0
+9,327,"dry",0
+9,328,"dry",0
+9,329,"dry",0
+9,330,"dry",0
+9,331,"dry",0
+9,332,"dry",0
+9,333,"dry",0
+9,334,"dry",0
+9,335,"dry",0
+9,336,"dry",0
+9,337,"dry",0
+9,338,"dry",0
+9,339,"dry",0
+9,340,"dry",0
+9,341,"dry",0
+9,342,"dry",0
+9,343,"dry",0
+9,344,"dry",0
+9,345,"dry",0
+9,346,"dry",0
+9,347,"dry",0
+9,348,"dry",0
+9,349,"dry",0
+9,350,"dry",0
+9,351,"dry",0
+9,352,"dry",0
+9,353,"dry",0
+9,354,"dry",0
+9,355,"dry",0
+9,356,"dry",0
+9,357,"dry",0
+9,358,"dry",0
+9,359,"dry",0
+9,360,"dry",0
+9,361,"dry",0
+9,362,"dry",0
+9,363,"dry",0
+9,364,"dry",0
+9,365,"dry",0
+10,1,"very dry",0
+10,2,"very dry",0
+10,3,"very dry",0
+10,4,"very dry",0
+10,5,"very dry",0
+10,6,"very dry",0
+10,7,"very dry",0
+10,8,"very dry",0
+10,9,"very dry",0
+10,10,"very dry",0
+10,11,"very dry",0
+10,12,"very dry",0
+10,13,"very dry",0
+10,14,"very dry",0
+10,15,"very dry",0
+10,16,"very dry",0
+10,17,"very dry",0
+10,18,"very dry",0
+10,19,"very dry",0
+10,20,"very dry",0
+10,21,"very dry",0
+10,22,"very dry",0
+10,23,"very dry",0
+10,24,"very dry",0
+10,25,"very dry",0
+10,26,"very dry",0
+10,27,"very dry",0
+10,28,"very dry",0
+10,29,"very dry",0
+10,30,"very dry",0
+10,31,"very dry",0
+10,32,"very dry",0
+10,33,"very dry",0
+10,34,"very dry",0
+10,35,"very dry",0
+10,36,"very dry",0
+10,37,"very dry",0
+10,38,"very dry",0
+10,39,"very dry",0
+10,40,"very dry",0
+10,41,"very dry",0
+10,42,"very dry",0
+10,43,"very dry",0
+10,44,"very dry",0
+10,45,"very dry",0
+10,46,"very dry",0
+10,47,"very dry",0
+10,48,"very dry",0
+10,49,"very dry",0
+10,50,"very dry",0
+10,51,"very dry",0
+10,52,"very dry",0
+10,53,"very dry",0
+10,54,"very dry",0
+10,55,"very dry",0
+10,56,"very dry",0
+10,57,"very dry",0
+10,58,"very dry",0
+10,59,"very dry",0
+10,60,"very dry",0
+10,61,"very dry",0
+10,62,"very dry",0
+10,63,"very dry",0
+10,64,"very dry",0
+10,65,"very dry",0
+10,66,"very dry",0
+10,67,"very dry",0
+10,68,"very dry",0
+10,69,"very dry",0
+10,70,"very dry",0
+10,71,"very dry",0
+10,72,"very dry",0
+10,73,"very dry",0
+10,74,"very dry",0
+10,75,"very dry",0
+10,76,"very dry",0
+10,77,"very dry",0
+10,78,"very dry",0
+10,79,"very dry",0
+10,80,"very dry",0
+10,81,"very dry",0
+10,82,"very dry",0.07
+10,83,"very dry",0
+10,84,"very dry",0
+10,85,"very dry",0
+10,86,"very dry",0
+10,87,"very dry",0
+10,88,"very dry",0
+10,89,"very dry",0
+10,90,"very dry",0
+10,91,"very dry",0
+10,92,"very dry",0
+10,93,"very dry",0
+10,94,"very dry",0
+10,95,"very dry",0
+10,96,"very dry",0
+10,97,"very dry",0
+10,98,"very dry",0
+10,99,"very dry",0
+10,100,"very dry",0
+10,101,"very dry",0
+10,102,"very dry",0
+10,103,"very dry",0
+10,104,"very dry",0
+10,105,"very dry",0
+10,106,"very dry",0
+10,107,"very dry",0
+10,108,"very dry",0
+10,109,"very dry",0
+10,110,"very dry",0
+10,111,"very dry",0
+10,112,"very dry",0
+10,113,"very dry",0
+10,114,"very dry",0
+10,115,"very dry",0
+10,116,"very dry",0
+10,117,"very dry",0
+10,118,"very dry",0
+10,119,"very dry",0
+10,120,"very dry",0
+10,121,"very dry",0
+10,122,"very dry",0
+10,123,"very dry",0
+10,124,"very dry",0
+10,125,"very dry",11.07
+10,126,"very dry",0
+10,127,"very dry",0
+10,128,"very dry",0
+10,129,"very dry",0
+10,130,"very dry",0
+10,131,"very dry",0
+10,132,"very dry",0
+10,133,"very dry",0
+10,134,"very dry",0
+10,135,"very dry",0
+10,136,"very dry",0
+10,137,"very dry",0
+10,138,"very dry",0
+10,139,"very dry",0
+10,140,"very dry",0
+10,141,"very dry",0
+10,142,"very dry",0
+10,143,"very dry",0
+10,144,"very dry",0
+10,145,"very dry",0
+10,146,"very dry",0
+10,147,"very dry",0
+10,148,"very dry",0
+10,149,"very dry",0
+10,150,"very dry",0
+10,151,"very dry",0
+10,152,"very dry",3.32
+10,153,"very dry",2.67
+10,154,"very dry",1.12
+10,155,"very dry",4.21
+10,156,"very dry",0.22
+10,157,"very dry",0
+10,158,"very dry",0
+10,159,"very dry",0
+10,160,"very dry",0
+10,161,"very dry",0
+10,162,"very dry",0
+10,163,"very dry",0
+10,164,"very dry",3.8
+10,165,"very dry",0.07
+10,166,"very dry",4.01
+10,167,"very dry",0.07
+10,168,"very dry",0.07
+10,169,"very dry",0.1
+10,170,"very dry",0
+10,171,"very dry",0
+10,172,"very dry",0.8
+10,173,"very dry",0.35
+10,174,"very dry",0
+10,175,"very dry",0
+10,176,"very dry",0
+10,177,"very dry",0
+10,178,"very dry",3.05
+10,179,"very dry",1.43
+10,180,"very dry",0.37
+10,181,"very dry",16.91
+10,182,"very dry",5.94
+10,183,"very dry",4.85
+10,184,"very dry",5.94
+10,185,"very dry",3.98
+10,186,"very dry",0.21
+10,187,"very dry",1.79
+10,188,"very dry",25.91
+10,189,"very dry",0.07
+10,190,"very dry",0.07
+10,191,"very dry",0.07
+10,192,"very dry",1.22
+10,193,"very dry",0.12
+10,194,"very dry",0.1
+10,195,"very dry",0.07
+10,196,"very dry",1.41
+10,197,"very dry",1.37
+10,198,"very dry",3.36
+10,199,"very dry",1.55
+10,200,"very dry",0.25
+10,201,"very dry",0.07
+10,202,"very dry",4.28
+10,203,"very dry",1.72
+10,204,"very dry",25.46
+10,205,"very dry",1.24
+10,206,"very dry",0
+10,207,"very dry",6.84
+10,208,"very dry",0.64
+10,209,"very dry",0.89
+10,210,"very dry",33.39
+10,211,"very dry",4.6
+10,212,"very dry",0.84
+10,213,"very dry",1.99
+10,214,"very dry",0.88
+10,215,"very dry",2.12
+10,216,"very dry",1.31
+10,217,"very dry",0.09
+10,218,"very dry",36.38
+10,219,"very dry",0.07
+10,220,"very dry",4.24
+10,221,"very dry",0.58
+10,222,"very dry",2.18
+10,223,"very dry",0.14
+10,224,"very dry",15.86
+10,225,"very dry",0.07
+10,226,"very dry",0.07
+10,227,"very dry",8.14
+10,228,"very dry",1.84
+10,229,"very dry",1.79
+10,230,"very dry",1.35
+10,231,"very dry",3.1
+10,232,"very dry",104.06
+10,233,"very dry",54.53
+10,234,"very dry",2.98
+10,235,"very dry",0.08
+10,236,"very dry",0.07
+10,237,"very dry",4.97
+10,238,"very dry",0
+10,239,"very dry",0
+10,240,"very dry",0
+10,241,"very dry",0
+10,242,"very dry",2.48
+10,243,"very dry",2.12
+10,244,"very dry",0.07
+10,245,"very dry",0
+10,246,"very dry",0.51
+10,247,"very dry",1.21
+10,248,"very dry",2.36
+10,249,"very dry",5.89
+10,250,"very dry",0
+10,251,"very dry",0
+10,252,"very dry",0
+10,253,"very dry",0
+10,254,"very dry",0
+10,255,"very dry",0
+10,256,"very dry",0
+10,257,"very dry",0
+10,258,"very dry",0
+10,259,"very dry",0
+10,260,"very dry",0
+10,261,"very dry",0
+10,262,"very dry",0
+10,263,"very dry",0
+10,264,"very dry",0
+10,265,"very dry",0
+10,266,"very dry",18.37
+10,267,"very dry",0.07
+10,268,"very dry",1.35
+10,269,"very dry",23.9
+10,270,"very dry",36.19
+10,271,"very dry",0.24
+10,272,"very dry",0
+10,273,"very dry",0
+10,274,"very dry",0
+10,275,"very dry",0
+10,276,"very dry",0
+10,277,"very dry",0
+10,278,"very dry",0
+10,279,"very dry",0
+10,280,"very dry",0
+10,281,"very dry",0
+10,282,"very dry",0
+10,283,"very dry",0
+10,284,"very dry",0
+10,285,"very dry",0
+10,286,"very dry",0
+10,287,"very dry",0
+10,288,"very dry",0
+10,289,"very dry",0
+10,290,"very dry",0
+10,291,"very dry",0
+10,292,"very dry",0
+10,293,"very dry",0
+10,294,"very dry",0
+10,295,"very dry",0
+10,296,"very dry",0
+10,297,"very dry",0
+10,298,"very dry",0
+10,299,"very dry",0
+10,300,"very dry",0
+10,301,"very dry",0
+10,302,"very dry",0
+10,303,"very dry",0
+10,304,"very dry",0
+10,305,"very dry",0
+10,306,"very dry",0
+10,307,"very dry",0
+10,308,"very dry",0
+10,309,"very dry",0
+10,310,"very dry",0
+10,311,"very dry",0
+10,312,"very dry",0
+10,313,"very dry",0
+10,314,"very dry",0
+10,315,"very dry",0
+10,316,"very dry",0
+10,317,"very dry",0
+10,318,"very dry",0
+10,319,"very dry",0
+10,320,"very dry",0
+10,321,"very dry",0
+10,322,"very dry",0
+10,323,"very dry",0
+10,324,"very dry",0
+10,325,"very dry",0
+10,326,"very dry",0
+10,327,"very dry",0
+10,328,"very dry",0
+10,329,"very dry",0
+10,330,"very dry",0
+10,331,"very dry",0
+10,332,"very dry",0
+10,333,"very dry",0
+10,334,"very dry",0
+10,335,"very dry",0
+10,336,"very dry",0
+10,337,"very dry",0
+10,338,"very dry",0
+10,339,"very dry",0
+10,340,"very dry",0
+10,341,"very dry",0
+10,342,"very dry",0
+10,343,"very dry",0
+10,344,"very dry",0
+10,345,"very dry",0
+10,346,"very dry",0
+10,347,"very dry",0
+10,348,"very dry",0
+10,349,"very dry",0
+10,350,"very dry",0
+10,351,"very dry",0
+10,352,"very dry",0
+10,353,"very dry",0
+10,354,"very dry",0
+10,355,"very dry",0
+10,356,"very dry",0
+10,357,"very dry",0
+10,358,"very dry",0
+10,359,"very dry",0
+10,360,"very dry",0
+10,361,"very dry",0
+10,362,"very dry",0
+10,363,"very dry",0
+10,364,"very dry",0
+10,365,"very dry",0
+11,1,"wet",0
+11,2,"wet",0
+11,3,"wet",0
+11,4,"wet",0
+11,5,"wet",0
+11,6,"wet",0
+11,7,"wet",0
+11,8,"wet",0
+11,9,"wet",0
+11,10,"wet",0
+11,11,"wet",0
+11,12,"wet",0
+11,13,"wet",0
+11,14,"wet",0
+11,15,"wet",0
+11,16,"wet",0
+11,17,"wet",0
+11,18,"wet",0
+11,19,"wet",0
+11,20,"wet",0
+11,21,"wet",0
+11,22,"wet",0
+11,23,"wet",0
+11,24,"wet",0
+11,25,"wet",0
+11,26,"wet",0
+11,27,"wet",0
+11,28,"wet",0
+11,29,"wet",0
+11,30,"wet",0
+11,31,"wet",0
+11,32,"wet",0
+11,33,"wet",0
+11,34,"wet",0
+11,35,"wet",0
+11,36,"wet",0
+11,37,"wet",0
+11,38,"wet",0
+11,39,"wet",0
+11,40,"wet",0
+11,41,"wet",0
+11,42,"wet",0
+11,43,"wet",0
+11,44,"wet",0
+11,45,"wet",0
+11,46,"wet",0
+11,47,"wet",0
+11,48,"wet",0
+11,49,"wet",0
+11,50,"wet",0
+11,51,"wet",0
+11,52,"wet",0
+11,53,"wet",0
+11,54,"wet",0
+11,55,"wet",0
+11,56,"wet",0
+11,57,"wet",0
+11,58,"wet",0
+11,59,"wet",0
+11,60,"wet",0
+11,61,"wet",0
+11,62,"wet",0
+11,63,"wet",0
+11,64,"wet",0
+11,65,"wet",0
+11,66,"wet",0
+11,67,"wet",0
+11,68,"wet",0
+11,69,"wet",0
+11,70,"wet",0
+11,71,"wet",0
+11,72,"wet",0
+11,73,"wet",0
+11,74,"wet",0
+11,75,"wet",0
+11,76,"wet",0
+11,77,"wet",0
+11,78,"wet",0
+11,79,"wet",0
+11,80,"wet",0
+11,81,"wet",0
+11,82,"wet",0
+11,83,"wet",0
+11,84,"wet",0
+11,85,"wet",0
+11,86,"wet",0
+11,87,"wet",0
+11,88,"wet",0
+11,89,"wet",0
+11,90,"wet",0
+11,91,"wet",0
+11,92,"wet",0
+11,93,"wet",0
+11,94,"wet",0
+11,95,"wet",0
+11,96,"wet",0
+11,97,"wet",0.63
+11,98,"wet",0
+11,99,"wet",0
+11,100,"wet",0
+11,101,"wet",0
+11,102,"wet",0
+11,103,"wet",0
+11,104,"wet",0
+11,105,"wet",0
+11,106,"wet",0
+11,107,"wet",0
+11,108,"wet",0
+11,109,"wet",1.48
+11,110,"wet",0.29
+11,111,"wet",0.89
+11,112,"wet",0
+11,113,"wet",2.42
+11,114,"wet",0.12
+11,115,"wet",6.22
+11,116,"wet",0
+11,117,"wet",0
+11,118,"wet",0
+11,119,"wet",0
+11,120,"wet",0
+11,121,"wet",0
+11,122,"wet",0
+11,123,"wet",0
+11,124,"wet",0
+11,125,"wet",0
+11,126,"wet",0
+11,127,"wet",0
+11,128,"wet",0
+11,129,"wet",0
+11,130,"wet",0
+11,131,"wet",0
+11,132,"wet",0
+11,133,"wet",0
+11,134,"wet",0
+11,135,"wet",0
+11,136,"wet",0
+11,137,"wet",0
+11,138,"wet",0
+11,139,"wet",0
+11,140,"wet",0
+11,141,"wet",0
+11,142,"wet",0
+11,143,"wet",0
+11,144,"wet",0
+11,145,"wet",0
+11,146,"wet",0
+11,147,"wet",0
+11,148,"wet",0
+11,149,"wet",0
+11,150,"wet",0
+11,151,"wet",0
+11,152,"wet",0
+11,153,"wet",0
+11,154,"wet",0
+11,155,"wet",0
+11,156,"wet",0
+11,157,"wet",0
+11,158,"wet",0
+11,159,"wet",0
+11,160,"wet",0
+11,161,"wet",0
+11,162,"wet",0
+11,163,"wet",0
+11,164,"wet",0.12
+11,165,"wet",8.83
+11,166,"wet",0.12
+11,167,"wet",0.53
+11,168,"wet",4.92
+11,169,"wet",6.46
+11,170,"wet",3.15
+11,171,"wet",0.97
+11,172,"wet",10.6
+11,173,"wet",0.12
+11,174,"wet",0
+11,175,"wet",0
+11,176,"wet",0
+11,177,"wet",2.93
+11,178,"wet",0.41
+11,179,"wet",0.92
+11,180,"wet",6.39
+11,181,"wet",14.85
+11,182,"wet",15.07
+11,183,"wet",55.53
+11,184,"wet",1.79
+11,185,"wet",2.39
+11,186,"wet",2.57
+11,187,"wet",1.91
+11,188,"wet",0.12
+11,189,"wet",1.39
+11,190,"wet",0.12
+11,191,"wet",5.89
+11,192,"wet",6.43
+11,193,"wet",0.12
+11,194,"wet",0.12
+11,195,"wet",0.12
+11,196,"wet",21.54
+11,197,"wet",0.75
+11,198,"wet",5.1
+11,199,"wet",0.56
+11,200,"wet",7.75
+11,201,"wet",0.12
+11,202,"wet",4.06
+11,203,"wet",12.61
+11,204,"wet",1.66
+11,205,"wet",1.38
+11,206,"wet",0.97
+11,207,"wet",28.36
+11,208,"wet",9.89
+11,209,"wet",5.2
+11,210,"wet",2.01
+11,211,"wet",4.36
+11,212,"wet",2.43
+11,213,"wet",0.52
+11,214,"wet",132.79
+11,215,"wet",10.58
+11,216,"wet",5.03
+11,217,"wet",0.71
+11,218,"wet",0.12
+11,219,"wet",25.8
+11,220,"wet",1.06
+11,221,"wet",0.12
+11,222,"wet",2.16
+11,223,"wet",3.51
+11,224,"wet",4.06
+11,225,"wet",1.51
+11,226,"wet",0.31
+11,227,"wet",24.54
+11,228,"wet",31.06
+11,229,"wet",1.24
+11,230,"wet",0.13
+11,231,"wet",1.4
+11,232,"wet",29.44
+11,233,"wet",9.48
+11,234,"wet",0.12
+11,235,"wet",0
+11,236,"wet",0
+11,237,"wet",77.36
+11,238,"wet",6.99
+11,239,"wet",15.48
+11,240,"wet",1.64
+11,241,"wet",9.12
+11,242,"wet",6.13
+11,243,"wet",5.43
+11,244,"wet",0.12
+11,245,"wet",1.15
+11,246,"wet",123.62
+11,247,"wet",29.51
+11,248,"wet",0
+11,249,"wet",0
+11,250,"wet",0.23
+11,251,"wet",1.24
+11,252,"wet",10.65
+11,253,"wet",0.79
+11,254,"wet",13.83
+11,255,"wet",0
+11,256,"wet",0
+11,257,"wet",0
+11,258,"wet",0
+11,259,"wet",0
+11,260,"wet",0
+11,261,"wet",0.12
+11,262,"wet",5.07
+11,263,"wet",1.61
+11,264,"wet",0
+11,265,"wet",0
+11,266,"wet",0
+11,267,"wet",10.71
+11,268,"wet",6.76
+11,269,"wet",1
+11,270,"wet",356.25
+11,271,"wet",1.81
+11,272,"wet",31.04
+11,273,"wet",32.43
+11,274,"wet",0
+11,275,"wet",0
+11,276,"wet",0
+11,277,"wet",0
+11,278,"wet",0
+11,279,"wet",0
+11,280,"wet",0
+11,281,"wet",0
+11,282,"wet",0
+11,283,"wet",0
+11,284,"wet",0
+11,285,"wet",0
+11,286,"wet",0
+11,287,"wet",0
+11,288,"wet",0
+11,289,"wet",0
+11,290,"wet",0
+11,291,"wet",0
+11,292,"wet",0
+11,293,"wet",0
+11,294,"wet",0
+11,295,"wet",0
+11,296,"wet",0
+11,297,"wet",0
+11,298,"wet",0
+11,299,"wet",0
+11,300,"wet",0
+11,301,"wet",0
+11,302,"wet",0
+11,303,"wet",9.75
+11,304,"wet",0
+11,305,"wet",0
+11,306,"wet",0
+11,307,"wet",0
+11,308,"wet",0
+11,309,"wet",0
+11,310,"wet",0
+11,311,"wet",0
+11,312,"wet",0
+11,313,"wet",0
+11,314,"wet",0
+11,315,"wet",0
+11,316,"wet",0
+11,317,"wet",0
+11,318,"wet",0
+11,319,"wet",0
+11,320,"wet",0
+11,321,"wet",0
+11,322,"wet",0
+11,323,"wet",0
+11,324,"wet",0
+11,325,"wet",0
+11,326,"wet",0
+11,327,"wet",0
+11,328,"wet",0
+11,329,"wet",0
+11,330,"wet",0
+11,331,"wet",0
+11,332,"wet",0
+11,333,"wet",0
+11,334,"wet",0
+11,335,"wet",0
+11,336,"wet",0
+11,337,"wet",0
+11,338,"wet",0
+11,339,"wet",0
+11,340,"wet",0
+11,341,"wet",0
+11,342,"wet",0
+11,343,"wet",0
+11,344,"wet",0
+11,345,"wet",0
+11,346,"wet",0
+11,347,"wet",0
+11,348,"wet",0
+11,349,"wet",0
+11,350,"wet",0
+11,351,"wet",0
+11,352,"wet",0
+11,353,"wet",0
+11,354,"wet",0
+11,355,"wet",0
+11,356,"wet",0
+11,357,"wet",0
+11,358,"wet",0
+11,359,"wet",0
+11,360,"wet",0
+11,361,"wet",0
+11,362,"wet",0
+11,363,"wet",0
+11,364,"wet",0
+11,365,"wet",0
+12,1,"normal",0
+12,2,"normal",0
+12,3,"normal",0
+12,4,"normal",0
+12,5,"normal",0
+12,6,"normal",0
+12,7,"normal",0
+12,8,"normal",0
+12,9,"normal",0
+12,10,"normal",0
+12,11,"normal",0
+12,12,"normal",0
+12,13,"normal",0
+12,14,"normal",0
+12,15,"normal",0
+12,16,"normal",0
+12,17,"normal",0
+12,18,"normal",0
+12,19,"normal",0
+12,20,"normal",0
+12,21,"normal",0
+12,22,"normal",0
+12,23,"normal",0
+12,24,"normal",0
+12,25,"normal",0
+12,26,"normal",0
+12,27,"normal",0
+12,28,"normal",0
+12,29,"normal",0
+12,30,"normal",0
+12,31,"normal",0
+12,32,"normal",0
+12,33,"normal",0
+12,34,"normal",0
+12,35,"normal",0
+12,36,"normal",0
+12,37,"normal",0
+12,38,"normal",0
+12,39,"normal",0
+12,40,"normal",0
+12,41,"normal",0
+12,42,"normal",0
+12,43,"normal",0
+12,44,"normal",0
+12,45,"normal",0
+12,46,"normal",0
+12,47,"normal",0
+12,48,"normal",0
+12,49,"normal",0
+12,50,"normal",0
+12,51,"normal",0
+12,52,"normal",0
+12,53,"normal",0
+12,54,"normal",0
+12,55,"normal",0
+12,56,"normal",0
+12,57,"normal",0
+12,58,"normal",0
+12,59,"normal",0
+12,60,"normal",0
+12,61,"normal",0
+12,62,"normal",0
+12,63,"normal",0
+12,64,"normal",0
+12,65,"normal",0
+12,66,"normal",0
+12,67,"normal",0
+12,68,"normal",0
+12,69,"normal",0
+12,70,"normal",0
+12,71,"normal",0
+12,72,"normal",0
+12,73,"normal",0
+12,74,"normal",0
+12,75,"normal",0
+12,76,"normal",0
+12,77,"normal",0
+12,78,"normal",0
+12,79,"normal",0
+12,80,"normal",0
+12,81,"normal",0
+12,82,"normal",0
+12,83,"normal",0
+12,84,"normal",0
+12,85,"normal",0
+12,86,"normal",0
+12,87,"normal",0
+12,88,"normal",0
+12,89,"normal",0
+12,90,"normal",0
+12,91,"normal",0
+12,92,"normal",0
+12,93,"normal",0
+12,94,"normal",0
+12,95,"normal",0
+12,96,"normal",0
+12,97,"normal",0
+12,98,"normal",0
+12,99,"normal",0
+12,100,"normal",0
+12,101,"normal",0
+12,102,"normal",0
+12,103,"normal",0
+12,104,"normal",0
+12,105,"normal",0
+12,106,"normal",0
+12,107,"normal",0
+12,108,"normal",0
+12,109,"normal",0
+12,110,"normal",0
+12,111,"normal",0
+12,112,"normal",0
+12,113,"normal",0
+12,114,"normal",0
+12,115,"normal",0
+12,116,"normal",0
+12,117,"normal",0
+12,118,"normal",0
+12,119,"normal",0
+12,120,"normal",0
+12,121,"normal",0
+12,122,"normal",0
+12,123,"normal",0
+12,124,"normal",0
+12,125,"normal",0
+12,126,"normal",0
+12,127,"normal",0
+12,128,"normal",0
+12,129,"normal",0
+12,130,"normal",0
+12,131,"normal",0
+12,132,"normal",0
+12,133,"normal",0
+12,134,"normal",0
+12,135,"normal",0
+12,136,"normal",0
+12,137,"normal",0
+12,138,"normal",0
+12,139,"normal",0
+12,140,"normal",0
+12,141,"normal",0
+12,142,"normal",0
+12,143,"normal",0.14
+12,144,"normal",4
+12,145,"normal",14.1
+12,146,"normal",0
+12,147,"normal",0
+12,148,"normal",0
+12,149,"normal",0
+12,150,"normal",0
+12,151,"normal",0
+12,152,"normal",0
+12,153,"normal",0
+12,154,"normal",0
+12,155,"normal",0
+12,156,"normal",0
+12,157,"normal",9.62
+12,158,"normal",1.22
+12,159,"normal",0.11
+12,160,"normal",20.34
+12,161,"normal",3.22
+12,162,"normal",0.26
+12,163,"normal",24.84
+12,164,"normal",18.57
+12,165,"normal",0.88
+12,166,"normal",0.76
+12,167,"normal",9.05
+12,168,"normal",6.6
+12,169,"normal",2.13
+12,170,"normal",6.96
+12,171,"normal",45.62
+12,172,"normal",0.11
+12,173,"normal",5.56
+12,174,"normal",0.11
+12,175,"normal",0.11
+12,176,"normal",1.22
+12,177,"normal",2.12
+12,178,"normal",1.06
+12,179,"normal",0.11
+12,180,"normal",0.83
+12,181,"normal",0.11
+12,182,"normal",2.78
+12,183,"normal",2.53
+12,184,"normal",25.88
+12,185,"normal",0.33
+12,186,"normal",0.2
+12,187,"normal",2.94
+12,188,"normal",0.99
+12,189,"normal",3.76
+12,190,"normal",11.18
+12,191,"normal",3.4
+12,192,"normal",0.11
+12,193,"normal",22.02
+12,194,"normal",0.28
+12,195,"normal",2.1
+12,196,"normal",5.65
+12,197,"normal",1.7
+12,198,"normal",3.06
+12,199,"normal",24.8
+12,200,"normal",22.19
+12,201,"normal",10.06
+12,202,"normal",13.06
+12,203,"normal",0
+12,204,"normal",8.28
+12,205,"normal",14.25
+12,206,"normal",5.3
+12,207,"normal",14.5
+12,208,"normal",5.85
+12,209,"normal",32.47
+12,210,"normal",0.11
+12,211,"normal",1.18
+12,212,"normal",2.55
+12,213,"normal",0.72
+12,214,"normal",0.36
+12,215,"normal",2.13
+12,216,"normal",0.11
+12,217,"normal",0.51
+12,218,"normal",0.38
+12,219,"normal",1.09
+12,220,"normal",4.28
+12,221,"normal",1.01
+12,222,"normal",4.32
+12,223,"normal",1.12
+12,224,"normal",0.24
+12,225,"normal",19.12
+12,226,"normal",13.4
+12,227,"normal",120.85
+12,228,"normal",40.53
+12,229,"normal",1.04
+12,230,"normal",13.06
+12,231,"normal",5.63
+12,232,"normal",8.48
+12,233,"normal",6.01
+12,234,"normal",12
+12,235,"normal",0.58
+12,236,"normal",0.11
+12,237,"normal",5.99
+12,238,"normal",0.81
+12,239,"normal",6.97
+12,240,"normal",0.11
+12,241,"normal",0.11
+12,242,"normal",2.71
+12,243,"normal",1.15
+12,244,"normal",0
+12,245,"normal",0
+12,246,"normal",0
+12,247,"normal",0
+12,248,"normal",0
+12,249,"normal",0
+12,250,"normal",13.48
+12,251,"normal",0.11
+12,252,"normal",4.77
+12,253,"normal",42.13
+12,254,"normal",0.11
+12,255,"normal",5.77
+12,256,"normal",0.35
+12,257,"normal",38.98
+12,258,"normal",6.65
+12,259,"normal",58.49
+12,260,"normal",9.51
+12,261,"normal",7.26
+12,262,"normal",3.45
+12,263,"normal",1.93
+12,264,"normal",0.35
+12,265,"normal",41.23
+12,266,"normal",9.83
+12,267,"normal",12.95
+12,268,"normal",4.47
+12,269,"normal",5.73
+12,270,"normal",0.12
+12,271,"normal",0.21
+12,272,"normal",0
+12,273,"normal",0
+12,274,"normal",0
+12,275,"normal",0
+12,276,"normal",0
+12,277,"normal",0
+12,278,"normal",0
+12,279,"normal",0
+12,280,"normal",0
+12,281,"normal",0
+12,282,"normal",0
+12,283,"normal",0
+12,284,"normal",0
+12,285,"normal",0
+12,286,"normal",0
+12,287,"normal",0
+12,288,"normal",0
+12,289,"normal",0
+12,290,"normal",0
+12,291,"normal",0
+12,292,"normal",0
+12,293,"normal",0
+12,294,"normal",0
+12,295,"normal",0
+12,296,"normal",0
+12,297,"normal",0
+12,298,"normal",0
+12,299,"normal",0
+12,300,"normal",0
+12,301,"normal",0
+12,302,"normal",0
+12,303,"normal",4
+12,304,"normal",5.31
+12,305,"normal",0
+12,306,"normal",0
+12,307,"normal",0
+12,308,"normal",0.99
+12,309,"normal",2.2
+12,310,"normal",3.22
+12,311,"normal",9.31
+12,312,"normal",0
+12,313,"normal",0
+12,314,"normal",0
+12,315,"normal",0
+12,316,"normal",0
+12,317,"normal",0
+12,318,"normal",9.66
+12,319,"normal",2.96
+12,320,"normal",0
+12,321,"normal",0
+12,322,"normal",0
+12,323,"normal",0
+12,324,"normal",0
+12,325,"normal",0
+12,326,"normal",0
+12,327,"normal",0
+12,328,"normal",0
+12,329,"normal",0
+12,330,"normal",0
+12,331,"normal",0
+12,332,"normal",0.51
+12,333,"normal",3.2
+12,334,"normal",60.88
+12,335,"normal",0.58
+12,336,"normal",8.51
+12,337,"normal",0.27
+12,338,"normal",0
+12,339,"normal",0
+12,340,"normal",0
+12,341,"normal",0
+12,342,"normal",0
+12,343,"normal",0
+12,344,"normal",0
+12,345,"normal",0
+12,346,"normal",0
+12,347,"normal",0
+12,348,"normal",0
+12,349,"normal",0
+12,350,"normal",0
+12,351,"normal",0
+12,352,"normal",0
+12,353,"normal",0
+12,354,"normal",0
+12,355,"normal",0
+12,356,"normal",0
+12,357,"normal",0
+12,358,"normal",0
+12,359,"normal",0.16
+12,360,"normal",4.82
+12,361,"normal",16.06
+12,362,"normal",0
+12,363,"normal",0
+12,364,"normal",0
+12,365,"normal",0
+13,1,"dry",0
+13,2,"dry",0
+13,3,"dry",0
+13,4,"dry",0
+13,5,"dry",0
+13,6,"dry",0
+13,7,"dry",0
+13,8,"dry",0
+13,9,"dry",0
+13,10,"dry",0
+13,11,"dry",0
+13,12,"dry",0
+13,13,"dry",0
+13,14,"dry",0
+13,15,"dry",0
+13,16,"dry",0
+13,17,"dry",0
+13,18,"dry",0
+13,19,"dry",0
+13,20,"dry",0
+13,21,"dry",0
+13,22,"dry",0
+13,23,"dry",0
+13,24,"dry",0
+13,25,"dry",0
+13,26,"dry",0
+13,27,"dry",0
+13,28,"dry",0
+13,29,"dry",0
+13,30,"dry",0
+13,31,"dry",0
+13,32,"dry",0
+13,33,"dry",0
+13,34,"dry",0
+13,35,"dry",0
+13,36,"dry",0
+13,37,"dry",0
+13,38,"dry",0
+13,39,"dry",0
+13,40,"dry",0
+13,41,"dry",0
+13,42,"dry",0
+13,43,"dry",0
+13,44,"dry",0
+13,45,"dry",0
+13,46,"dry",0
+13,47,"dry",1.16
+13,48,"dry",13.57
+13,49,"dry",0
+13,50,"dry",0
+13,51,"dry",0
+13,52,"dry",0
+13,53,"dry",0
+13,54,"dry",0
+13,55,"dry",0
+13,56,"dry",0
+13,57,"dry",0
+13,58,"dry",0
+13,59,"dry",0
+13,60,"dry",3.53
+13,61,"dry",0
+13,62,"dry",0
+13,63,"dry",0
+13,64,"dry",0
+13,65,"dry",0
+13,66,"dry",0
+13,67,"dry",0
+13,68,"dry",0
+13,69,"dry",0
+13,70,"dry",0
+13,71,"dry",0
+13,72,"dry",0
+13,73,"dry",0
+13,74,"dry",0
+13,75,"dry",0
+13,76,"dry",0
+13,77,"dry",0
+13,78,"dry",0
+13,79,"dry",0
+13,80,"dry",0
+13,81,"dry",0
+13,82,"dry",0
+13,83,"dry",0
+13,84,"dry",0
+13,85,"dry",0
+13,86,"dry",0
+13,87,"dry",0
+13,88,"dry",0
+13,89,"dry",0
+13,90,"dry",0
+13,91,"dry",0
+13,92,"dry",0
+13,93,"dry",0
+13,94,"dry",0
+13,95,"dry",0
+13,96,"dry",0
+13,97,"dry",0
+13,98,"dry",0
+13,99,"dry",0
+13,100,"dry",0
+13,101,"dry",0
+13,102,"dry",0
+13,103,"dry",0
+13,104,"dry",0
+13,105,"dry",0
+13,106,"dry",0
+13,107,"dry",0
+13,108,"dry",0.09
+13,109,"dry",0
+13,110,"dry",0
+13,111,"dry",0
+13,112,"dry",0
+13,113,"dry",0
+13,114,"dry",0
+13,115,"dry",0
+13,116,"dry",0
+13,117,"dry",0
+13,118,"dry",0
+13,119,"dry",0
+13,120,"dry",0
+13,121,"dry",0
+13,122,"dry",0
+13,123,"dry",0
+13,124,"dry",0
+13,125,"dry",0
+13,126,"dry",0
+13,127,"dry",0
+13,128,"dry",0
+13,129,"dry",0
+13,130,"dry",0
+13,131,"dry",1.27
+13,132,"dry",0.09
+13,133,"dry",0
+13,134,"dry",0
+13,135,"dry",0
+13,136,"dry",0
+13,137,"dry",0
+13,138,"dry",0
+13,139,"dry",0
+13,140,"dry",0
+13,141,"dry",0
+13,142,"dry",0
+13,143,"dry",0
+13,144,"dry",0
+13,145,"dry",0
+13,146,"dry",0
+13,147,"dry",6.78
+13,148,"dry",1.83
+13,149,"dry",0
+13,150,"dry",0
+13,151,"dry",0
+13,152,"dry",0.61
+13,153,"dry",1.1
+13,154,"dry",0.32
+13,155,"dry",10.27
+13,156,"dry",2.64
+13,157,"dry",3.84
+13,158,"dry",5.62
+13,159,"dry",0.09
+13,160,"dry",2.38
+13,161,"dry",0.72
+13,162,"dry",71.67
+13,163,"dry",0.39
+13,164,"dry",0.09
+13,165,"dry",0.8
+13,166,"dry",2.72
+13,167,"dry",2.08
+13,168,"dry",0.2
+13,169,"dry",6.29
+13,170,"dry",4.01
+13,171,"dry",0.9
+13,172,"dry",0.26
+13,173,"dry",0.09
+13,174,"dry",7.06
+13,175,"dry",19.48
+13,176,"dry",0.09
+13,177,"dry",0
+13,178,"dry",0
+13,179,"dry",0
+13,180,"dry",0
+13,181,"dry",0.16
+13,182,"dry",3.89
+13,183,"dry",1.27
+13,184,"dry",3.34
+13,185,"dry",3.6
+13,186,"dry",6.95
+13,187,"dry",10.03
+13,188,"dry",1.19
+13,189,"dry",0.95
+13,190,"dry",52.69
+13,191,"dry",6.9
+13,192,"dry",28.8
+13,193,"dry",0.09
+13,194,"dry",0.1
+13,195,"dry",95.11
+13,196,"dry",0.14
+13,197,"dry",0.88
+13,198,"dry",9.76
+13,199,"dry",1.16
+13,200,"dry",136.88
+13,201,"dry",82.55
+13,202,"dry",5.16
+13,203,"dry",0.17
+13,204,"dry",0.41
+13,205,"dry",1.1
+13,206,"dry",1.89
+13,207,"dry",0.75
+13,208,"dry",4
+13,209,"dry",1.37
+13,210,"dry",20.44
+13,211,"dry",2.09
+13,212,"dry",0.48
+13,213,"dry",3.3
+13,214,"dry",1.09
+13,215,"dry",22.6
+13,216,"dry",19.95
+13,217,"dry",1.76
+13,218,"dry",0.13
+13,219,"dry",1.34
+13,220,"dry",2.73
+13,221,"dry",0.75
+13,222,"dry",12.49
+13,223,"dry",3.38
+13,224,"dry",0.58
+13,225,"dry",2.81
+13,226,"dry",2.39
+13,227,"dry",0.74
+13,228,"dry",4.87
+13,229,"dry",0.12
+13,230,"dry",19.73
+13,231,"dry",0
+13,232,"dry",2.16
+13,233,"dry",6.01
+13,234,"dry",10.63
+13,235,"dry",2.07
+13,236,"dry",1.18
+13,237,"dry",11.22
+13,238,"dry",2.42
+13,239,"dry",0.94
+13,240,"dry",0.09
+13,241,"dry",2.81
+13,242,"dry",2.96
+13,243,"dry",12.31
+13,244,"dry",0
+13,245,"dry",0
+13,246,"dry",0
+13,247,"dry",0
+13,248,"dry",21.19
+13,249,"dry",2.03
+13,250,"dry",1.43
+13,251,"dry",0.29
+13,252,"dry",0.09
+13,253,"dry",3.15
+13,254,"dry",0
+13,255,"dry",6.22
+13,256,"dry",2.03
+13,257,"dry",0.94
+13,258,"dry",0.09
+13,259,"dry",1.44
+13,260,"dry",0.09
+13,261,"dry",0
+13,262,"dry",0
+13,263,"dry",0
+13,264,"dry",0
+13,265,"dry",0
+13,266,"dry",0.88
+13,267,"dry",0.09
+13,268,"dry",1.01
+13,269,"dry",26.89
+13,270,"dry",0
+13,271,"dry",0
+13,272,"dry",14.4
+13,273,"dry",0
+13,274,"dry",0
+13,275,"dry",0
+13,276,"dry",0
+13,277,"dry",0
+13,278,"dry",0
+13,279,"dry",0
+13,280,"dry",0
+13,281,"dry",0
+13,282,"dry",0
+13,283,"dry",0
+13,284,"dry",4.8
+13,285,"dry",0
+13,286,"dry",0
+13,287,"dry",0
+13,288,"dry",0
+13,289,"dry",0
+13,290,"dry",0
+13,291,"dry",0
+13,292,"dry",0
+13,293,"dry",0
+13,294,"dry",0
+13,295,"dry",0
+13,296,"dry",0
+13,297,"dry",0
+13,298,"dry",0
+13,299,"dry",0
+13,300,"dry",0
+13,301,"dry",0
+13,302,"dry",0
+13,303,"dry",0
+13,304,"dry",0
+13,305,"dry",0
+13,306,"dry",0
+13,307,"dry",0
+13,308,"dry",0
+13,309,"dry",0
+13,310,"dry",0
+13,311,"dry",0
+13,312,"dry",0
+13,313,"dry",0
+13,314,"dry",0
+13,315,"dry",0
+13,316,"dry",0
+13,317,"dry",0
+13,318,"dry",0
+13,319,"dry",0
+13,320,"dry",0
+13,321,"dry",0
+13,322,"dry",0
+13,323,"dry",0
+13,324,"dry",0
+13,325,"dry",0
+13,326,"dry",0
+13,327,"dry",0
+13,328,"dry",0
+13,329,"dry",0
+13,330,"dry",0
+13,331,"dry",0
+13,332,"dry",0
+13,333,"dry",0
+13,334,"dry",0
+13,335,"dry",0
+13,336,"dry",0
+13,337,"dry",0
+13,338,"dry",0
+13,339,"dry",0
+13,340,"dry",0
+13,341,"dry",0
+13,342,"dry",0
+13,343,"dry",0
+13,344,"dry",0
+13,345,"dry",0
+13,346,"dry",0
+13,347,"dry",0
+13,348,"dry",0
+13,349,"dry",0
+13,350,"dry",0
+13,351,"dry",0
+13,352,"dry",0
+13,353,"dry",0
+13,354,"dry",0
+13,355,"dry",0
+13,356,"dry",0
+13,357,"dry",0
+13,358,"dry",0
+13,359,"dry",0
+13,360,"dry",0
+13,361,"dry",0
+13,362,"dry",0
+13,363,"dry",0
+13,364,"dry",0
+13,365,"dry",0
+14,1,"dry",0
+14,2,"dry",0
+14,3,"dry",0
+14,4,"dry",0
+14,5,"dry",0
+14,6,"dry",0
+14,7,"dry",0
+14,8,"dry",0
+14,9,"dry",0
+14,10,"dry",0
+14,11,"dry",0
+14,12,"dry",0
+14,13,"dry",0
+14,14,"dry",0
+14,15,"dry",0
+14,16,"dry",0
+14,17,"dry",0
+14,18,"dry",0
+14,19,"dry",0
+14,20,"dry",0
+14,21,"dry",0
+14,22,"dry",0
+14,23,"dry",0
+14,24,"dry",0
+14,25,"dry",0
+14,26,"dry",0
+14,27,"dry",0
+14,28,"dry",0
+14,29,"dry",0
+14,30,"dry",0
+14,31,"dry",0
+14,32,"dry",0
+14,33,"dry",0
+14,34,"dry",9.6
+14,35,"dry",2.94
+14,36,"dry",0
+14,37,"dry",0
+14,38,"dry",0
+14,39,"dry",0
+14,40,"dry",0
+14,41,"dry",0
+14,42,"dry",0
+14,43,"dry",0
+14,44,"dry",0
+14,45,"dry",0
+14,46,"dry",0
+14,47,"dry",0
+14,48,"dry",0
+14,49,"dry",0
+14,50,"dry",0
+14,51,"dry",0
+14,52,"dry",0
+14,53,"dry",0
+14,54,"dry",0
+14,55,"dry",0
+14,56,"dry",0
+14,57,"dry",0
+14,58,"dry",0
+14,59,"dry",0
+14,60,"dry",0
+14,61,"dry",0
+14,62,"dry",0
+14,63,"dry",0
+14,64,"dry",0
+14,65,"dry",0
+14,66,"dry",0
+14,67,"dry",0
+14,68,"dry",0
+14,69,"dry",0
+14,70,"dry",0
+14,71,"dry",0
+14,72,"dry",0
+14,73,"dry",0
+14,74,"dry",0
+14,75,"dry",0
+14,76,"dry",0
+14,77,"dry",10.27
+14,78,"dry",0
+14,79,"dry",0
+14,80,"dry",0
+14,81,"dry",0
+14,82,"dry",0
+14,83,"dry",0
+14,84,"dry",0
+14,85,"dry",0
+14,86,"dry",0
+14,87,"dry",0
+14,88,"dry",0
+14,89,"dry",0
+14,90,"dry",0
+14,91,"dry",0
+14,92,"dry",0
+14,93,"dry",0
+14,94,"dry",0
+14,95,"dry",0
+14,96,"dry",0
+14,97,"dry",0
+14,98,"dry",1.66
+14,99,"dry",0
+14,100,"dry",0
+14,101,"dry",0
+14,102,"dry",0
+14,103,"dry",0
+14,104,"dry",0
+14,105,"dry",0
+14,106,"dry",0
+14,107,"dry",0
+14,108,"dry",0
+14,109,"dry",0
+14,110,"dry",3.97
+14,111,"dry",0
+14,112,"dry",1.77
+14,113,"dry",0
+14,114,"dry",0
+14,115,"dry",0
+14,116,"dry",0
+14,117,"dry",0.16
+14,118,"dry",0
+14,119,"dry",0
+14,120,"dry",0
+14,121,"dry",0
+14,122,"dry",0
+14,123,"dry",0
+14,124,"dry",0
+14,125,"dry",0
+14,126,"dry",0
+14,127,"dry",0
+14,128,"dry",0
+14,129,"dry",0
+14,130,"dry",0
+14,131,"dry",0
+14,132,"dry",41.05
+14,133,"dry",0
+14,134,"dry",0
+14,135,"dry",0
+14,136,"dry",3.48
+14,137,"dry",0
+14,138,"dry",0
+14,139,"dry",2.71
+14,140,"dry",0
+14,141,"dry",0
+14,142,"dry",0
+14,143,"dry",0
+14,144,"dry",0
+14,145,"dry",0
+14,146,"dry",0
+14,147,"dry",0
+14,148,"dry",0
+14,149,"dry",0
+14,150,"dry",0
+14,151,"dry",0
+14,152,"dry",0
+14,153,"dry",0
+14,154,"dry",0
+14,155,"dry",0
+14,156,"dry",0
+14,157,"dry",0
+14,158,"dry",6.96
+14,159,"dry",26
+14,160,"dry",3.85
+14,161,"dry",0
+14,162,"dry",0
+14,163,"dry",0
+14,164,"dry",0.16
+14,165,"dry",1.14
+14,166,"dry",0.32
+14,167,"dry",0.93
+14,168,"dry",0.16
+14,169,"dry",0.16
+14,170,"dry",1.01
+14,171,"dry",0.29
+14,172,"dry",0.37
+14,173,"dry",0.16
+14,174,"dry",2.39
+14,175,"dry",0
+14,176,"dry",39.65
+14,177,"dry",0.38
+14,178,"dry",2.69
+14,179,"dry",1.19
+14,180,"dry",4.7
+14,181,"dry",5.1
+14,182,"dry",9.72
+14,183,"dry",137.13
+14,184,"dry",45.21
+14,185,"dry",10.63
+14,186,"dry",65.84
+14,187,"dry",0.16
+14,188,"dry",2.23
+14,189,"dry",7.59
+14,190,"dry",17.24
+14,191,"dry",8.29
+14,192,"dry",7.22
+14,193,"dry",13.2
+14,194,"dry",21.4
+14,195,"dry",1.45
+14,196,"dry",0.41
+14,197,"dry",0.85
+14,198,"dry",5.42
+14,199,"dry",0.55
+14,200,"dry",5.27
+14,201,"dry",0.8
+14,202,"dry",0
+14,203,"dry",1.6
+14,204,"dry",16.54
+14,205,"dry",5.27
+14,206,"dry",6.67
+14,207,"dry",6.26
+14,208,"dry",0
+14,209,"dry",0
+14,210,"dry",0.53
+14,211,"dry",0.26
+14,212,"dry",2.54
+14,213,"dry",2.75
+14,214,"dry",25.8
+14,215,"dry",22.48
+14,216,"dry",0
+14,217,"dry",0
+14,218,"dry",0
+14,219,"dry",0
+14,220,"dry",7.7
+14,221,"dry",0.16
+14,222,"dry",0.16
+14,223,"dry",0.16
+14,224,"dry",1.37
+14,225,"dry",0.16
+14,226,"dry",9.42
+14,227,"dry",11.5
+14,228,"dry",4.33
+14,229,"dry",18.38
+14,230,"dry",0.55
+14,231,"dry",0.82
+14,232,"dry",2.75
+14,233,"dry",10.04
+14,234,"dry",10.73
+14,235,"dry",0.16
+14,236,"dry",0.33
+14,237,"dry",37.79
+14,238,"dry",4.78
+14,239,"dry",0.16
+14,240,"dry",3.79
+14,241,"dry",0.64
+14,242,"dry",0.16
+14,243,"dry",1.57
+14,244,"dry",3.5
+14,245,"dry",0
+14,246,"dry",0
+14,247,"dry",0
+14,248,"dry",0.16
+14,249,"dry",0.42
+14,250,"dry",0.34
+14,251,"dry",14.47
+14,252,"dry",2.87
+14,253,"dry",0.16
+14,254,"dry",0.16
+14,255,"dry",0.16
+14,256,"dry",0.33
+14,257,"dry",0
+14,258,"dry",0
+14,259,"dry",0
+14,260,"dry",0
+14,261,"dry",0
+14,262,"dry",0.16
+14,263,"dry",0
+14,264,"dry",0
+14,265,"dry",0
+14,266,"dry",0
+14,267,"dry",0
+14,268,"dry",0
+14,269,"dry",0
+14,270,"dry",0
+14,271,"dry",0
+14,272,"dry",4.3
+14,273,"dry",1.43
+14,274,"dry",0
+14,275,"dry",0
+14,276,"dry",0
+14,277,"dry",0
+14,278,"dry",9.58
+14,279,"dry",3.16
+14,280,"dry",3.34
+14,281,"dry",0.16
+14,282,"dry",1.7
+14,283,"dry",2.84
+14,284,"dry",13.84
+14,285,"dry",0.16
+14,286,"dry",3.66
+14,287,"dry",0
+14,288,"dry",0
+14,289,"dry",0
+14,290,"dry",0
+14,291,"dry",0
+14,292,"dry",0
+14,293,"dry",0
+14,294,"dry",0
+14,295,"dry",0
+14,296,"dry",0
+14,297,"dry",0
+14,298,"dry",0
+14,299,"dry",0
+14,300,"dry",0
+14,301,"dry",0
+14,302,"dry",0
+14,303,"dry",0
+14,304,"dry",0
+14,305,"dry",0
+14,306,"dry",0
+14,307,"dry",0
+14,308,"dry",0
+14,309,"dry",0
+14,310,"dry",0
+14,311,"dry",0
+14,312,"dry",0
+14,313,"dry",0
+14,314,"dry",0
+14,315,"dry",0
+14,316,"dry",0
+14,317,"dry",0
+14,318,"dry",0
+14,319,"dry",0
+14,320,"dry",0
+14,321,"dry",0
+14,322,"dry",0
+14,323,"dry",0
+14,324,"dry",0
+14,325,"dry",0
+14,326,"dry",0
+14,327,"dry",0
+14,328,"dry",0
+14,329,"dry",0
+14,330,"dry",0
+14,331,"dry",0
+14,332,"dry",0
+14,333,"dry",0
+14,334,"dry",0
+14,335,"dry",0
+14,336,"dry",0
+14,337,"dry",0
+14,338,"dry",0
+14,339,"dry",0
+14,340,"dry",0
+14,341,"dry",0
+14,342,"dry",0
+14,343,"dry",0
+14,344,"dry",0
+14,345,"dry",0
+14,346,"dry",0
+14,347,"dry",0
+14,348,"dry",0
+14,349,"dry",0
+14,350,"dry",0
+14,351,"dry",0
+14,352,"dry",0
+14,353,"dry",0
+14,354,"dry",0
+14,355,"dry",0
+14,356,"dry",0
+14,357,"dry",0
+14,358,"dry",0
+14,359,"dry",0
+14,360,"dry",0
+14,361,"dry",0
+14,362,"dry",0
+14,363,"dry",0
+14,364,"dry",0
+14,365,"dry",0
+15,1,"wet",0
+15,2,"wet",0
+15,3,"wet",0
+15,4,"wet",0
+15,5,"wet",0
+15,6,"wet",0
+15,7,"wet",0
+15,8,"wet",0
+15,9,"wet",0
+15,10,"wet",0
+15,11,"wet",0
+15,12,"wet",0
+15,13,"wet",0
+15,14,"wet",0
+15,15,"wet",0
+15,16,"wet",0
+15,17,"wet",0
+15,18,"wet",0
+15,19,"wet",0
+15,20,"wet",0
+15,21,"wet",0
+15,22,"wet",0
+15,23,"wet",0
+15,24,"wet",0
+15,25,"wet",0
+15,26,"wet",0
+15,27,"wet",0
+15,28,"wet",0
+15,29,"wet",0
+15,30,"wet",0
+15,31,"wet",0
+15,32,"wet",0
+15,33,"wet",0
+15,34,"wet",0
+15,35,"wet",0
+15,36,"wet",0
+15,37,"wet",0
+15,38,"wet",0
+15,39,"wet",0
+15,40,"wet",0
+15,41,"wet",0
+15,42,"wet",0
+15,43,"wet",0
+15,44,"wet",0
+15,45,"wet",0
+15,46,"wet",0
+15,47,"wet",0
+15,48,"wet",0
+15,49,"wet",0
+15,50,"wet",0
+15,51,"wet",0
+15,52,"wet",0
+15,53,"wet",0
+15,54,"wet",0
+15,55,"wet",0
+15,56,"wet",0
+15,57,"wet",0
+15,58,"wet",0
+15,59,"wet",0
+15,60,"wet",0
+15,61,"wet",0
+15,62,"wet",0
+15,63,"wet",0
+15,64,"wet",0
+15,65,"wet",0
+15,66,"wet",0
+15,67,"wet",0
+15,68,"wet",0
+15,69,"wet",0
+15,70,"wet",0
+15,71,"wet",0
+15,72,"wet",0
+15,73,"wet",0
+15,74,"wet",0
+15,75,"wet",0
+15,76,"wet",0
+15,77,"wet",0
+15,78,"wet",0
+15,79,"wet",0
+15,80,"wet",0
+15,81,"wet",0
+15,82,"wet",0
+15,83,"wet",0
+15,84,"wet",0
+15,85,"wet",0
+15,86,"wet",0
+15,87,"wet",0
+15,88,"wet",0
+15,89,"wet",0
+15,90,"wet",0
+15,91,"wet",0
+15,92,"wet",0
+15,93,"wet",0
+15,94,"wet",0
+15,95,"wet",0
+15,96,"wet",0
+15,97,"wet",0
+15,98,"wet",0
+15,99,"wet",0
+15,100,"wet",0
+15,101,"wet",0
+15,102,"wet",0
+15,103,"wet",0
+15,104,"wet",0
+15,105,"wet",0
+15,106,"wet",0
+15,107,"wet",0
+15,108,"wet",0
+15,109,"wet",0
+15,110,"wet",0
+15,111,"wet",0
+15,112,"wet",0
+15,113,"wet",0
+15,114,"wet",0
+15,115,"wet",0
+15,116,"wet",0
+15,117,"wet",0
+15,118,"wet",0
+15,119,"wet",0
+15,120,"wet",0
+15,121,"wet",0
+15,122,"wet",0
+15,123,"wet",0
+15,124,"wet",0
+15,125,"wet",0
+15,126,"wet",0
+15,127,"wet",0
+15,128,"wet",0
+15,129,"wet",0
+15,130,"wet",0
+15,131,"wet",0
+15,132,"wet",0
+15,133,"wet",0
+15,134,"wet",0
+15,135,"wet",0
+15,136,"wet",0
+15,137,"wet",0
+15,138,"wet",0
+15,139,"wet",0
+15,140,"wet",0
+15,141,"wet",0
+15,142,"wet",0
+15,143,"wet",0
+15,144,"wet",0
+15,145,"wet",0
+15,146,"wet",0
+15,147,"wet",0
+15,148,"wet",0
+15,149,"wet",0
+15,150,"wet",0
+15,151,"wet",0
+15,152,"wet",0
+15,153,"wet",0
+15,154,"wet",0
+15,155,"wet",0
+15,156,"wet",0
+15,157,"wet",0.11
+15,158,"wet",0.11
+15,159,"wet",0.19
+15,160,"wet",0.11
+15,161,"wet",12.74
+15,162,"wet",0
+15,163,"wet",0
+15,164,"wet",0
+15,165,"wet",0
+15,166,"wet",0
+15,167,"wet",0
+15,168,"wet",0
+15,169,"wet",0
+15,170,"wet",1.55
+15,171,"wet",0.92
+15,172,"wet",2.6
+15,173,"wet",0.11
+15,174,"wet",1.16
+15,175,"wet",0.65
+15,176,"wet",8.71
+15,177,"wet",0.23
+15,178,"wet",0.92
+15,179,"wet",6.08
+15,180,"wet",0
+15,181,"wet",0
+15,182,"wet",0
+15,183,"wet",0
+15,184,"wet",0
+15,185,"wet",0
+15,186,"wet",0
+15,187,"wet",0.25
+15,188,"wet",11.73
+15,189,"wet",5.24
+15,190,"wet",0
+15,191,"wet",0
+15,192,"wet",0.11
+15,193,"wet",3.19
+15,194,"wet",2.41
+15,195,"wet",4.98
+15,196,"wet",160.42
+15,197,"wet",1.22
+15,198,"wet",7
+15,199,"wet",2.39
+15,200,"wet",0.77
+15,201,"wet",0.11
+15,202,"wet",4.77
+15,203,"wet",1.23
+15,204,"wet",2.41
+15,205,"wet",1.13
+15,206,"wet",2.07
+15,207,"wet",6.93
+15,208,"wet",4.24
+15,209,"wet",5.2
+15,210,"wet",1.06
+15,211,"wet",6.04
+15,212,"wet",24.13
+15,213,"wet",13.2
+15,214,"wet",29.64
+15,215,"wet",0.11
+15,216,"wet",0.38
+15,217,"wet",19.1
+15,218,"wet",1.32
+15,219,"wet",2.66
+15,220,"wet",0.81
+15,221,"wet",0.11
+15,222,"wet",0.3
+15,223,"wet",0.28
+15,224,"wet",0
+15,225,"wet",5.34
+15,226,"wet",0.76
+15,227,"wet",0.11
+15,228,"wet",24.89
+15,229,"wet",1.74
+15,230,"wet",0.45
+15,231,"wet",4.23
+15,232,"wet",8.3
+15,233,"wet",153.86
+15,234,"wet",3.71
+15,235,"wet",0.91
+15,236,"wet",0.42
+15,237,"wet",0.7
+15,238,"wet",298.47
+15,239,"wet",42.56
+15,240,"wet",10.26
+15,241,"wet",3.7
+15,242,"wet",8.06
+15,243,"wet",2.8
+15,244,"wet",16.81
+15,245,"wet",25.82
+15,246,"wet",7.42
+15,247,"wet",93.5
+15,248,"wet",0
+15,249,"wet",0
+15,250,"wet",45.05
+15,251,"wet",12.34
+15,252,"wet",15.19
+15,253,"wet",0.11
+15,254,"wet",36.49
+15,255,"wet",7.61
+15,256,"wet",1.1
+15,257,"wet",8.53
+15,258,"wet",7.76
+15,259,"wet",0
+15,260,"wet",0
+15,261,"wet",0
+15,262,"wet",0
+15,263,"wet",0
+15,264,"wet",0
+15,265,"wet",0.11
+15,266,"wet",83.06
+15,267,"wet",0
+15,268,"wet",0
+15,269,"wet",0
+15,270,"wet",0
+15,271,"wet",0
+15,272,"wet",0
+15,273,"wet",0
+15,274,"wet",0
+15,275,"wet",0
+15,276,"wet",0
+15,277,"wet",0
+15,278,"wet",0
+15,279,"wet",0.13
+15,280,"wet",4.34
+15,281,"wet",0.11
+15,282,"wet",0
+15,283,"wet",0
+15,284,"wet",0
+15,285,"wet",0
+15,286,"wet",0
+15,287,"wet",0
+15,288,"wet",0
+15,289,"wet",0
+15,290,"wet",0
+15,291,"wet",0
+15,292,"wet",0
+15,293,"wet",0
+15,294,"wet",0
+15,295,"wet",0
+15,296,"wet",0
+15,297,"wet",0
+15,298,"wet",0
+15,299,"wet",0
+15,300,"wet",0
+15,301,"wet",0
+15,302,"wet",0
+15,303,"wet",0
+15,304,"wet",0
+15,305,"wet",0
+15,306,"wet",0
+15,307,"wet",0
+15,308,"wet",0
+15,309,"wet",0
+15,310,"wet",0
+15,311,"wet",0
+15,312,"wet",0
+15,313,"wet",0
+15,314,"wet",0
+15,315,"wet",0
+15,316,"wet",0
+15,317,"wet",0
+15,318,"wet",0
+15,319,"wet",0
+15,320,"wet",0
+15,321,"wet",0
+15,322,"wet",0
+15,323,"wet",0
+15,324,"wet",0
+15,325,"wet",0
+15,326,"wet",0
+15,327,"wet",0
+15,328,"wet",0
+15,329,"wet",0
+15,330,"wet",0
+15,331,"wet",0
+15,332,"wet",0
+15,333,"wet",0
+15,334,"wet",0
+15,335,"wet",0
+15,336,"wet",0
+15,337,"wet",0
+15,338,"wet",0
+15,339,"wet",0
+15,340,"wet",0
+15,341,"wet",0
+15,342,"wet",0
+15,343,"wet",0
+15,344,"wet",0
+15,345,"wet",0
+15,346,"wet",0
+15,347,"wet",0
+15,348,"wet",0
+15,349,"wet",0
+15,350,"wet",0
+15,351,"wet",0
+15,352,"wet",0
+15,353,"wet",0
+15,354,"wet",0
+15,355,"wet",0
+15,356,"wet",0
+15,357,"wet",0
+15,358,"wet",0
+15,359,"wet",0
+15,360,"wet",0
+15,361,"wet",0
+15,362,"wet",0
+15,363,"wet",0
+15,364,"wet",0
+15,365,"wet",0
+16,1,"normal",0
+16,2,"normal",0
+16,3,"normal",0
+16,4,"normal",0
+16,5,"normal",0
+16,6,"normal",0
+16,7,"normal",0
+16,8,"normal",0
+16,9,"normal",0
+16,10,"normal",0
+16,11,"normal",0
+16,12,"normal",0
+16,13,"normal",0
+16,14,"normal",0
+16,15,"normal",0
+16,16,"normal",0
+16,17,"normal",0
+16,18,"normal",0
+16,19,"normal",0
+16,20,"normal",0
+16,21,"normal",0
+16,22,"normal",0
+16,23,"normal",0
+16,24,"normal",0
+16,25,"normal",0
+16,26,"normal",0
+16,27,"normal",0
+16,28,"normal",0
+16,29,"normal",0
+16,30,"normal",0
+16,31,"normal",0
+16,32,"normal",0
+16,33,"normal",0
+16,34,"normal",0
+16,35,"normal",0
+16,36,"normal",0
+16,37,"normal",0
+16,38,"normal",0
+16,39,"normal",0
+16,40,"normal",0
+16,41,"normal",0
+16,42,"normal",0
+16,43,"normal",0
+16,44,"normal",0
+16,45,"normal",0
+16,46,"normal",0
+16,47,"normal",0
+16,48,"normal",0
+16,49,"normal",0
+16,50,"normal",0
+16,51,"normal",0
+16,52,"normal",0
+16,53,"normal",0
+16,54,"normal",0
+16,55,"normal",0
+16,56,"normal",0
+16,57,"normal",0
+16,58,"normal",0
+16,59,"normal",0
+16,60,"normal",0
+16,61,"normal",0
+16,62,"normal",0
+16,63,"normal",0
+16,64,"normal",0
+16,65,"normal",0
+16,66,"normal",0
+16,67,"normal",0
+16,68,"normal",0
+16,69,"normal",0
+16,70,"normal",0
+16,71,"normal",0
+16,72,"normal",0.2
+16,73,"normal",0
+16,74,"normal",0
+16,75,"normal",0
+16,76,"normal",0
+16,77,"normal",0
+16,78,"normal",0
+16,79,"normal",0
+16,80,"normal",0
+16,81,"normal",0
+16,82,"normal",0
+16,83,"normal",0
+16,84,"normal",0
+16,85,"normal",0
+16,86,"normal",0
+16,87,"normal",0
+16,88,"normal",0
+16,89,"normal",0
+16,90,"normal",0
+16,91,"normal",0
+16,92,"normal",0
+16,93,"normal",0
+16,94,"normal",0
+16,95,"normal",0
+16,96,"normal",0
+16,97,"normal",0
+16,98,"normal",0
+16,99,"normal",0
+16,100,"normal",0
+16,101,"normal",0
+16,102,"normal",0
+16,103,"normal",0
+16,104,"normal",0
+16,105,"normal",0
+16,106,"normal",0
+16,107,"normal",0
+16,108,"normal",0
+16,109,"normal",0
+16,110,"normal",0
+16,111,"normal",0
+16,112,"normal",0
+16,113,"normal",0
+16,114,"normal",0
+16,115,"normal",0
+16,116,"normal",0
+16,117,"normal",0
+16,118,"normal",0
+16,119,"normal",0
+16,120,"normal",0
+16,121,"normal",0
+16,122,"normal",0
+16,123,"normal",0
+16,124,"normal",0
+16,125,"normal",0
+16,126,"normal",0
+16,127,"normal",0
+16,128,"normal",0
+16,129,"normal",9.22
+16,130,"normal",92.86
+16,131,"normal",4.83
+16,132,"normal",0.45
+16,133,"normal",0.66
+16,134,"normal",3.28
+16,135,"normal",0.11
+16,136,"normal",10.76
+16,137,"normal",0.11
+16,138,"normal",16.72
+16,139,"normal",1.26
+16,140,"normal",8.7
+16,141,"normal",0
+16,142,"normal",0
+16,143,"normal",0
+16,144,"normal",0
+16,145,"normal",0
+16,146,"normal",0
+16,147,"normal",0
+16,148,"normal",0
+16,149,"normal",0
+16,150,"normal",0
+16,151,"normal",0
+16,152,"normal",0
+16,153,"normal",8.08
+16,154,"normal",7.76
+16,155,"normal",10.34
+16,156,"normal",0.11
+16,157,"normal",0.11
+16,158,"normal",0.7
+16,159,"normal",2.41
+16,160,"normal",2.84
+16,161,"normal",0.34
+16,162,"normal",0.36
+16,163,"normal",8.13
+16,164,"normal",36.98
+16,165,"normal",3.43
+16,166,"normal",3.67
+16,167,"normal",8.64
+16,168,"normal",9.16
+16,169,"normal",3.87
+16,170,"normal",0.6
+16,171,"normal",4.89
+16,172,"normal",0.38
+16,173,"normal",11.75
+16,174,"normal",1.31
+16,175,"normal",0.11
+16,176,"normal",0.11
+16,177,"normal",2.54
+16,178,"normal",2.84
+16,179,"normal",0.3
+16,180,"normal",1.52
+16,181,"normal",0.11
+16,182,"normal",0.22
+16,183,"normal",62.72
+16,184,"normal",13.11
+16,185,"normal",2.99
+16,186,"normal",11.93
+16,187,"normal",0.24
+16,188,"normal",2.61
+16,189,"normal",19.18
+16,190,"normal",0.47
+16,191,"normal",3.72
+16,192,"normal",0
+16,193,"normal",9.06
+16,194,"normal",0.11
+16,195,"normal",13.46
+16,196,"normal",6.11
+16,197,"normal",0.38
+16,198,"normal",0.29
+16,199,"normal",1
+16,200,"normal",0.11
+16,201,"normal",9.31
+16,202,"normal",0.11
+16,203,"normal",0.11
+16,204,"normal",6.02
+16,205,"normal",0
+16,206,"normal",6.37
+16,207,"normal",1.55
+16,208,"normal",23.43
+16,209,"normal",9.43
+16,210,"normal",0.27
+16,211,"normal",5.28
+16,212,"normal",11.04
+16,213,"normal",14.4
+16,214,"normal",9.52
+16,215,"normal",0
+16,216,"normal",0.11
+16,217,"normal",5.18
+16,218,"normal",1.64
+16,219,"normal",14.89
+16,220,"normal",41.2
+16,221,"normal",0.2
+16,222,"normal",0.24
+16,223,"normal",0.24
+16,224,"normal",1.39
+16,225,"normal",0.11
+16,226,"normal",1.01
+16,227,"normal",0.4
+16,228,"normal",0.59
+16,229,"normal",10.67
+16,230,"normal",1.18
+16,231,"normal",0.11
+16,232,"normal",0.11
+16,233,"normal",3.48
+16,234,"normal",1.01
+16,235,"normal",7.17
+16,236,"normal",1.83
+16,237,"normal",0.11
+16,238,"normal",2.74
+16,239,"normal",0.11
+16,240,"normal",0.98
+16,241,"normal",10.82
+16,242,"normal",19.84
+16,243,"normal",20.58
+16,244,"normal",129.58
+16,245,"normal",0.76
+16,246,"normal",53.35
+16,247,"normal",7.79
+16,248,"normal",0.11
+16,249,"normal",19.11
+16,250,"normal",31.38
+16,251,"normal",0
+16,252,"normal",0
+16,253,"normal",0
+16,254,"normal",0
+16,255,"normal",0
+16,256,"normal",0
+16,257,"normal",0
+16,258,"normal",8.61
+16,259,"normal",1.74
+16,260,"normal",0
+16,261,"normal",0
+16,262,"normal",0
+16,263,"normal",0
+16,264,"normal",0
+16,265,"normal",0
+16,266,"normal",0
+16,267,"normal",2.33
+16,268,"normal",0.11
+16,269,"normal",20.29
+16,270,"normal",9.58
+16,271,"normal",0
+16,272,"normal",0
+16,273,"normal",0
+16,274,"normal",0
+16,275,"normal",0
+16,276,"normal",0
+16,277,"normal",0
+16,278,"normal",0
+16,279,"normal",0
+16,280,"normal",0
+16,281,"normal",0
+16,282,"normal",0
+16,283,"normal",0
+16,284,"normal",1.7
+16,285,"normal",4.82
+16,286,"normal",0.11
+16,287,"normal",0
+16,288,"normal",0
+16,289,"normal",0
+16,290,"normal",0
+16,291,"normal",0
+16,292,"normal",0
+16,293,"normal",0
+16,294,"normal",0
+16,295,"normal",0
+16,296,"normal",0
+16,297,"normal",0
+16,298,"normal",0.11
+16,299,"normal",10.42
+16,300,"normal",0.73
+16,301,"normal",0
+16,302,"normal",0
+16,303,"normal",0
+16,304,"normal",0
+16,305,"normal",0
+16,306,"normal",0
+16,307,"normal",0
+16,308,"normal",0
+16,309,"normal",0
+16,310,"normal",0
+16,311,"normal",0
+16,312,"normal",1.6
+16,313,"normal",0
+16,314,"normal",0
+16,315,"normal",4.8
+16,316,"normal",2.06
+16,317,"normal",43.87
+16,318,"normal",0.79
+16,319,"normal",10.07
+16,320,"normal",0.15
+16,321,"normal",0.11
+16,322,"normal",6.34
+16,323,"normal",9.39
+16,324,"normal",0.44
+16,325,"normal",0.22
+16,326,"normal",0.11
+16,327,"normal",0.48
+16,328,"normal",0.38
+16,329,"normal",0
+16,330,"normal",0
+16,331,"normal",0
+16,332,"normal",0
+16,333,"normal",0
+16,334,"normal",0
+16,335,"normal",0
+16,336,"normal",0
+16,337,"normal",0.11
+16,338,"normal",0.11
+16,339,"normal",0.14
+16,340,"normal",0.11
+16,341,"normal",0
+16,342,"normal",0
+16,343,"normal",0
+16,344,"normal",0
+16,345,"normal",0
+16,346,"normal",0
+16,347,"normal",0
+16,348,"normal",0
+16,349,"normal",0
+16,350,"normal",0
+16,351,"normal",0
+16,352,"normal",0
+16,353,"normal",0
+16,354,"normal",0
+16,355,"normal",0
+16,356,"normal",0
+16,357,"normal",0
+16,358,"normal",0
+16,359,"normal",0
+16,360,"normal",0
+16,361,"normal",0
+16,362,"normal",0
+16,363,"normal",0
+16,364,"normal",0
+16,365,"normal",0.11
+17,1,"normal",0
+17,2,"normal",0
+17,3,"normal",0
+17,4,"normal",0
+17,5,"normal",0
+17,6,"normal",0
+17,7,"normal",0
+17,8,"normal",0
+17,9,"normal",0
+17,10,"normal",0
+17,11,"normal",0
+17,12,"normal",0
+17,13,"normal",0
+17,14,"normal",0
+17,15,"normal",0
+17,16,"normal",0
+17,17,"normal",0
+17,18,"normal",0
+17,19,"normal",0
+17,20,"normal",0
+17,21,"normal",0
+17,22,"normal",0
+17,23,"normal",0
+17,24,"normal",0
+17,25,"normal",0
+17,26,"normal",0
+17,27,"normal",0
+17,28,"normal",0
+17,29,"normal",0
+17,30,"normal",0
+17,31,"normal",0
+17,32,"normal",0
+17,33,"normal",0
+17,34,"normal",0
+17,35,"normal",0
+17,36,"normal",0
+17,37,"normal",0
+17,38,"normal",0
+17,39,"normal",0
+17,40,"normal",0
+17,41,"normal",0
+17,42,"normal",0
+17,43,"normal",0
+17,44,"normal",0
+17,45,"normal",0
+17,46,"normal",0
+17,47,"normal",0
+17,48,"normal",0
+17,49,"normal",0
+17,50,"normal",4.74
+17,51,"normal",0
+17,52,"normal",0
+17,53,"normal",0
+17,54,"normal",0
+17,55,"normal",0
+17,56,"normal",0
+17,57,"normal",0
+17,58,"normal",0
+17,59,"normal",0
+17,60,"normal",0
+17,61,"normal",0
+17,62,"normal",0
+17,63,"normal",0
+17,64,"normal",0
+17,65,"normal",0
+17,66,"normal",0
+17,67,"normal",0
+17,68,"normal",0
+17,69,"normal",0
+17,70,"normal",0
+17,71,"normal",0
+17,72,"normal",0
+17,73,"normal",0
+17,74,"normal",0
+17,75,"normal",0
+17,76,"normal",0
+17,77,"normal",0
+17,78,"normal",0
+17,79,"normal",0
+17,80,"normal",0
+17,81,"normal",0
+17,82,"normal",1.35
+17,83,"normal",0
+17,84,"normal",0
+17,85,"normal",0
+17,86,"normal",0
+17,87,"normal",0
+17,88,"normal",0
+17,89,"normal",0
+17,90,"normal",0
+17,91,"normal",0
+17,92,"normal",0
+17,93,"normal",0
+17,94,"normal",0
+17,95,"normal",0
+17,96,"normal",0
+17,97,"normal",0
+17,98,"normal",0
+17,99,"normal",0
+17,100,"normal",0
+17,101,"normal",0.27
+17,102,"normal",0
+17,103,"normal",0
+17,104,"normal",0
+17,105,"normal",0
+17,106,"normal",0
+17,107,"normal",0
+17,108,"normal",0
+17,109,"normal",0
+17,110,"normal",0
+17,111,"normal",0
+17,112,"normal",0
+17,113,"normal",0
+17,114,"normal",0
+17,115,"normal",0
+17,116,"normal",0
+17,117,"normal",0
+17,118,"normal",0
+17,119,"normal",0
+17,120,"normal",0
+17,121,"normal",0
+17,122,"normal",0
+17,123,"normal",0
+17,124,"normal",0
+17,125,"normal",0
+17,126,"normal",0
+17,127,"normal",2.06
+17,128,"normal",0
+17,129,"normal",0
+17,130,"normal",3.61
+17,131,"normal",2.68
+17,132,"normal",23.47
+17,133,"normal",49.42
+17,134,"normal",0
+17,135,"normal",0
+17,136,"normal",0
+17,137,"normal",0.23
+17,138,"normal",2.97
+17,139,"normal",7.73
+17,140,"normal",0
+17,141,"normal",0
+17,142,"normal",0
+17,143,"normal",0
+17,144,"normal",0
+17,145,"normal",0
+17,146,"normal",0
+17,147,"normal",0
+17,148,"normal",0
+17,149,"normal",0
+17,150,"normal",0
+17,151,"normal",1.09
+17,152,"normal",0.11
+17,153,"normal",0.11
+17,154,"normal",6.59
+17,155,"normal",3.64
+17,156,"normal",3.14
+17,157,"normal",0.44
+17,158,"normal",10.72
+17,159,"normal",0.11
+17,160,"normal",0.49
+17,161,"normal",0.48
+17,162,"normal",0.11
+17,163,"normal",2.01
+17,164,"normal",5.38
+17,165,"normal",0.35
+17,166,"normal",2.4
+17,167,"normal",0.11
+17,168,"normal",1.9
+17,169,"normal",0.11
+17,170,"normal",0.27
+17,171,"normal",0.63
+17,172,"normal",1.79
+17,173,"normal",0.11
+17,174,"normal",0.11
+17,175,"normal",4.84
+17,176,"normal",6.77
+17,177,"normal",19.03
+17,178,"normal",2.59
+17,179,"normal",1.01
+17,180,"normal",0.19
+17,181,"normal",0.11
+17,182,"normal",3.8
+17,183,"normal",12.29
+17,184,"normal",0.76
+17,185,"normal",0.49
+17,186,"normal",0.11
+17,187,"normal",4.67
+17,188,"normal",5.37
+17,189,"normal",0.65
+17,190,"normal",7.82
+17,191,"normal",0.11
+17,192,"normal",31.56
+17,193,"normal",4.48
+17,194,"normal",0.7
+17,195,"normal",0.82
+17,196,"normal",0.11
+17,197,"normal",2.59
+17,198,"normal",1.73
+17,199,"normal",1.1
+17,200,"normal",0.59
+17,201,"normal",5.75
+17,202,"normal",0.22
+17,203,"normal",7.25
+17,204,"normal",4.52
+17,205,"normal",14.24
+17,206,"normal",21.84
+17,207,"normal",1.11
+17,208,"normal",10.15
+17,209,"normal",0.11
+17,210,"normal",14.44
+17,211,"normal",3.8
+17,212,"normal",63.57
+17,213,"normal",23.3
+17,214,"normal",5.19
+17,215,"normal",15.67
+17,216,"normal",0.11
+17,217,"normal",0.16
+17,218,"normal",0.11
+17,219,"normal",1.27
+17,220,"normal",0.11
+17,221,"normal",1.84
+17,222,"normal",59.99
+17,223,"normal",0.12
+17,224,"normal",1.07
+17,225,"normal",73.15
+17,226,"normal",0.11
+17,227,"normal",0.11
+17,228,"normal",1.15
+17,229,"normal",28.4
+17,230,"normal",0.92
+17,231,"normal",0.11
+17,232,"normal",0.44
+17,233,"normal",0.6
+17,234,"normal",83.82
+17,235,"normal",1.28
+17,236,"normal",0.11
+17,237,"normal",1.26
+17,238,"normal",4.47
+17,239,"normal",8.94
+17,240,"normal",21.36
+17,241,"normal",0.11
+17,242,"normal",0.11
+17,243,"normal",0.18
+17,244,"normal",4.84
+17,245,"normal",0.45
+17,246,"normal",47.05
+17,247,"normal",0.11
+17,248,"normal",2.34
+17,249,"normal",0
+17,250,"normal",0.4
+17,251,"normal",2.44
+17,252,"normal",11.05
+17,253,"normal",0.11
+17,254,"normal",3.6
+17,255,"normal",0.77
+17,256,"normal",4.06
+17,257,"normal",6.5
+17,258,"normal",16.27
+17,259,"normal",0.12
+17,260,"normal",19.03
+17,261,"normal",0.11
+17,262,"normal",0.11
+17,263,"normal",3.67
+17,264,"normal",0.35
+17,265,"normal",0.11
+17,266,"normal",0
+17,267,"normal",0.11
+17,268,"normal",17.83
+17,269,"normal",5.89
+17,270,"normal",0.11
+17,271,"normal",5.05
+17,272,"normal",0.15
+17,273,"normal",0.33
+17,274,"normal",0.15
+17,275,"normal",8.43
+17,276,"normal",0.68
+17,277,"normal",0
+17,278,"normal",0
+17,279,"normal",0
+17,280,"normal",0
+17,281,"normal",0
+17,282,"normal",0
+17,283,"normal",0
+17,284,"normal",0
+17,285,"normal",0
+17,286,"normal",0.11
+17,287,"normal",0.76
+17,288,"normal",39.91
+17,289,"normal",1.81
+17,290,"normal",4.36
+17,291,"normal",2.78
+17,292,"normal",18.2
+17,293,"normal",1.89
+17,294,"normal",1.88
+17,295,"normal",12.95
+17,296,"normal",2.38
+17,297,"normal",2.84
+17,298,"normal",0.11
+17,299,"normal",0.11
+17,300,"normal",6.94
+17,301,"normal",6.63
+17,302,"normal",12.41
+17,303,"normal",0.11
+17,304,"normal",0.38
+17,305,"normal",36.55
+17,306,"normal",26.24
+17,307,"normal",0
+17,308,"normal",0
+17,309,"normal",0
+17,310,"normal",0
+17,311,"normal",0
+17,312,"normal",0
+17,313,"normal",0
+17,314,"normal",0
+17,315,"normal",0
+17,316,"normal",12.78
+17,317,"normal",2.34
+17,318,"normal",3.17
+17,319,"normal",0.37
+17,320,"normal",0
+17,321,"normal",0
+17,322,"normal",0
+17,323,"normal",0
+17,324,"normal",0
+17,325,"normal",0
+17,326,"normal",0
+17,327,"normal",0
+17,328,"normal",0
+17,329,"normal",0
+17,330,"normal",0
+17,331,"normal",0
+17,332,"normal",0
+17,333,"normal",0
+17,334,"normal",0
+17,335,"normal",0
+17,336,"normal",0
+17,337,"normal",0
+17,338,"normal",0
+17,339,"normal",0
+17,340,"normal",0
+17,341,"normal",0
+17,342,"normal",0
+17,343,"normal",0
+17,344,"normal",0
+17,345,"normal",0
+17,346,"normal",0
+17,347,"normal",0
+17,348,"normal",0
+17,349,"normal",0
+17,350,"normal",0
+17,351,"normal",0
+17,352,"normal",0
+17,353,"normal",0
+17,354,"normal",0
+17,355,"normal",0
+17,356,"normal",0
+17,357,"normal",0
+17,358,"normal",0
+17,359,"normal",0
+17,360,"normal",0
+17,361,"normal",0
+17,362,"normal",0
+17,363,"normal",0
+17,364,"normal",0
+17,365,"normal",0
+18,1,"dry",0
+18,2,"dry",0
+18,3,"dry",0
+18,4,"dry",0
+18,5,"dry",0
+18,6,"dry",0
+18,7,"dry",0
+18,8,"dry",0
+18,9,"dry",0
+18,10,"dry",0
+18,11,"dry",0
+18,12,"dry",3.73
+18,13,"dry",0
+18,14,"dry",0
+18,15,"dry",0
+18,16,"dry",0
+18,17,"dry",0
+18,18,"dry",0
+18,19,"dry",0
+18,20,"dry",0
+18,21,"dry",0
+18,22,"dry",0
+18,23,"dry",0
+18,24,"dry",0
+18,25,"dry",0
+18,26,"dry",0
+18,27,"dry",0
+18,28,"dry",0
+18,29,"dry",0
+18,30,"dry",0
+18,31,"dry",0
+18,32,"dry",0
+18,33,"dry",0
+18,34,"dry",0
+18,35,"dry",0
+18,36,"dry",0
+18,37,"dry",0
+18,38,"dry",0
+18,39,"dry",0
+18,40,"dry",0
+18,41,"dry",0
+18,42,"dry",0
+18,43,"dry",0
+18,44,"dry",0
+18,45,"dry",0
+18,46,"dry",0
+18,47,"dry",0
+18,48,"dry",0
+18,49,"dry",0
+18,50,"dry",0
+18,51,"dry",0
+18,52,"dry",0
+18,53,"dry",0
+18,54,"dry",0
+18,55,"dry",0
+18,56,"dry",0
+18,57,"dry",0
+18,58,"dry",0
+18,59,"dry",0
+18,60,"dry",0
+18,61,"dry",0
+18,62,"dry",0
+18,63,"dry",0
+18,64,"dry",0
+18,65,"dry",0
+18,66,"dry",0
+18,67,"dry",0
+18,68,"dry",0
+18,69,"dry",0
+18,70,"dry",0
+18,71,"dry",0
+18,72,"dry",0
+18,73,"dry",0
+18,74,"dry",0
+18,75,"dry",0
+18,76,"dry",0
+18,77,"dry",0
+18,78,"dry",0
+18,79,"dry",0
+18,80,"dry",0
+18,81,"dry",0
+18,82,"dry",24.89
+18,83,"dry",0
+18,84,"dry",0
+18,85,"dry",0
+18,86,"dry",0
+18,87,"dry",0
+18,88,"dry",0.16
+18,89,"dry",0
+18,90,"dry",0
+18,91,"dry",0
+18,92,"dry",0
+18,93,"dry",0
+18,94,"dry",0
+18,95,"dry",0
+18,96,"dry",0
+18,97,"dry",0
+18,98,"dry",0.39
+18,99,"dry",0
+18,100,"dry",0
+18,101,"dry",0
+18,102,"dry",0
+18,103,"dry",0
+18,104,"dry",0
+18,105,"dry",0
+18,106,"dry",0.44
+18,107,"dry",0
+18,108,"dry",0
+18,109,"dry",0
+18,110,"dry",0
+18,111,"dry",0
+18,112,"dry",0
+18,113,"dry",0
+18,114,"dry",0
+18,115,"dry",0
+18,116,"dry",0
+18,117,"dry",0
+18,118,"dry",0
+18,119,"dry",0
+18,120,"dry",0
+18,121,"dry",0
+18,122,"dry",0
+18,123,"dry",0
+18,124,"dry",0
+18,125,"dry",0
+18,126,"dry",0
+18,127,"dry",0
+18,128,"dry",0
+18,129,"dry",0.16
+18,130,"dry",0
+18,131,"dry",0
+18,132,"dry",0
+18,133,"dry",0
+18,134,"dry",0
+18,135,"dry",0
+18,136,"dry",1.59
+18,137,"dry",0
+18,138,"dry",0
+18,139,"dry",0
+18,140,"dry",0
+18,141,"dry",0
+18,142,"dry",0
+18,143,"dry",0
+18,144,"dry",0
+18,145,"dry",0
+18,146,"dry",0
+18,147,"dry",0
+18,148,"dry",0
+18,149,"dry",0
+18,150,"dry",0
+18,151,"dry",0
+18,152,"dry",0
+18,153,"dry",1.55
+18,154,"dry",4.46
+18,155,"dry",0.68
+18,156,"dry",0.58
+18,157,"dry",5.08
+18,158,"dry",0
+18,159,"dry",0
+18,160,"dry",0
+18,161,"dry",0
+18,162,"dry",17.36
+18,163,"dry",7.4
+18,164,"dry",7.4
+18,165,"dry",0.16
+18,166,"dry",0
+18,167,"dry",12.07
+18,168,"dry",0.16
+18,169,"dry",5.84
+18,170,"dry",0
+18,171,"dry",0
+18,172,"dry",0
+18,173,"dry",0
+18,174,"dry",0
+18,175,"dry",0
+18,176,"dry",18.11
+18,177,"dry",2.69
+18,178,"dry",0.16
+18,179,"dry",0
+18,180,"dry",0
+18,181,"dry",0
+18,182,"dry",0.83
+18,183,"dry",0.4
+18,184,"dry",0.16
+18,185,"dry",0
+18,186,"dry",0
+18,187,"dry",0
+18,188,"dry",0
+18,189,"dry",0
+18,190,"dry",0
+18,191,"dry",0
+18,192,"dry",0
+18,193,"dry",0
+18,194,"dry",0.31
+18,195,"dry",5.32
+18,196,"dry",4.11
+18,197,"dry",0.16
+18,198,"dry",1.66
+18,199,"dry",0.16
+18,200,"dry",10.33
+18,201,"dry",7.68
+18,202,"dry",5.21
+18,203,"dry",7.65
+18,204,"dry",0.93
+18,205,"dry",0.16
+18,206,"dry",1.74
+18,207,"dry",3.86
+18,208,"dry",0.27
+18,209,"dry",2.72
+18,210,"dry",7.67
+18,211,"dry",3.23
+18,212,"dry",0.16
+18,213,"dry",0.19
+18,214,"dry",1.6
+18,215,"dry",1.67
+18,216,"dry",44.93
+18,217,"dry",34.6
+18,218,"dry",1.11
+18,219,"dry",0.16
+18,220,"dry",0.16
+18,221,"dry",1.02
+18,222,"dry",42.64
+18,223,"dry",0.16
+18,224,"dry",0.16
+18,225,"dry",2.85
+18,226,"dry",33.21
+18,227,"dry",85.09
+18,228,"dry",4.98
+18,229,"dry",8.38
+18,230,"dry",4.78
+18,231,"dry",6.07
+18,232,"dry",1.42
+18,233,"dry",46.91
+18,234,"dry",0.44
+18,235,"dry",39.77
+18,236,"dry",2.53
+18,237,"dry",25.38
+18,238,"dry",0.16
+18,239,"dry",0.47
+18,240,"dry",10.48
+18,241,"dry",1.32
+18,242,"dry",4.46
+18,243,"dry",0.27
+18,244,"dry",0.67
+18,245,"dry",5.62
+18,246,"dry",0.16
+18,247,"dry",41.62
+18,248,"dry",2.34
+18,249,"dry",1.32
+18,250,"dry",21.68
+18,251,"dry",0
+18,252,"dry",0
+18,253,"dry",0
+18,254,"dry",0
+18,255,"dry",0
+18,256,"dry",0
+18,257,"dry",0
+18,258,"dry",0
+18,259,"dry",0
+18,260,"dry",93.31
+18,261,"dry",0
+18,262,"dry",0
+18,263,"dry",0.16
+18,264,"dry",5.77
+18,265,"dry",2.7
+18,266,"dry",0
+18,267,"dry",0
+18,268,"dry",0
+18,269,"dry",4.34
+18,270,"dry",6.05
+18,271,"dry",0
+18,272,"dry",0
+18,273,"dry",6.04
+18,274,"dry",2.02
+18,275,"dry",24.98
+18,276,"dry",2.53
+18,277,"dry",6.86
+18,278,"dry",4.74
+18,279,"dry",0.16
+18,280,"dry",0
+18,281,"dry",0
+18,282,"dry",0
+18,283,"dry",0
+18,284,"dry",0
+18,285,"dry",0
+18,286,"dry",0
+18,287,"dry",0
+18,288,"dry",0
+18,289,"dry",0
+18,290,"dry",0
+18,291,"dry",0
+18,292,"dry",0
+18,293,"dry",0
+18,294,"dry",0
+18,295,"dry",0
+18,296,"dry",0.16
+18,297,"dry",0
+18,298,"dry",0
+18,299,"dry",0
+18,300,"dry",0
+18,301,"dry",0
+18,302,"dry",0
+18,303,"dry",0
+18,304,"dry",0
+18,305,"dry",0
+18,306,"dry",0
+18,307,"dry",0
+18,308,"dry",0
+18,309,"dry",0
+18,310,"dry",0
+18,311,"dry",0
+18,312,"dry",0
+18,313,"dry",0
+18,314,"dry",0
+18,315,"dry",0
+18,316,"dry",0
+18,317,"dry",0
+18,318,"dry",0
+18,319,"dry",0
+18,320,"dry",0
+18,321,"dry",0
+18,322,"dry",0
+18,323,"dry",0
+18,324,"dry",0
+18,325,"dry",0.16
+18,326,"dry",0
+18,327,"dry",0
+18,328,"dry",0
+18,329,"dry",0
+18,330,"dry",0
+18,331,"dry",0
+18,332,"dry",0
+18,333,"dry",0
+18,334,"dry",0
+18,335,"dry",0
+18,336,"dry",0
+18,337,"dry",0
+18,338,"dry",0
+18,339,"dry",0
+18,340,"dry",0
+18,341,"dry",0
+18,342,"dry",0
+18,343,"dry",0
+18,344,"dry",0
+18,345,"dry",0
+18,346,"dry",0
+18,347,"dry",0
+18,348,"dry",0
+18,349,"dry",0
+18,350,"dry",0
+18,351,"dry",0
+18,352,"dry",0
+18,353,"dry",0
+18,354,"dry",0
+18,355,"dry",0
+18,356,"dry",0.16
+18,357,"dry",0
+18,358,"dry",0
+18,359,"dry",0
+18,360,"dry",0
+18,361,"dry",0
+18,362,"dry",0
+18,363,"dry",0
+18,364,"dry",0
+18,365,"dry",0
+19,1,"wet",0
+19,2,"wet",0
+19,3,"wet",0
+19,4,"wet",0
+19,5,"wet",0
+19,6,"wet",0
+19,7,"wet",0
+19,8,"wet",0
+19,9,"wet",0
+19,10,"wet",0
+19,11,"wet",0
+19,12,"wet",0
+19,13,"wet",0
+19,14,"wet",0
+19,15,"wet",7.38
+19,16,"wet",2.8
+19,17,"wet",0
+19,18,"wet",17.92
+19,19,"wet",0
+19,20,"wet",0.43
+19,21,"wet",0.12
+19,22,"wet",0.64
+19,23,"wet",0
+19,24,"wet",0
+19,25,"wet",0
+19,26,"wet",0
+19,27,"wet",0
+19,28,"wet",0
+19,29,"wet",0
+19,30,"wet",0
+19,31,"wet",0
+19,32,"wet",0
+19,33,"wet",0
+19,34,"wet",0
+19,35,"wet",0
+19,36,"wet",0
+19,37,"wet",0
+19,38,"wet",0
+19,39,"wet",0
+19,40,"wet",0
+19,41,"wet",0
+19,42,"wet",0
+19,43,"wet",0
+19,44,"wet",0
+19,45,"wet",0
+19,46,"wet",0
+19,47,"wet",0
+19,48,"wet",0
+19,49,"wet",0
+19,50,"wet",0
+19,51,"wet",0
+19,52,"wet",0
+19,53,"wet",0
+19,54,"wet",0
+19,55,"wet",0
+19,56,"wet",0
+19,57,"wet",0
+19,58,"wet",0
+19,59,"wet",0
+19,60,"wet",0
+19,61,"wet",0
+19,62,"wet",0
+19,63,"wet",0
+19,64,"wet",0
+19,65,"wet",0
+19,66,"wet",0
+19,67,"wet",0
+19,68,"wet",0
+19,69,"wet",0
+19,70,"wet",0
+19,71,"wet",0
+19,72,"wet",0
+19,73,"wet",0
+19,74,"wet",0
+19,75,"wet",0
+19,76,"wet",0
+19,77,"wet",0
+19,78,"wet",0
+19,79,"wet",0
+19,80,"wet",0
+19,81,"wet",0
+19,82,"wet",0
+19,83,"wet",18.78
+19,84,"wet",0
+19,85,"wet",0
+19,86,"wet",0
+19,87,"wet",0
+19,88,"wet",0
+19,89,"wet",0
+19,90,"wet",0
+19,91,"wet",0
+19,92,"wet",0
+19,93,"wet",0
+19,94,"wet",0
+19,95,"wet",0
+19,96,"wet",0
+19,97,"wet",0
+19,98,"wet",0
+19,99,"wet",0
+19,100,"wet",0
+19,101,"wet",0
+19,102,"wet",0
+19,103,"wet",0
+19,104,"wet",0
+19,105,"wet",0
+19,106,"wet",0
+19,107,"wet",0
+19,108,"wet",0
+19,109,"wet",0
+19,110,"wet",0
+19,111,"wet",0
+19,112,"wet",0
+19,113,"wet",4.73
+19,114,"wet",0
+19,115,"wet",0
+19,116,"wet",0
+19,117,"wet",0
+19,118,"wet",0
+19,119,"wet",0
+19,120,"wet",0
+19,121,"wet",0
+19,122,"wet",0
+19,123,"wet",0
+19,124,"wet",0
+19,125,"wet",0
+19,126,"wet",0
+19,127,"wet",0
+19,128,"wet",0
+19,129,"wet",0
+19,130,"wet",0
+19,131,"wet",0
+19,132,"wet",0
+19,133,"wet",0
+19,134,"wet",0
+19,135,"wet",0
+19,136,"wet",0
+19,137,"wet",0
+19,138,"wet",0
+19,139,"wet",0
+19,140,"wet",0
+19,141,"wet",0
+19,142,"wet",0
+19,143,"wet",0
+19,144,"wet",0
+19,145,"wet",0
+19,146,"wet",0
+19,147,"wet",0
+19,148,"wet",0
+19,149,"wet",0
+19,150,"wet",0
+19,151,"wet",0
+19,152,"wet",0
+19,153,"wet",0
+19,154,"wet",0
+19,155,"wet",0.33
+19,156,"wet",10.95
+19,157,"wet",0.12
+19,158,"wet",0.63
+19,159,"wet",5.4
+19,160,"wet",3.41
+19,161,"wet",0.12
+19,162,"wet",0.12
+19,163,"wet",0.89
+19,164,"wet",4.59
+19,165,"wet",0.12
+19,166,"wet",0.12
+19,167,"wet",2.75
+19,168,"wet",10.9
+19,169,"wet",0.12
+19,170,"wet",0.12
+19,171,"wet",9.88
+19,172,"wet",35.61
+19,173,"wet",6.06
+19,174,"wet",8.28
+19,175,"wet",76.67
+19,176,"wet",7.15
+19,177,"wet",1.78
+19,178,"wet",10.35
+19,179,"wet",2.41
+19,180,"wet",3.34
+19,181,"wet",0.22
+19,182,"wet",17.34
+19,183,"wet",0.12
+19,184,"wet",0.28
+19,185,"wet",11.57
+19,186,"wet",6.65
+19,187,"wet",3.2
+19,188,"wet",25.82
+19,189,"wet",0.17
+19,190,"wet",35.72
+19,191,"wet",8.16
+19,192,"wet",7.75
+19,193,"wet",0.64
+19,194,"wet",5.16
+19,195,"wet",13.31
+19,196,"wet",0.52
+19,197,"wet",2.81
+19,198,"wet",7.63
+19,199,"wet",6.7
+19,200,"wet",0.13
+19,201,"wet",12.07
+19,202,"wet",1.92
+19,203,"wet",24.55
+19,204,"wet",0.12
+19,205,"wet",0.73
+19,206,"wet",0.12
+19,207,"wet",0.63
+19,208,"wet",0.12
+19,209,"wet",7.32
+19,210,"wet",0.12
+19,211,"wet",0.98
+19,212,"wet",13.2
+19,213,"wet",56.04
+19,214,"wet",7.62
+19,215,"wet",0.12
+19,216,"wet",0.12
+19,217,"wet",0.42
+19,218,"wet",13.69
+19,219,"wet",2.76
+19,220,"wet",18.97
+19,221,"wet",27.54
+19,222,"wet",8.14
+19,223,"wet",1.25
+19,224,"wet",4.88
+19,225,"wet",49.55
+19,226,"wet",1.36
+19,227,"wet",5.59
+19,228,"wet",84.35
+19,229,"wet",11.64
+19,230,"wet",4.28
+19,231,"wet",24.06
+19,232,"wet",0.12
+19,233,"wet",4.77
+19,234,"wet",1.97
+19,235,"wet",3.28
+19,236,"wet",5.75
+19,237,"wet",1.7
+19,238,"wet",0.35
+19,239,"wet",0.12
+19,240,"wet",29.4
+19,241,"wet",4.64
+19,242,"wet",6.23
+19,243,"wet",5.91
+19,244,"wet",1.15
+19,245,"wet",1.76
+19,246,"wet",81.41
+19,247,"wet",0
+19,248,"wet",14.17
+19,249,"wet",6.66
+19,250,"wet",7.59
+19,251,"wet",0
+19,252,"wet",0
+19,253,"wet",0
+19,254,"wet",0
+19,255,"wet",0
+19,256,"wet",0
+19,257,"wet",25.67
+19,258,"wet",0.64
+19,259,"wet",0
+19,260,"wet",0.8
+19,261,"wet",0.38
+19,262,"wet",0
+19,263,"wet",0.12
+19,264,"wet",0.12
+19,265,"wet",10.13
+19,266,"wet",2.55
+19,267,"wet",68.89
+19,268,"wet",9.7
+19,269,"wet",2.02
+19,270,"wet",26.75
+19,271,"wet",27.44
+19,272,"wet",3.1
+19,273,"wet",12.65
+19,274,"wet",0
+19,275,"wet",0
+19,276,"wet",0
+19,277,"wet",0
+19,278,"wet",0
+19,279,"wet",0.97
+19,280,"wet",0.12
+19,281,"wet",3.15
+19,282,"wet",3.65
+19,283,"wet",6.76
+19,284,"wet",40.25
+19,285,"wet",0
+19,286,"wet",0
+19,287,"wet",0.26
+19,288,"wet",40.67
+19,289,"wet",11.31
+19,290,"wet",2.45
+19,291,"wet",0.12
+19,292,"wet",4.68
+19,293,"wet",0.17
+19,294,"wet",0
+19,295,"wet",0
+19,296,"wet",0
+19,297,"wet",0
+19,298,"wet",0
+19,299,"wet",13.14
+19,300,"wet",30.68
+19,301,"wet",9.1
+19,302,"wet",0
+19,303,"wet",0
+19,304,"wet",0
+19,305,"wet",0
+19,306,"wet",0
+19,307,"wet",0
+19,308,"wet",0
+19,309,"wet",0
+19,310,"wet",0
+19,311,"wet",0
+19,312,"wet",0
+19,313,"wet",0
+19,314,"wet",0
+19,315,"wet",0
+19,316,"wet",0
+19,317,"wet",0
+19,318,"wet",0
+19,319,"wet",0
+19,320,"wet",0
+19,321,"wet",0
+19,322,"wet",0
+19,323,"wet",0
+19,324,"wet",0
+19,325,"wet",0
+19,326,"wet",0
+19,327,"wet",0
+19,328,"wet",0
+19,329,"wet",0
+19,330,"wet",0
+19,331,"wet",0
+19,332,"wet",0
+19,333,"wet",0
+19,334,"wet",0
+19,335,"wet",0
+19,336,"wet",0
+19,337,"wet",0
+19,338,"wet",0
+19,339,"wet",0
+19,340,"wet",0
+19,341,"wet",0
+19,342,"wet",0
+19,343,"wet",0
+19,344,"wet",0
+19,345,"wet",0
+19,346,"wet",0
+19,347,"wet",0.63
+19,348,"wet",0
+19,349,"wet",0
+19,350,"wet",0
+19,351,"wet",0
+19,352,"wet",0
+19,353,"wet",0
+19,354,"wet",0
+19,355,"wet",0
+19,356,"wet",0
+19,357,"wet",0
+19,358,"wet",0
+19,359,"wet",0
+19,360,"wet",0
+19,361,"wet",0
+19,362,"wet",0
+19,363,"wet",0
+19,364,"wet",0
+19,365,"wet",0
+20,1,"wet",0
+20,2,"wet",0
+20,3,"wet",0
+20,4,"wet",0
+20,5,"wet",0
+20,6,"wet",0
+20,7,"wet",0
+20,8,"wet",0
+20,9,"wet",0
+20,10,"wet",0
+20,11,"wet",0
+20,12,"wet",0
+20,13,"wet",0
+20,14,"wet",0
+20,15,"wet",0
+20,16,"wet",0
+20,17,"wet",0
+20,18,"wet",0
+20,19,"wet",0
+20,20,"wet",0
+20,21,"wet",0
+20,22,"wet",0
+20,23,"wet",0
+20,24,"wet",0
+20,25,"wet",0
+20,26,"wet",0
+20,27,"wet",0
+20,28,"wet",0
+20,29,"wet",0
+20,30,"wet",0
+20,31,"wet",0
+20,32,"wet",0
+20,33,"wet",0
+20,34,"wet",0
+20,35,"wet",0
+20,36,"wet",0
+20,37,"wet",0
+20,38,"wet",0
+20,39,"wet",0
+20,40,"wet",0
+20,41,"wet",0
+20,42,"wet",0
+20,43,"wet",0
+20,44,"wet",0
+20,45,"wet",0
+20,46,"wet",0
+20,47,"wet",0
+20,48,"wet",0
+20,49,"wet",0
+20,50,"wet",0
+20,51,"wet",0
+20,52,"wet",0
+20,53,"wet",0
+20,54,"wet",0
+20,55,"wet",0
+20,56,"wet",0
+20,57,"wet",0
+20,58,"wet",0
+20,59,"wet",0
+20,60,"wet",0
+20,61,"wet",0
+20,62,"wet",0
+20,63,"wet",0
+20,64,"wet",0
+20,65,"wet",0
+20,66,"wet",0
+20,67,"wet",0
+20,68,"wet",0
+20,69,"wet",0
+20,70,"wet",0
+20,71,"wet",0
+20,72,"wet",0
+20,73,"wet",0
+20,74,"wet",0
+20,75,"wet",0
+20,76,"wet",0
+20,77,"wet",0
+20,78,"wet",0
+20,79,"wet",0
+20,80,"wet",0
+20,81,"wet",0
+20,82,"wet",0
+20,83,"wet",0
+20,84,"wet",0
+20,85,"wet",0
+20,86,"wet",0
+20,87,"wet",0
+20,88,"wet",0
+20,89,"wet",0
+20,90,"wet",0
+20,91,"wet",0
+20,92,"wet",0
+20,93,"wet",3.24
+20,94,"wet",0
+20,95,"wet",0
+20,96,"wet",0
+20,97,"wet",0
+20,98,"wet",0
+20,99,"wet",0
+20,100,"wet",0
+20,101,"wet",0
+20,102,"wet",0
+20,103,"wet",0
+20,104,"wet",0
+20,105,"wet",0
+20,106,"wet",0
+20,107,"wet",0
+20,108,"wet",0
+20,109,"wet",0
+20,110,"wet",0
+20,111,"wet",0
+20,112,"wet",0
+20,113,"wet",0
+20,114,"wet",0
+20,115,"wet",0
+20,116,"wet",0
+20,117,"wet",0
+20,118,"wet",0
+20,119,"wet",0
+20,120,"wet",0
+20,121,"wet",0
+20,122,"wet",0
+20,123,"wet",0
+20,124,"wet",0
+20,125,"wet",0
+20,126,"wet",0
+20,127,"wet",0
+20,128,"wet",0
+20,129,"wet",0
+20,130,"wet",0
+20,131,"wet",0
+20,132,"wet",0
+20,133,"wet",0
+20,134,"wet",0
+20,135,"wet",0
+20,136,"wet",0
+20,137,"wet",0
+20,138,"wet",0
+20,139,"wet",0
+20,140,"wet",0
+20,141,"wet",0
+20,142,"wet",0
+20,143,"wet",0
+20,144,"wet",0
+20,145,"wet",0
+20,146,"wet",0
+20,147,"wet",0
+20,148,"wet",0
+20,149,"wet",0
+20,150,"wet",0
+20,151,"wet",0
+20,152,"wet",0
+20,153,"wet",0
+20,154,"wet",0
+20,155,"wet",0
+20,156,"wet",1.87
+20,157,"wet",3.53
+20,158,"wet",3.84
+20,159,"wet",0.86
+20,160,"wet",0.13
+20,161,"wet",8.68
+20,162,"wet",0.27
+20,163,"wet",0.13
+20,164,"wet",4.05
+20,165,"wet",2.11
+20,166,"wet",0.13
+20,167,"wet",0
+20,168,"wet",0
+20,169,"wet",0
+20,170,"wet",1.19
+20,171,"wet",0.72
+20,172,"wet",1.63
+20,173,"wet",2.06
+20,174,"wet",44.96
+20,175,"wet",4.46
+20,176,"wet",5.48
+20,177,"wet",2.11
+20,178,"wet",0.45
+20,179,"wet",0.22
+20,180,"wet",0.53
+20,181,"wet",7.12
+20,182,"wet",6.56
+20,183,"wet",1.86
+20,184,"wet",43.86
+20,185,"wet",0.74
+20,186,"wet",0.13
+20,187,"wet",212.51
+20,188,"wet",0.18
+20,189,"wet",28.69
+20,190,"wet",35.47
+20,191,"wet",6.73
+20,192,"wet",16.72
+20,193,"wet",25.32
+20,194,"wet",4.52
+20,195,"wet",0.9
+20,196,"wet",11.28
+20,197,"wet",0.13
+20,198,"wet",1.02
+20,199,"wet",1.09
+20,200,"wet",4.14
+20,201,"wet",8.1
+20,202,"wet",42.12
+20,203,"wet",5.23
+20,204,"wet",1.4
+20,205,"wet",10.03
+20,206,"wet",0.43
+20,207,"wet",7.66
+20,208,"wet",1.43
+20,209,"wet",6.62
+20,210,"wet",3.47
+20,211,"wet",3.77
+20,212,"wet",6.01
+20,213,"wet",1.68
+20,214,"wet",1.23
+20,215,"wet",1.7
+20,216,"wet",0.14
+20,217,"wet",16.4
+20,218,"wet",30.49
+20,219,"wet",0.46
+20,220,"wet",1.36
+20,221,"wet",82.6
+20,222,"wet",0.2
+20,223,"wet",28.93
+20,224,"wet",4.9
+20,225,"wet",30.78
+20,226,"wet",0.47
+20,227,"wet",130.7
+20,228,"wet",2.29
+20,229,"wet",0.13
+20,230,"wet",105.31
+20,231,"wet",0.5
+20,232,"wet",0.13
+20,233,"wet",3.73
+20,234,"wet",0.47
+20,235,"wet",9.67
+20,236,"wet",2.08
+20,237,"wet",0.13
+20,238,"wet",13.02
+20,239,"wet",1.91
+20,240,"wet",5.38
+20,241,"wet",0.87
+20,242,"wet",2.85
+20,243,"wet",6.03
+20,244,"wet",1.21
+20,245,"wet",0.52
+20,246,"wet",0.38
+20,247,"wet",0
+20,248,"wet",3.95
+20,249,"wet",0.94
+20,250,"wet",3.61
+20,251,"wet",1.67
+20,252,"wet",4.36
+20,253,"wet",1.65
+20,254,"wet",18.35
+20,255,"wet",3.35
+20,256,"wet",171.26
+20,257,"wet",8.95
+20,258,"wet",8.79
+20,259,"wet",0.94
+20,260,"wet",0
+20,261,"wet",0
+20,262,"wet",0
+20,263,"wet",0
+20,264,"wet",0
+20,265,"wet",0
+20,266,"wet",0.13
+20,267,"wet",0
+20,268,"wet",0
+20,269,"wet",0
+20,270,"wet",0.21
+20,271,"wet",36.85
+20,272,"wet",20.58
+20,273,"wet",0.15
+20,274,"wet",0.13
+20,275,"wet",0.13
+20,276,"wet",0
+20,277,"wet",0
+20,278,"wet",0
+20,279,"wet",0
+20,280,"wet",0
+20,281,"wet",0
+20,282,"wet",0
+20,283,"wet",0
+20,284,"wet",0
+20,285,"wet",0
+20,286,"wet",0
+20,287,"wet",0
+20,288,"wet",0
+20,289,"wet",0
+20,290,"wet",0
+20,291,"wet",0
+20,292,"wet",0
+20,293,"wet",0
+20,294,"wet",0
+20,295,"wet",0
+20,296,"wet",0
+20,297,"wet",0
+20,298,"wet",0
+20,299,"wet",0
+20,300,"wet",0
+20,301,"wet",0
+20,302,"wet",0
+20,303,"wet",0
+20,304,"wet",0
+20,305,"wet",0
+20,306,"wet",0
+20,307,"wet",0
+20,308,"wet",0
+20,309,"wet",0
+20,310,"wet",0
+20,311,"wet",0
+20,312,"wet",0
+20,313,"wet",0
+20,314,"wet",0
+20,315,"wet",0
+20,316,"wet",0
+20,317,"wet",0
+20,318,"wet",0
+20,319,"wet",0
+20,320,"wet",0
+20,321,"wet",0
+20,322,"wet",0
+20,323,"wet",0
+20,324,"wet",0
+20,325,"wet",0
+20,326,"wet",0
+20,327,"wet",0
+20,328,"wet",0
+20,329,"wet",0
+20,330,"wet",0
+20,331,"wet",0
+20,332,"wet",0
+20,333,"wet",0
+20,334,"wet",0
+20,335,"wet",0
+20,336,"wet",0
+20,337,"wet",0
+20,338,"wet",0
+20,339,"wet",0
+20,340,"wet",0
+20,341,"wet",0
+20,342,"wet",0
+20,343,"wet",0
+20,344,"wet",0
+20,345,"wet",0
+20,346,"wet",0
+20,347,"wet",0
+20,348,"wet",0
+20,349,"wet",0
+20,350,"wet",0
+20,351,"wet",0
+20,352,"wet",0
+20,353,"wet",0
+20,354,"wet",0
+20,355,"wet",0
+20,356,"wet",0
+20,357,"wet",0
+20,358,"wet",0
+20,359,"wet",0
+20,360,"wet",0
+20,361,"wet",0
+20,362,"wet",0
+20,363,"wet",0
+20,364,"wet",0
+20,365,"wet",0
